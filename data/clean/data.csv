@@ -1,0 +1,1471 @@
+id_employee,age,genre,revenu_mensuel,statut_marital,departement,poste,nombre_experiences_precedentes,annee_experience_totale,annees_dans_l_entreprise,annees_dans_le_poste_actuel,satisfaction_employee_environnement,note_evaluation_precedente,niveau_hierarchique_poste,satisfaction_employee_nature_travail,satisfaction_employee_equipe,satisfaction_employee_equilibre_pro_perso,note_evaluation_actuelle,heure_supplementaires,augmentation_salaire_precedente,a_quitte_l_entreprise,nombre_participation_pee,nb_formations_suivies,distance_domicile_travail,niveau_education,domaine_etude,frequence_deplacement,annees_depuis_la_derniere_promotion,annees_sous_responsable_actuel
+1,41,femme,5993,célibataire,commercial,cadre commercial,8,8,6,4,2,3,2,4,1,1,3,True,11,True,0,0,1,2,infra & cloud,occasionnel,0,5
+2,49,homme,5130,marié(e),consulting,assistant de direction,1,10,10,7,3,2,2,2,4,3,4,False,23,False,1,3,8,1,infra & cloud,frequent,1,7
+4,37,homme,2090,célibataire,consulting,consultant,6,7,0,0,4,2,1,3,2,3,3,True,15,True,0,3,2,2,autre,occasionnel,0,0
+5,33,femme,2909,marié(e),consulting,assistant de direction,1,8,8,7,4,3,1,3,3,3,3,True,11,False,0,3,3,4,infra & cloud,frequent,3,0
+7,27,homme,3468,marié(e),consulting,consultant,9,6,2,2,1,3,1,2,4,3,3,False,12,False,1,3,2,1,transformation digitale,occasionnel,2,2
+8,32,homme,3068,célibataire,consulting,consultant,0,8,7,7,4,3,1,4,3,2,3,False,13,False,0,2,2,2,infra & cloud,frequent,3,6
+10,59,femme,2670,marié(e),consulting,consultant,4,12,1,0,3,4,1,1,1,2,4,True,20,False,3,3,3,3,transformation digitale,occasionnel,0,0
+11,30,homme,2693,divorcé(e),consulting,consultant,1,1,1,0,4,3,1,3,2,3,4,False,22,False,1,2,24,1,infra & cloud,occasionnel,0,0
+12,38,homme,9526,célibataire,consulting,tech lead,0,10,9,7,4,2,3,3,2,3,4,False,21,False,0,2,23,3,infra & cloud,frequent,1,8
+13,36,homme,5237,marié(e),consulting,manager,6,17,7,7,3,3,2,3,2,2,3,False,13,False,2,3,27,3,transformation digitale,occasionnel,7,7
+14,35,homme,2426,marié(e),consulting,consultant,0,6,5,4,1,4,1,2,3,3,3,False,13,False,1,5,16,3,transformation digitale,occasionnel,0,3
+15,29,femme,4193,célibataire,consulting,consultant,0,10,9,5,4,2,2,3,4,3,3,True,12,False,0,3,15,2,infra & cloud,occasionnel,0,8
+16,31,homme,2911,divorcé(e),consulting,assistant de direction,1,5,5,2,1,3,1,3,4,2,3,False,17,False,1,1,26,1,infra & cloud,occasionnel,4,3
+18,34,homme,2661,divorcé(e),consulting,consultant,0,3,2,2,2,3,1,4,3,3,3,False,11,False,1,2,19,2,transformation digitale,occasionnel,1,2
+19,28,homme,2028,célibataire,consulting,consultant,5,6,4,2,3,2,1,3,2,3,3,True,14,True,0,4,24,3,infra & cloud,occasionnel,0,3
+20,29,femme,9980,divorcé(e),consulting,tech lead,1,10,10,9,2,4,3,1,3,3,3,False,11,False,1,1,21,4,infra & cloud,occasionnel,8,8
+21,32,homme,3298,divorcé(e),consulting,assistant de direction,0,7,6,2,1,4,1,2,4,2,3,True,12,False,2,5,5,2,infra & cloud,occasionnel,0,5
+22,22,homme,2935,divorcé(e),consulting,consultant,1,1,1,0,4,4,1,4,2,2,3,True,13,False,2,2,16,2,transformation digitale,aucun,0,0
+23,53,femme,15427,marié(e),commercial,senior manager,2,31,25,8,1,2,4,4,3,3,3,False,16,False,0,3,2,4,infra & cloud,occasionnel,3,7
+24,38,homme,3944,célibataire,consulting,assistant de direction,5,6,3,2,4,3,1,4,3,3,3,True,11,False,0,3,2,3,infra & cloud,occasionnel,1,2
+26,24,femme,4011,divorcé(e),consulting,tech lead,0,5,4,2,1,4,2,3,4,2,3,False,18,False,1,5,11,2,autre,aucun,1,3
+27,36,homme,3407,célibataire,commercial,représentant commercial,7,10,5,3,3,2,1,1,2,3,4,False,23,True,0,4,9,4,infra & cloud,occasionnel,0,3
+28,34,femme,11994,célibataire,consulting,directeur technique,0,13,12,6,1,3,3,2,3,3,3,False,11,False,0,4,7,4,infra & cloud,occasionnel,2,11
+30,21,homme,1232,célibataire,consulting,assistant de direction,1,0,0,0,3,3,1,4,4,3,3,False,14,False,0,6,15,2,infra & cloud,occasionnel,0,0
+31,34,homme,2960,célibataire,consulting,assistant de direction,2,8,4,2,2,3,1,1,3,3,3,False,11,True,0,2,6,1,transformation digitale,occasionnel,1,3
+32,53,femme,19094,divorcé(e),consulting,senior manager,4,26,14,13,3,3,5,3,4,2,3,False,11,False,1,3,5,3,autre,occasionnel,4,8
+33,32,femme,3919,célibataire,consulting,assistant de direction,1,10,10,2,2,1,1,1,2,3,4,True,22,True,0,5,16,1,infra & cloud,frequent,6,7
+35,42,homme,6825,marié(e),commercial,cadre commercial,0,10,9,7,3,3,2,2,4,3,3,False,11,False,1,2,8,4,marketing,occasionnel,4,2
+36,44,femme,10248,marié(e),consulting,manager,3,24,22,6,1,2,3,4,4,3,3,False,14,False,1,4,7,4,transformation digitale,occasionnel,5,17
+38,46,femme,18947,célibataire,commercial,senior manager,3,22,2,2,2,3,5,1,4,2,3,False,12,False,0,2,2,4,marketing,occasionnel,2,1
+39,33,homme,2496,célibataire,consulting,consultant,4,7,1,1,3,3,1,4,4,3,3,False,11,False,0,3,2,3,transformation digitale,occasionnel,0,0
+40,44,homme,6465,marié(e),consulting,manager,2,9,4,2,4,3,2,4,4,4,3,True,13,False,0,5,10,4,autre,occasionnel,1,3
+41,30,homme,2206,célibataire,consulting,consultant,1,10,10,0,4,2,1,3,1,3,3,False,13,False,0,5,9,2,transformation digitale,occasionnel,1,8
+42,39,homme,2086,marié(e),commercial,représentant commercial,3,19,1,0,4,3,2,4,3,4,3,False,14,True,1,6,5,3,entrepreunariat,occasionnel,0,0
+45,24,homme,2293,marié(e),consulting,assistant de direction,2,6,2,0,2,3,1,4,1,2,3,True,16,True,1,2,1,3,transformation digitale,occasionnel,2,0
+46,43,femme,2645,divorcé(e),consulting,assistant de direction,1,6,5,3,4,4,1,3,4,2,3,False,12,False,2,3,2,2,transformation digitale,occasionnel,1,4
+47,50,homme,2683,marié(e),commercial,représentant commercial,1,3,3,2,1,2,1,3,3,3,3,True,14,True,0,2,3,2,marketing,occasionnel,0,2
+49,35,femme,2014,marié(e),commercial,représentant commercial,1,2,2,2,4,3,1,4,1,3,3,False,13,False,0,3,2,3,marketing,occasionnel,2,2
+51,36,femme,3419,marié(e),consulting,assistant de direction,9,6,1,1,2,2,1,1,4,4,3,True,14,False,1,3,5,4,infra & cloud,occasionnel,0,0
+52,33,femme,5376,marié(e),commercial,cadre commercial,2,10,5,3,3,4,2,1,1,3,3,False,19,False,2,3,1,3,infra & cloud,frequent,1,3
+53,35,homme,1951,divorcé(e),consulting,consultant,1,1,1,0,3,3,1,4,3,3,3,False,12,False,1,3,4,2,autre,occasionnel,0,0
+54,27,femme,2341,divorcé(e),consulting,consultant,1,1,1,0,4,3,1,1,4,3,3,False,13,False,1,6,2,4,infra & cloud,occasionnel,0,0
+55,26,homme,2293,célibataire,consulting,consultant,1,1,1,0,1,1,1,3,3,2,3,False,12,True,0,2,25,3,infra & cloud,occasionnel,0,1
+56,27,homme,8726,célibataire,commercial,cadre commercial,1,9,9,8,4,3,3,3,4,3,3,False,15,False,0,0,8,3,infra & cloud,frequent,1,7
+57,30,femme,4011,célibataire,consulting,consultant,1,12,12,8,3,3,2,4,4,3,4,False,23,False,0,2,1,2,transformation digitale,frequent,3,7
+58,41,femme,19545,marié(e),consulting,directeur technique,1,23,22,15,2,3,5,3,4,3,3,False,12,True,0,0,12,3,entrepreunariat,occasionnel,15,8
+60,34,homme,4568,célibataire,commercial,cadre commercial,0,10,9,5,2,3,2,3,3,3,4,False,20,False,0,2,23,4,marketing,aucun,8,7
+61,37,homme,3022,marié(e),consulting,assistant de direction,4,8,1,0,2,3,1,2,1,3,4,False,21,False,0,1,19,2,infra & cloud,occasionnel,0,0
+62,46,homme,5772,célibataire,commercial,cadre commercial,4,14,9,6,1,3,2,4,3,3,4,True,21,False,0,4,5,4,marketing,frequent,0,8
+63,35,homme,2269,marié(e),consulting,consultant,1,1,1,0,4,4,1,4,4,3,3,False,19,False,0,2,8,1,infra & cloud,occasionnel,0,1
+64,48,homme,5381,célibataire,consulting,consultant,9,23,1,0,1,2,3,3,4,3,3,True,13,True,0,2,1,2,infra & cloud,occasionnel,0,0
+65,28,homme,3441,célibataire,consulting,consultant,1,2,2,2,3,3,1,3,3,2,3,True,13,True,0,3,5,4,entrepreunariat,occasionnel,2,2
+68,44,femme,5454,divorcé(e),commercial,cadre commercial,5,9,4,3,2,3,2,1,3,2,4,True,21,False,1,2,1,5,marketing,occasionnel,1,3
+70,35,homme,9884,marié(e),consulting,manager,2,10,4,0,3,2,3,1,3,3,3,True,13,False,1,3,11,2,transformation digitale,aucun,2,3
+72,26,femme,4157,marié(e),commercial,cadre commercial,7,5,2,2,3,2,2,4,3,2,3,True,19,False,1,2,23,3,marketing,occasionnel,0,0
+73,33,femme,13458,célibataire,consulting,directeur technique,1,15,15,14,1,3,3,4,3,3,3,True,12,False,0,1,1,2,infra & cloud,frequent,8,12
+74,35,homme,9069,marié(e),commercial,cadre commercial,1,9,9,8,2,3,3,1,4,2,4,False,22,False,1,3,18,5,infra & cloud,frequent,1,8
+75,35,femme,4014,marié(e),consulting,consultant,3,4,2,2,3,3,1,1,3,3,3,True,15,False,1,3,23,4,transformation digitale,occasionnel,2,2
+76,31,homme,5915,divorcé(e),consulting,consultant,3,10,7,7,4,3,2,4,4,2,4,False,22,False,1,3,7,4,infra & cloud,occasionnel,1,7
+77,37,homme,5993,divorcé(e),consulting,tech lead,1,7,7,5,1,2,2,3,3,4,3,False,18,False,1,2,1,4,infra & cloud,occasionnel,0,7
+78,32,homme,6162,marié(e),consulting,tech lead,1,9,9,8,1,3,2,4,2,3,4,True,22,False,1,3,1,3,transformation digitale,occasionnel,7,8
+79,38,femme,2406,célibataire,consulting,consultant,1,10,10,3,4,3,2,4,4,3,3,False,11,False,0,2,29,5,infra & cloud,frequent,9,9
+80,50,femme,18740,divorcé(e),consulting,directeur technique,5,29,27,3,2,2,5,3,4,2,3,True,12,False,1,2,7,2,transformation digitale,occasionnel,13,8
+81,59,femme,7637,célibataire,commercial,cadre commercial,7,28,21,16,1,3,3,1,4,2,3,False,11,False,0,3,25,3,infra & cloud,occasionnel,7,9
+83,36,femme,10096,divorcé(e),consulting,manager,1,17,17,14,3,3,3,3,2,3,3,False,13,False,3,2,8,3,entrepreunariat,occasionnel,12,8
+84,55,femme,14756,divorcé(e),consulting,senior manager,2,21,5,0,4,3,4,3,3,3,3,True,14,False,3,2,8,3,transformation digitale,occasionnel,0,2
+85,36,homme,6499,célibataire,consulting,tech lead,1,6,6,5,2,2,2,2,3,3,3,False,13,False,0,3,11,3,infra & cloud,frequent,0,3
+86,45,homme,9724,divorcé(e),consulting,assistant de direction,2,25,1,0,2,3,3,1,3,3,3,False,17,False,1,2,7,3,infra & cloud,occasionnel,0,0
+88,35,homme,2194,marié(e),consulting,assistant de direction,4,5,3,2,2,3,1,1,4,2,3,False,13,False,1,2,1,3,transformation digitale,frequent,1,2
+90,36,homme,3388,marié(e),consulting,assistant de direction,0,2,1,0,4,2,1,3,1,2,3,True,17,True,1,0,9,3,transformation digitale,occasionnel,0,0
+91,59,femme,5473,célibataire,commercial,cadre commercial,7,20,4,3,1,2,2,3,4,2,3,False,11,False,0,2,1,1,infra & cloud,frequent,1,3
+94,29,homme,2703,marié(e),consulting,assistant de direction,0,6,5,4,3,3,1,2,4,3,4,False,23,False,1,3,2,3,infra & cloud,occasionnel,0,4
+95,31,homme,2501,célibataire,consulting,assistant de direction,1,1,1,1,3,3,1,2,2,3,3,False,17,False,0,4,1,4,transformation digitale,occasionnel,1,0
+96,32,homme,6220,marié(e),consulting,assistant de direction,1,10,10,4,2,3,2,2,2,3,3,False,17,False,2,3,1,3,infra & cloud,occasionnel,0,9
+97,36,femme,3038,marié(e),consulting,consultant,3,5,1,0,2,4,1,4,2,3,3,False,12,False,0,3,6,3,infra & cloud,occasionnel,0,0
+98,31,femme,4424,célibataire,consulting,tech lead,1,11,11,7,3,3,2,4,4,3,4,False,23,False,0,2,8,4,infra & cloud,occasionnel,1,8
+100,35,homme,4312,célibataire,commercial,cadre commercial,0,16,15,13,3,2,2,1,2,3,3,False,14,False,0,2,1,4,marketing,occasionnel,2,8
+101,45,homme,13245,marié(e),consulting,directeur technique,4,17,0,0,4,3,3,1,2,4,3,True,14,False,0,3,6,4,autre,occasionnel,0,0
+102,37,homme,13664,célibataire,consulting,directeur technique,4,16,5,2,1,3,3,3,1,4,3,False,13,False,0,3,7,4,transformation digitale,occasionnel,0,2
+103,46,homme,5021,divorcé(e),ressources humaines,ressources humaines,8,16,4,2,2,3,2,2,4,3,4,True,22,False,1,2,5,2,transformation digitale,occasionnel,0,2
+104,30,homme,5126,marié(e),consulting,consultant,1,10,10,8,4,2,2,4,3,2,3,True,12,False,2,1,1,1,infra & cloud,occasionnel,3,0
+105,35,homme,2859,célibataire,consulting,assistant de direction,1,6,6,4,2,2,1,3,1,3,3,False,18,False,0,3,1,3,transformation digitale,occasionnel,0,4
+106,55,homme,10239,marié(e),commercial,cadre commercial,3,24,1,0,1,3,3,4,4,3,3,False,14,False,1,4,1,2,infra & cloud,occasionnel,1,0
+107,38,femme,5329,divorcé(e),consulting,assistant de direction,7,17,13,11,2,1,2,4,4,3,3,True,12,False,3,3,6,3,transformation digitale,aucun,1,9
+110,34,homme,4325,marié(e),consulting,tech lead,1,5,5,2,1,3,2,2,3,3,3,False,15,False,0,2,1,2,transformation digitale,occasionnel,1,3
+112,56,homme,7260,célibataire,consulting,tech lead,4,37,6,4,4,1,3,4,1,2,3,False,11,False,0,3,7,3,infra & cloud,occasionnel,0,2
+113,23,homme,2322,divorcé(e),commercial,représentant commercial,3,3,0,0,3,3,1,1,3,3,3,False,13,False,1,3,2,1,entrepreunariat,occasionnel,0,0
+116,51,homme,2075,marié(e),consulting,consultant,3,10,4,2,4,3,1,4,2,3,4,False,23,False,2,4,9,4,infra & cloud,occasionnel,0,3
+117,30,homme,4152,marié(e),consulting,manager,1,11,11,10,3,2,2,4,1,3,3,False,19,False,3,3,2,3,infra & cloud,occasionnel,10,8
+118,46,homme,9619,célibataire,commercial,cadre commercial,1,9,9,8,3,2,3,4,4,3,3,False,16,True,0,3,9,2,transformation digitale,occasionnel,4,7
+119,40,homme,13503,marié(e),consulting,manager,1,22,22,3,3,2,4,2,4,2,4,False,22,False,1,3,1,4,infra & cloud,frequent,11,11
+120,51,homme,5441,célibataire,commercial,cadre commercial,0,11,10,7,3,3,2,4,4,1,4,True,22,False,0,2,21,4,marketing,occasionnel,1,0
+121,30,femme,5209,divorcé(e),commercial,cadre commercial,1,11,11,8,3,2,2,2,2,2,3,True,12,False,3,4,4,2,transformation digitale,occasionnel,2,7
+124,46,homme,10673,marié(e),consulting,manager,2,21,10,9,3,2,3,1,3,2,3,True,13,False,1,5,1,3,transformation digitale,frequent,9,5
+125,32,homme,5010,célibataire,commercial,cadre commercial,1,12,11,8,2,3,2,3,1,3,3,False,16,False,0,0,6,4,transformation digitale,occasionnel,5,7
+126,54,femme,13549,marié(e),consulting,directeur technique,9,16,4,3,1,3,3,3,1,1,3,False,12,False,1,5,2,4,entrepreunariat,occasionnel,0,3
+128,24,femme,4999,marié(e),commercial,cadre commercial,0,4,3,2,1,3,2,3,1,2,4,False,21,False,1,2,3,2,autre,occasionnel,0,2
+129,28,homme,4221,marié(e),commercial,cadre commercial,1,5,5,4,2,3,2,3,2,4,3,False,15,False,0,3,4,3,transformation digitale,aucun,0,4
+131,58,homme,13872,célibataire,commercial,cadre commercial,0,38,37,10,4,3,4,3,3,2,3,False,13,False,0,1,10,4,transformation digitale,occasionnel,1,8
+132,44,homme,2042,marié(e),consulting,consultant,4,17,3,2,2,3,2,2,3,4,3,False,12,False,1,3,23,3,transformation digitale,aucun,1,2
+133,37,homme,2073,divorcé(e),ressources humaines,ressources humaines,4,7,3,2,3,3,1,1,4,3,4,True,22,True,0,3,6,4,ressources humaines,occasionnel,0,2
+134,32,homme,2956,célibataire,consulting,assistant de direction,1,1,1,0,4,3,1,1,4,3,3,False,13,False,0,2,1,1,infra & cloud,occasionnel,0,0
+137,20,femme,2926,célibataire,consulting,consultant,1,1,1,0,4,2,1,4,2,3,3,True,18,True,0,5,6,3,infra & cloud,frequent,1,0
+138,34,femme,4809,célibataire,consulting,assistant de direction,1,16,16,13,1,3,2,3,3,3,3,False,14,False,0,3,6,4,autre,occasionnel,2,10
+139,37,homme,5163,divorcé(e),consulting,manager,5,17,1,0,3,2,2,4,4,4,3,False,14,False,1,2,2,2,infra & cloud,aucun,0,0
+140,59,femme,18844,marié(e),ressources humaines,senior manager,9,30,3,2,3,2,5,4,4,3,4,False,21,False,1,3,2,4,ressources humaines,aucun,2,2
+141,50,femme,18172,marié(e),consulting,directeur technique,3,28,8,3,1,3,5,2,1,2,3,True,19,False,0,1,1,3,infra & cloud,frequent,0,7
+142,25,homme,5744,célibataire,commercial,cadre commercial,1,6,6,4,3,2,2,3,4,3,3,True,11,True,0,1,5,3,marketing,occasionnel,0,3
+143,25,homme,2889,marié(e),consulting,assistant de direction,1,2,2,2,4,2,1,4,3,3,3,False,11,False,2,2,7,1,transformation digitale,occasionnel,2,1
+144,22,femme,2871,célibataire,consulting,consultant,1,1,0,0,2,3,1,4,3,3,3,False,15,False,0,5,15,3,transformation digitale,occasionnel,0,0
+145,51,femme,7484,célibataire,consulting,manager,3,23,13,12,1,2,3,1,3,2,4,False,20,False,0,1,1,4,transformation digitale,frequent,12,8
+147,34,homme,6074,célibataire,consulting,consultant,1,9,9,7,1,1,2,3,4,3,4,True,24,True,0,3,7,3,infra & cloud,frequent,0,6
+148,54,femme,17328,célibataire,ressources humaines,senior manager,2,23,5,3,4,4,4,4,3,3,3,True,12,False,0,3,26,3,ressources humaines,aucun,4,4
+150,24,homme,2774,marié(e),consulting,consultant,0,6,5,3,2,3,1,3,3,3,3,False,12,False,1,2,18,1,infra & cloud,occasionnel,1,2
+151,34,femme,4505,divorcé(e),consulting,assistant de direction,6,12,1,0,3,2,2,2,3,3,3,False,15,False,1,3,6,4,infra & cloud,occasionnel,0,0
+152,37,homme,7428,célibataire,commercial,cadre commercial,2,12,5,3,3,3,3,4,1,3,3,False,12,False,0,3,3,3,infra & cloud,occasionnel,1,3
+153,34,femme,11631,célibataire,consulting,senior manager,2,14,11,10,3,2,3,1,4,3,3,False,12,False,0,6,5,3,transformation digitale,occasionnel,5,8
+154,36,femme,9738,marié(e),commercial,cadre commercial,0,10,9,7,2,3,3,4,3,3,3,False,14,False,1,6,11,2,entrepreunariat,frequent,2,8
+155,36,femme,2835,divorcé(e),consulting,consultant,5,7,1,0,1,3,1,4,1,3,4,False,22,False,1,2,3,2,infra & cloud,occasionnel,0,0
+158,43,homme,16959,marié(e),commercial,senior manager,1,25,25,12,3,3,4,4,4,4,3,True,12,False,2,3,26,2,infra & cloud,frequent,4,12
+159,30,homme,2613,divorcé(e),consulting,assistant de direction,1,10,10,7,1,1,1,3,3,2,4,False,25,False,3,2,23,3,infra & cloud,frequent,0,9
+160,33,homme,6146,marié(e),commercial,cadre commercial,0,8,7,7,3,3,2,2,1,4,3,False,13,False,1,2,22,2,marketing,aucun,0,7
+161,56,femme,4963,marié(e),consulting,assistant de direction,9,7,5,4,2,3,1,2,1,3,3,True,18,True,3,2,14,4,infra & cloud,occasionnel,4,3
+162,51,homme,19537,célibataire,consulting,directeur technique,7,23,20,18,1,3,5,3,3,3,3,False,13,False,0,5,6,3,infra & cloud,occasionnel,15,15
+163,31,homme,6172,marié(e),commercial,cadre commercial,4,12,7,7,2,1,2,3,2,2,3,True,18,True,0,3,6,4,infra & cloud,occasionnel,7,7
+164,26,femme,2368,marié(e),consulting,assistant de direction,1,5,5,4,3,2,1,2,3,2,3,False,19,False,0,3,6,3,autre,occasionnel,4,3
+165,58,femme,10312,marié(e),consulting,manager,1,40,40,10,4,3,3,4,4,2,3,False,12,True,1,3,23,4,transformation digitale,occasionnel,15,6
+167,19,homme,1675,célibataire,commercial,représentant commercial,1,0,0,0,4,3,1,3,4,2,3,True,19,True,0,2,22,1,marketing,occasionnel,0,0
+169,22,homme,2523,marié(e),consulting,consultant,0,3,2,1,3,3,1,4,3,3,3,False,14,False,1,2,2,1,entrepreunariat,occasionnel,2,1
+170,49,femme,6567,marié(e),consulting,tech lead,1,16,15,11,3,3,2,1,3,2,3,False,14,False,0,2,20,4,transformation digitale,occasionnel,5,11
+171,43,femme,4739,célibataire,consulting,assistant de direction,4,18,3,2,2,4,1,3,4,3,3,False,12,False,0,2,28,3,transformation digitale,frequent,1,2
+174,50,femme,9208,célibataire,commercial,cadre commercial,4,16,2,2,3,3,3,4,4,3,3,False,11,False,0,3,12,3,marketing,frequent,2,1
+175,31,femme,4559,marié(e),commercial,cadre commercial,3,4,2,2,2,1,2,3,3,3,3,True,11,True,1,2,20,3,infra & cloud,occasionnel,2,2
+176,41,homme,8189,divorcé(e),commercial,cadre commercial,3,12,9,7,3,3,3,3,3,3,3,True,13,False,1,2,9,1,infra & cloud,occasionnel,0,7
+177,26,femme,2942,marié(e),ressources humaines,ressources humaines,1,8,8,7,3,3,1,3,4,3,4,False,23,False,1,3,25,1,infra & cloud,occasionnel,5,7
+178,36,homme,4941,divorcé(e),consulting,tech lead,6,7,3,2,2,3,2,2,4,3,4,False,20,False,2,0,6,2,transformation digitale,occasionnel,0,1
+179,51,homme,10650,célibataire,consulting,tech lead,2,18,4,2,1,1,3,4,4,3,3,False,15,True,0,2,8,4,infra & cloud,frequent,0,3
+182,39,femme,5902,marié(e),commercial,cadre commercial,4,17,15,11,4,2,2,3,3,4,3,False,14,False,1,1,4,4,infra & cloud,occasionnel,5,9
+183,25,homme,8639,marié(e),commercial,cadre commercial,2,6,2,2,1,2,2,3,4,3,3,False,18,False,0,3,28,3,infra & cloud,occasionnel,2,2
+184,30,homme,6347,marié(e),ressources humaines,ressources humaines,0,12,11,9,3,3,2,4,4,1,3,True,19,False,0,2,9,3,ressources humaines,occasionnel,4,7
+190,32,femme,4200,célibataire,consulting,consultant,7,10,5,4,1,3,1,1,1,4,4,False,22,True,0,2,9,3,transformation digitale,occasionnel,0,4
+192,45,homme,3452,célibataire,consulting,assistant de direction,5,9,6,5,3,3,1,4,2,2,3,False,13,False,0,2,29,3,transformation digitale,occasionnel,0,3
+193,38,femme,4317,célibataire,consulting,assistant de direction,3,19,3,2,4,3,2,3,2,3,4,True,20,False,0,2,3,5,entrepreunariat,occasionnel,2,2
+194,30,femme,2632,célibataire,consulting,assistant de direction,1,5,5,4,1,3,1,3,3,2,3,False,14,False,0,4,18,3,infra & cloud,occasionnel,0,4
+195,32,homme,4668,divorcé(e),commercial,cadre commercial,0,9,8,7,4,1,2,4,4,4,3,False,17,False,3,2,9,2,transformation digitale,frequent,0,7
+197,30,femme,3204,divorcé(e),consulting,assistant de direction,5,8,3,2,4,3,1,1,4,3,3,False,14,False,1,3,5,3,entrepreunariat,occasionnel,2,2
+198,30,homme,2720,célibataire,consulting,consultant,0,6,5,3,2,2,1,4,4,3,3,False,13,False,0,3,2,1,transformation digitale,occasionnel,1,2
+199,41,homme,17181,divorcé(e),consulting,senior manager,4,21,7,6,4,2,4,1,2,2,3,False,13,False,1,2,10,3,infra & cloud,frequent,7,7
+200,41,homme,2238,marié(e),consulting,consultant,2,7,5,0,3,3,1,1,4,3,4,False,21,False,1,2,9,4,infra & cloud,occasionnel,1,4
+201,19,femme,1483,célibataire,consulting,consultant,1,1,1,0,2,3,1,2,4,3,3,False,14,False,0,3,3,1,transformation digitale,occasionnel,0,0
+202,40,femme,5605,divorcé(e),consulting,assistant de direction,1,20,20,7,2,3,2,2,1,3,3,False,11,False,1,2,26,3,transformation digitale,frequent,2,13
+204,35,homme,7295,marié(e),commercial,cadre commercial,1,10,10,8,3,3,3,2,1,3,3,False,13,False,2,3,1,5,marketing,occasionnel,0,6
+205,53,homme,2306,marié(e),commercial,représentant commercial,2,13,7,7,2,3,2,3,4,1,4,True,20,False,1,3,6,2,marketing,occasionnel,4,5
+206,45,homme,2348,divorcé(e),consulting,consultant,8,20,17,9,2,3,2,2,3,1,3,False,18,False,1,2,9,3,infra & cloud,occasionnel,0,15
+207,32,femme,8998,célibataire,commercial,cadre commercial,1,9,9,8,2,3,3,4,4,3,3,False,14,False,0,2,8,3,marketing,frequent,3,7
+208,29,homme,4319,marié(e),consulting,tech lead,1,10,10,7,4,3,2,3,1,3,3,False,13,False,1,1,1,1,entrepreunariat,aucun,0,9
+211,51,homme,6132,marié(e),consulting,tech lead,2,10,1,0,2,2,2,3,3,3,3,False,17,False,0,2,7,4,transformation digitale,occasionnel,0,0
+214,58,femme,3346,marié(e),consulting,assistant de direction,4,9,1,0,2,2,1,2,2,2,4,True,20,False,1,3,9,3,transformation digitale,occasionnel,0,0
+215,40,homme,10855,marié(e),commercial,cadre commercial,7,15,12,11,3,2,3,4,1,2,3,False,11,False,1,2,4,4,marketing,occasionnel,2,11
+216,34,femme,2231,marié(e),commercial,représentant commercial,6,6,4,3,3,3,1,3,4,3,3,False,18,False,1,3,2,4,marketing,frequent,1,2
+217,22,homme,2323,marié(e),consulting,assistant de direction,1,2,2,2,3,3,1,4,1,3,4,False,24,False,2,6,19,1,transformation digitale,occasionnel,2,2
+218,27,homme,2024,divorcé(e),consulting,assistant de direction,6,6,2,2,4,3,1,2,4,1,3,False,18,False,1,1,9,3,transformation digitale,aucun,2,2
+221,28,homme,2713,marié(e),consulting,assistant de direction,1,5,5,2,3,3,1,4,3,1,3,False,11,False,1,2,21,3,transformation digitale,occasionnel,0,2
+223,57,homme,9439,divorcé(e),consulting,manager,3,12,5,3,3,4,3,4,2,1,3,True,16,False,1,2,24,2,infra & cloud,occasionnel,1,4
+224,27,homme,2566,divorcé(e),consulting,assistant de direction,1,1,1,1,3,2,1,3,4,2,3,True,15,False,1,2,3,3,transformation digitale,aucun,0,1
+226,50,femme,19926,célibataire,consulting,senior manager,3,21,5,4,3,3,5,2,2,3,3,False,15,False,0,5,11,3,infra & cloud,occasionnel,4,4
+227,41,homme,2451,divorcé(e),consulting,assistant de direction,4,13,9,8,1,3,1,3,1,3,3,False,12,False,1,2,14,3,infra & cloud,occasionnel,1,8
+228,30,femme,9419,marié(e),commercial,cadre commercial,2,12,10,9,2,3,3,4,3,3,3,False,12,False,1,2,5,3,infra & cloud,occasionnel,7,4
+230,38,femme,8686,célibataire,commercial,cadre commercial,4,12,8,3,1,2,2,4,3,4,4,False,22,False,0,2,1,4,infra & cloud,occasionnel,0,7
+231,32,homme,3038,célibataire,consulting,assistant de direction,3,8,5,4,3,3,1,3,1,3,4,False,20,False,0,2,6,5,infra & cloud,occasionnel,1,4
+233,27,homme,3058,marié(e),consulting,assistant de direction,0,6,5,2,3,3,1,2,4,2,3,True,16,False,1,3,17,3,entrepreunariat,occasionnel,1,1
+235,19,femme,2325,célibataire,commercial,représentant commercial,0,1,0,0,3,1,1,1,1,4,4,False,21,True,0,5,1,1,entrepreunariat,frequent,0,0
+238,36,homme,2088,célibataire,consulting,consultant,4,13,8,7,4,3,1,2,3,2,3,False,12,False,0,3,3,2,transformation digitale,frequent,7,2
+239,30,homme,3072,divorcé(e),consulting,consultant,1,12,12,9,3,3,2,1,3,3,3,False,11,False,2,4,9,3,transformation digitale,aucun,6,10
+240,45,femme,5006,divorcé(e),commercial,cadre commercial,4,9,5,4,3,3,2,1,1,4,3,True,11,False,1,3,4,2,infra & cloud,occasionnel,0,3
+241,56,femme,4257,divorcé(e),consulting,assistant de direction,4,19,2,2,3,3,1,1,3,3,3,True,18,False,1,3,8,3,infra & cloud,occasionnel,2,2
+242,33,homme,2500,célibataire,consulting,assistant de direction,0,4,3,1,3,3,1,4,1,4,3,False,14,False,0,2,2,3,infra & cloud,occasionnel,0,2
+243,19,homme,1102,célibataire,consulting,consultant,1,1,1,0,2,2,1,4,3,2,4,False,22,True,0,3,2,3,infra & cloud,occasionnel,1,0
+244,46,femme,10453,divorcé(e),commercial,cadre commercial,1,24,24,13,2,3,3,1,3,3,4,False,25,False,3,2,1,2,marketing,occasionnel,15,7
+245,38,femme,2288,célibataire,consulting,consultant,1,2,2,2,3,3,1,4,3,3,3,False,12,False,0,3,9,2,infra & cloud,occasionnel,2,1
+246,31,femme,3929,marié(e),consulting,assistant de direction,8,7,4,2,3,3,1,4,3,3,4,True,23,False,1,0,12,1,transformation digitale,occasionnel,0,2
+247,34,femme,2311,célibataire,consulting,assistant de direction,2,9,3,2,4,3,1,2,4,3,3,False,15,False,0,3,27,2,transformation digitale,occasionnel,1,2
+248,41,femme,3140,célibataire,commercial,représentant commercial,1,4,4,3,2,3,1,2,4,2,4,True,22,True,0,5,20,2,marketing,occasionnel,0,2
+249,50,homme,3690,marié(e),consulting,consultant,2,5,3,2,3,2,1,3,4,2,3,False,15,False,1,2,1,3,transformation digitale,occasionnel,0,2
+250,53,femme,4450,divorcé(e),consulting,tech lead,1,5,4,2,4,4,2,1,3,3,3,False,11,False,2,3,13,2,transformation digitale,occasionnel,1,3
+252,33,femme,2756,marié(e),consulting,assistant de direction,1,8,8,7,4,3,1,2,4,3,3,False,13,False,1,5,14,3,transformation digitale,occasionnel,1,6
+253,40,femme,19033,marié(e),consulting,senior manager,1,21,20,8,4,3,5,3,2,3,3,False,14,False,1,2,4,1,transformation digitale,occasionnel,9,9
+254,55,homme,18722,célibataire,consulting,directeur technique,8,36,24,15,3,4,5,2,4,3,3,False,11,False,0,3,14,4,transformation digitale,occasionnel,2,15
+256,34,homme,9547,marié(e),consulting,tech lead,1,10,10,9,4,2,2,3,3,2,3,False,17,False,0,2,2,1,infra & cloud,frequent,1,9
+258,51,femme,13734,célibataire,consulting,manager,3,21,7,7,4,3,4,2,3,3,3,False,18,False,0,6,3,3,transformation digitale,occasionnel,1,0
+259,52,homme,19999,marié(e),consulting,senior manager,0,34,33,18,3,2,5,3,1,3,3,False,14,False,1,5,1,4,infra & cloud,occasionnel,11,9
+260,27,femme,2279,célibataire,consulting,assistant de direction,1,7,7,7,4,3,1,2,4,2,3,False,16,False,0,2,9,3,transformation digitale,occasionnel,0,3
+261,35,homme,5916,marié(e),consulting,tech lead,3,8,1,0,2,2,2,3,1,3,3,True,13,True,0,1,23,2,infra & cloud,occasionnel,0,1
+262,43,homme,2089,divorcé(e),consulting,assistant de direction,4,7,5,4,4,4,1,4,4,4,3,False,14,False,3,3,7,3,transformation digitale,aucun,2,2
+264,45,homme,16792,marié(e),consulting,senior manager,9,22,20,8,1,2,4,4,4,3,4,False,23,False,1,1,2,2,transformation digitale,aucun,11,8
+267,37,homme,3564,marié(e),consulting,assistant de direction,1,8,8,7,2,4,1,1,1,2,3,True,12,False,1,3,21,3,infra & cloud,occasionnel,1,7
+269,35,femme,4425,célibataire,consulting,consultant,5,10,6,2,2,3,2,2,4,3,3,False,11,False,0,5,2,3,transformation digitale,frequent,1,2
+270,42,femme,5265,divorcé(e),consulting,tech lead,2,11,5,3,3,3,2,3,2,3,3,False,16,False,1,5,21,2,transformation digitale,aucun,0,2
+271,38,homme,6553,marié(e),consulting,tech lead,9,14,1,0,4,3,2,3,2,3,3,False,14,False,0,3,2,4,infra & cloud,occasionnel,0,0
+273,38,homme,6261,marié(e),consulting,tech lead,3,9,7,7,4,3,2,4,1,1,3,False,18,False,1,3,29,3,entrepreunariat,occasionnel,1,7
+274,27,homme,4298,marié(e),consulting,tech lead,5,6,2,2,3,2,2,1,3,3,3,False,19,False,1,1,1,1,entrepreunariat,frequent,2,0
+275,49,homme,6804,divorcé(e),consulting,tech lead,1,7,7,7,4,3,2,4,1,3,3,True,15,False,2,0,18,4,infra & cloud,aucun,1,7
+277,34,homme,3815,divorcé(e),consulting,assistant de direction,1,5,5,3,4,3,1,3,4,4,3,True,17,False,1,4,10,4,transformation digitale,frequent,2,0
+281,40,homme,2741,marié(e),consulting,consultant,8,15,7,2,3,3,2,4,3,4,3,True,15,False,1,2,19,2,transformation digitale,occasionnel,3,7
+282,38,homme,6673,marié(e),consulting,manager,7,17,1,0,2,3,2,1,2,3,3,True,19,True,0,2,29,1,transformation digitale,occasionnel,0,0
+283,29,femme,7639,marié(e),commercial,cadre commercial,1,10,10,4,2,3,3,4,4,2,4,False,22,True,3,3,27,3,marketing,occasionnel,1,9
+284,22,homme,2328,divorcé(e),consulting,assistant de direction,1,4,4,2,4,4,1,2,1,2,3,True,16,False,1,2,5,3,infra & cloud,occasionnel,2,2
+286,36,femme,2153,célibataire,consulting,consultant,1,8,8,1,2,3,1,4,1,3,3,False,13,False,0,2,18,1,transformation digitale,frequent,1,7
+287,40,homme,4876,marié(e),consulting,manager,9,5,3,2,4,2,2,4,4,1,3,False,14,False,1,5,9,5,infra & cloud,aucun,0,2
+288,46,homme,9396,divorcé(e),consulting,manager,7,17,4,2,4,3,3,1,3,3,3,False,16,False,1,3,1,4,transformation digitale,occasionnel,0,3
+291,32,homme,10400,marié(e),commercial,cadre commercial,1,14,14,8,4,1,3,4,3,2,3,False,11,True,0,2,4,4,transformation digitale,occasionnel,9,8
+292,30,homme,8474,célibataire,consulting,tech lead,1,12,11,8,3,2,3,3,3,3,4,False,22,False,0,2,1,1,infra & cloud,aucun,5,8
+293,27,femme,9981,célibataire,commercial,cadre commercial,1,7,7,7,4,3,2,3,4,3,3,False,14,False,0,2,20,3,infra & cloud,frequent,0,7
+296,51,homme,12490,marié(e),consulting,directeur technique,5,16,10,9,2,2,3,2,4,1,3,False,16,False,2,5,8,4,infra & cloud,occasionnel,4,7
+297,30,femme,2657,célibataire,consulting,assistant de direction,5,8,5,2,4,3,1,1,3,3,3,True,11,True,0,5,3,3,entrepreunariat,occasionnel,0,4
+298,41,femme,13591,célibataire,commercial,senior manager,3,16,1,0,4,3,3,4,3,3,3,True,18,False,0,3,6,3,infra & cloud,occasionnel,0,0
+299,30,femme,6696,célibataire,commercial,cadre commercial,5,9,6,3,3,2,2,1,3,2,3,False,15,True,0,5,26,4,marketing,frequent,0,1
+300,29,homme,2058,célibataire,consulting,assistant de direction,0,7,6,2,3,3,1,3,4,2,3,False,14,True,0,1,1,3,entrepreunariat,occasionnel,1,5
+302,45,femme,8865,célibataire,commercial,cadre commercial,6,23,19,7,4,2,3,4,4,3,3,False,12,False,0,2,6,3,transformation digitale,aucun,12,8
+303,54,femme,5940,marié(e),commercial,cadre commercial,2,16,6,2,4,3,2,1,4,3,3,False,14,False,1,4,3,3,marketing,occasionnel,0,5
+304,36,homme,5914,célibataire,consulting,consultant,8,16,13,11,4,3,2,2,4,4,3,False,16,False,0,3,5,2,infra & cloud,occasionnel,3,7
+305,33,femme,2622,marié(e),consulting,assistant de direction,6,7,3,2,3,2,1,2,4,3,4,False,21,False,0,3,4,4,transformation digitale,occasionnel,1,1
+306,37,homme,12185,divorcé(e),consulting,directeur technique,1,10,10,8,2,3,3,4,3,3,3,True,14,False,3,1,11,3,autre,frequent,0,7
+307,38,homme,10609,divorcé(e),commercial,cadre commercial,0,17,16,10,1,3,3,3,3,2,3,False,12,False,2,6,3,3,infra & cloud,occasionnel,5,13
+308,31,homme,4345,marié(e),consulting,tech lead,0,6,5,4,3,1,2,3,4,3,3,False,12,False,1,2,1,4,transformation digitale,aucun,1,4
+309,59,homme,2177,marié(e),consulting,assistant de direction,3,7,1,0,3,2,1,4,1,3,3,False,17,False,1,6,3,3,infra & cloud,occasionnel,0,0
+311,37,homme,2793,divorcé(e),commercial,représentant commercial,4,13,9,8,1,3,1,4,3,3,3,False,17,False,1,2,4,4,marketing,frequent,5,8
+312,29,femme,7918,marié(e),commercial,cadre commercial,1,11,11,10,2,3,3,4,4,3,3,False,14,False,1,5,1,1,transformation digitale,frequent,4,1
+314,35,femme,8789,célibataire,commercial,cadre commercial,1,10,10,7,3,3,3,3,1,4,3,False,14,False,0,3,1,3,marketing,frequent,0,8
+315,29,homme,2389,célibataire,consulting,assistant de direction,1,4,4,3,3,2,1,4,3,2,3,True,13,True,0,3,18,1,transformation digitale,occasionnel,0,1
+316,52,femme,3212,célibataire,consulting,consultant,7,6,2,2,3,2,1,4,2,2,3,False,15,False,0,3,2,3,infra & cloud,occasionnel,2,2
+319,42,homme,19232,marié(e),consulting,senior manager,1,22,22,17,3,3,5,4,4,3,3,False,11,False,0,3,4,2,entrepreunariat,occasionnel,11,15
+321,59,homme,2267,marié(e),ressources humaines,ressources humaines,8,7,2,2,2,3,1,3,4,2,3,False,17,False,0,2,6,2,transformation digitale,occasionnel,2,2
+323,50,femme,19517,divorcé(e),commercial,senior manager,3,32,7,0,4,3,5,4,3,2,3,False,11,False,1,3,1,4,transformation digitale,occasionnel,0,6
+325,33,homme,2436,marié(e),consulting,consultant,5,8,5,4,3,3,1,4,3,1,3,True,13,True,1,2,14,3,transformation digitale,occasionnel,0,4
+327,43,femme,16064,marié(e),commercial,senior manager,5,22,17,13,4,3,4,4,3,3,4,True,22,False,1,3,16,3,marketing,occasionnel,1,9
+328,33,femme,2707,marié(e),consulting,consultant,7,13,9,7,1,3,1,1,1,4,4,False,20,True,0,3,2,2,infra & cloud,occasionnel,1,7
+329,52,homme,19068,célibataire,commercial,senior manager,1,33,33,7,1,2,5,3,4,4,3,True,18,False,0,2,2,4,infra & cloud,aucun,15,12
+330,32,femme,3931,marié(e),commercial,représentant commercial,2,6,4,3,3,3,1,2,1,3,3,False,11,False,1,5,4,2,infra & cloud,occasionnel,1,2
+331,32,homme,3730,célibataire,consulting,consultant,0,4,3,2,4,2,1,3,4,1,3,True,14,True,0,2,1,3,infra & cloud,occasionnel,1,2
+332,39,femme,2232,divorcé(e),consulting,consultant,7,7,3,2,3,3,1,3,3,3,3,False,14,False,3,1,1,4,transformation digitale,occasionnel,1,2
+333,32,homme,4465,marié(e),commercial,cadre commercial,0,4,3,2,3,3,2,4,1,3,3,False,18,False,0,2,26,4,marketing,aucun,2,2
+334,41,homme,3072,divorcé(e),consulting,assistant de direction,2,17,1,0,3,3,2,1,1,2,3,False,16,False,2,2,19,2,infra & cloud,occasionnel,0,0
+335,40,homme,3319,divorcé(e),consulting,assistant de direction,1,9,9,8,1,3,2,4,1,3,3,False,17,False,2,3,24,2,entrepreunariat,occasionnel,4,7
+336,45,homme,19202,marié(e),consulting,senior manager,0,25,24,0,3,4,5,4,3,3,3,False,11,False,1,2,1,3,autre,occasionnel,1,7
+337,31,homme,13675,divorcé(e),consulting,directeur technique,9,9,2,2,2,3,3,3,1,3,3,False,12,False,1,3,3,4,transformation digitale,frequent,2,2
+338,33,femme,2911,marié(e),consulting,assistant de direction,1,2,2,2,3,2,1,4,3,2,3,False,13,False,1,2,5,4,infra & cloud,occasionnel,0,2
+339,34,homme,5957,marié(e),consulting,tech lead,6,13,11,9,4,2,2,1,2,3,3,False,13,False,1,3,2,4,infra & cloud,occasionnel,5,9
+340,37,femme,3920,marié(e),consulting,assistant de direction,2,17,3,1,3,2,1,1,1,2,3,False,14,False,1,2,1,2,transformation digitale,occasionnel,0,2
+341,45,homme,6434,marié(e),consulting,tech lead,4,9,3,2,1,4,2,3,4,3,3,False,17,False,1,1,7,4,infra & cloud,frequent,0,2
+342,37,homme,10048,divorcé(e),consulting,tech lead,6,17,1,0,1,3,3,3,2,3,3,False,11,True,2,5,10,3,transformation digitale,frequent,0,0
+343,39,femme,10938,célibataire,consulting,manager,0,20,19,6,3,3,3,3,4,3,4,False,25,False,0,1,2,4,entrepreunariat,frequent,11,8
+346,29,homme,2340,célibataire,consulting,assistant de direction,1,6,6,5,3,3,1,4,1,3,3,False,19,False,0,1,15,3,infra & cloud,occasionnel,1,5
+347,42,femme,6545,célibataire,consulting,assistant de direction,3,10,3,2,4,4,2,1,3,3,3,True,13,False,0,1,17,2,infra & cloud,occasionnel,0,2
+349,29,homme,6931,divorcé(e),commercial,cadre commercial,2,10,3,2,4,3,2,4,4,3,3,False,14,False,1,2,20,2,marketing,occasionnel,0,2
+350,25,femme,4898,marié(e),consulting,tech lead,0,5,4,2,1,3,2,3,4,3,3,False,12,False,2,3,1,3,infra & cloud,occasionnel,1,2
+351,42,femme,2593,divorcé(e),consulting,consultant,0,10,9,6,4,2,1,1,3,3,3,True,11,False,1,4,2,3,transformation digitale,occasionnel,7,8
+352,40,homme,19436,divorcé(e),consulting,directeur technique,0,22,21,7,1,3,5,3,4,3,3,False,19,False,1,5,2,2,transformation digitale,occasionnel,3,9
+353,51,homme,2723,marié(e),consulting,assistant de direction,1,1,1,0,3,3,1,4,2,2,3,False,11,False,0,0,1,3,infra & cloud,occasionnel,0,0
+355,31,homme,3479,célibataire,consulting,consultant,0,6,5,4,3,2,1,2,2,4,3,False,11,True,0,2,29,2,transformation digitale,frequent,1,4
+359,32,homme,2794,marié(e),consulting,consultant,1,5,5,1,2,4,1,2,3,1,4,False,20,False,0,3,7,3,infra & cloud,frequent,0,3
+361,38,homme,5249,marié(e),commercial,cadre commercial,3,13,8,7,4,2,2,4,4,3,3,False,18,False,1,0,2,2,infra & cloud,aucun,7,5
+362,32,homme,2176,célibataire,consulting,consultant,4,9,6,2,4,2,2,1,4,3,3,False,13,False,0,5,2,1,entrepreunariat,occasionnel,0,4
+363,46,femme,16872,marié(e),commercial,senior manager,3,28,7,7,3,1,4,2,2,2,3,True,12,False,1,2,2,3,entrepreunariat,occasionnel,7,7
+364,28,homme,3485,célibataire,consulting,consultant,2,5,0,0,1,3,1,3,3,1,3,False,11,True,0,5,2,4,infra & cloud,occasionnel,0,0
+366,29,homme,6644,marié(e),commercial,cadre commercial,2,10,0,0,1,2,2,2,2,3,3,False,19,False,2,2,2,3,transformation digitale,occasionnel,0,0
+367,31,homme,5582,marié(e),consulting,manager,0,10,9,0,2,2,2,4,2,3,4,False,21,False,1,2,23,3,transformation digitale,occasionnel,7,8
+369,25,homme,4000,divorcé(e),consulting,manager,1,6,6,3,2,4,2,1,4,3,3,False,12,False,2,2,5,2,infra & cloud,aucun,1,5
+372,45,homme,13496,marié(e),consulting,manager,0,21,20,7,3,3,4,4,2,3,3,True,14,False,0,2,20,2,transformation digitale,occasionnel,4,10
+373,36,homme,3210,marié(e),consulting,consultant,0,16,15,13,4,3,1,4,3,3,3,False,11,False,1,4,6,3,infra & cloud,occasionnel,10,11
+374,55,homme,19045,célibataire,consulting,senior manager,0,37,36,10,4,3,5,1,3,3,3,True,14,False,0,2,1,3,transformation digitale,occasionnel,4,13
+376,47,homme,11849,marié(e),consulting,senior manager,1,10,10,7,1,3,3,2,4,2,3,True,12,True,1,2,29,4,infra & cloud,aucun,9,9
+377,28,homme,2070,marié(e),consulting,assistant de direction,1,5,5,2,4,3,1,4,4,2,4,False,23,False,1,3,9,3,transformation digitale,occasionnel,0,4
+378,37,homme,6502,marié(e),commercial,cadre commercial,4,7,5,4,3,3,2,4,2,4,3,False,14,False,1,5,6,4,transformation digitale,occasionnel,0,1
+379,21,homme,3230,célibataire,consulting,assistant de direction,1,3,3,2,4,2,1,3,1,4,3,False,17,False,0,4,3,2,transformation digitale,occasionnel,1,0
+380,37,femme,13603,divorcé(e),consulting,directeur technique,2,15,5,2,1,3,3,4,1,3,3,True,18,False,2,2,1,4,transformation digitale,aucun,0,2
+381,35,femme,11996,divorcé(e),consulting,senior manager,7,10,7,7,2,4,3,2,2,2,3,False,18,False,1,6,22,3,infra & cloud,occasionnel,6,2
+382,38,femme,5605,divorcé(e),commercial,cadre commercial,1,8,8,0,1,4,2,1,3,3,4,True,24,False,1,3,7,2,transformation digitale,occasionnel,7,7
+384,26,femme,6397,divorcé(e),consulting,tech lead,1,6,6,5,3,3,2,2,1,1,4,False,20,False,1,6,1,3,infra & cloud,frequent,1,4
+385,50,homme,19144,divorcé(e),consulting,directeur technique,3,28,10,4,1,3,5,2,1,2,3,False,14,False,2,4,4,1,infra & cloud,occasionnel,1,6
+386,53,homme,17584,marié(e),consulting,directeur technique,3,21,5,3,3,3,4,3,4,2,3,True,16,False,3,5,3,4,transformation digitale,occasionnel,1,3
+387,42,homme,4907,marié(e),commercial,cadre commercial,1,20,20,16,2,3,2,3,3,3,4,False,25,False,0,3,1,1,infra & cloud,occasionnel,11,6
+388,29,homme,4554,célibataire,commercial,cadre commercial,1,10,10,7,2,3,2,4,1,2,3,False,18,False,0,3,2,2,infra & cloud,frequent,0,9
+389,55,homme,5415,marié(e),consulting,consultant,3,12,10,7,2,3,2,4,4,3,3,True,19,False,1,4,20,2,entrepreunariat,occasionnel,0,8
+390,26,homme,4741,marié(e),consulting,manager,1,5,5,3,1,3,2,1,3,3,3,True,13,False,1,3,11,2,transformation digitale,frequent,3,3
+391,37,femme,2115,célibataire,consulting,assistant de direction,1,17,17,12,4,3,1,4,2,3,3,False,12,False,0,3,1,3,infra & cloud,occasionnel,5,7
+392,44,homme,3161,divorcé(e),consulting,consultant,3,19,1,0,4,3,1,3,4,1,4,True,22,True,1,0,24,3,infra & cloud,frequent,0,0
+393,38,homme,5745,divorcé(e),consulting,manager,9,10,2,2,4,3,2,4,2,3,3,False,14,False,1,2,23,4,infra & cloud,occasionnel,1,2
+394,26,homme,2373,divorcé(e),consulting,consultant,2,5,3,2,1,3,1,2,4,3,3,True,13,True,1,2,16,4,transformation digitale,occasionnel,0,2
+395,28,femme,3310,célibataire,consulting,assistant de direction,1,5,5,3,4,3,1,4,4,3,4,False,21,False,0,3,8,2,infra & cloud,occasionnel,0,2
+396,49,femme,18665,célibataire,consulting,directeur technique,9,22,3,2,3,3,5,1,4,3,3,True,11,False,0,4,10,4,infra & cloud,frequent,1,2
+397,36,homme,4485,célibataire,consulting,assistant de direction,4,10,8,0,3,3,2,2,4,3,3,False,12,False,0,2,3,3,entrepreunariat,occasionnel,7,7
+399,31,femme,2789,divorcé(e),commercial,représentant commercial,1,2,2,2,4,3,1,2,3,2,3,False,11,False,1,5,5,3,marketing,frequent,2,2
+401,26,homme,5828,célibataire,commercial,cadre commercial,1,8,8,7,4,2,2,4,2,3,3,True,12,True,0,0,4,4,marketing,occasionnel,7,4
+403,37,homme,2326,marié(e),consulting,assistant de direction,1,4,4,2,2,3,1,4,3,2,3,True,12,False,3,3,9,3,transformation digitale,frequent,1,2
+404,42,femme,13525,marié(e),commercial,cadre commercial,5,23,20,4,3,3,4,2,4,4,3,False,14,False,1,2,26,3,marketing,frequent,4,8
+405,18,homme,1420,célibataire,consulting,consultant,1,0,0,0,3,3,1,3,3,3,3,False,13,True,0,2,3,3,infra & cloud,occasionnel,0,0
+406,35,homme,8020,marié(e),commercial,cadre commercial,0,12,11,9,3,3,3,2,3,2,3,False,15,False,2,3,16,3,marketing,occasionnel,6,9
+407,36,homme,3688,marié(e),consulting,consultant,4,4,1,0,3,4,1,4,4,3,3,False,18,False,2,2,18,4,infra & cloud,frequent,0,0
+408,51,homme,5482,divorcé(e),consulting,tech lead,5,13,4,1,4,1,2,2,4,3,3,False,18,False,1,3,2,3,transformation digitale,occasionnel,1,2
+410,41,homme,16015,célibataire,commercial,senior manager,1,22,22,10,4,3,4,2,2,3,3,False,19,False,0,2,2,4,infra & cloud,occasionnel,0,4
+411,18,femme,1200,célibataire,commercial,représentant commercial,1,0,0,0,4,2,1,3,1,3,3,False,12,False,0,2,10,3,transformation digitale,occasionnel,0,0
+412,28,homme,5661,célibataire,consulting,manager,0,9,8,3,2,4,2,1,3,3,3,False,19,False,0,2,16,2,transformation digitale,occasionnel,0,7
+416,31,homme,6929,marié(e),commercial,cadre commercial,4,10,8,7,2,4,2,4,2,2,3,False,11,False,1,3,7,3,entrepreunariat,occasionnel,7,7
+417,39,homme,9613,divorcé(e),consulting,manager,0,19,18,10,3,4,3,4,1,2,3,False,17,False,3,5,1,3,transformation digitale,occasionnel,3,7
+419,36,femme,5674,marié(e),consulting,consultant,7,11,9,8,2,3,2,2,3,3,3,False,15,False,1,3,24,4,infra & cloud,aucun,0,8
+420,32,homme,5484,marié(e),commercial,cadre commercial,1,13,13,8,4,2,2,3,3,2,3,False,14,False,1,3,7,3,infra & cloud,occasionnel,4,8
+421,38,femme,12061,marié(e),consulting,directeur technique,3,19,10,8,1,2,3,2,3,3,3,False,17,False,1,2,25,2,infra & cloud,occasionnel,0,1
+422,58,homme,5660,divorcé(e),consulting,manager,2,12,5,3,4,1,2,3,4,3,3,True,13,False,1,2,1,4,infra & cloud,aucun,1,2
+423,31,homme,4821,marié(e),consulting,assistant de direction,0,6,5,2,3,3,1,4,3,3,3,True,12,False,1,4,5,4,entrepreunariat,occasionnel,0,3
+424,31,homme,6410,marié(e),ressources humaines,ressources humaines,3,9,2,2,1,2,2,1,4,3,3,False,12,False,0,1,2,3,ressources humaines,occasionnel,1,0
+425,45,homme,5210,divorcé(e),consulting,consultant,1,24,24,9,1,3,3,1,1,3,3,False,18,False,1,2,7,3,infra & cloud,frequent,9,11
+426,31,homme,2695,divorcé(e),consulting,assistant de direction,0,3,2,2,3,3,1,4,2,1,3,True,18,False,1,2,2,4,infra & cloud,occasionnel,2,2
+428,33,femme,11878,marié(e),consulting,senior manager,6,12,10,6,4,3,3,2,2,3,3,False,11,False,2,2,5,4,infra & cloud,frequent,8,8
+429,39,homme,17068,marié(e),consulting,senior manager,1,21,21,9,3,3,4,1,4,3,3,True,14,False,0,3,10,1,transformation digitale,occasionnel,11,10
+430,43,femme,2455,célibataire,consulting,consultant,0,9,8,7,3,3,1,4,1,3,3,False,19,False,0,5,10,4,infra & cloud,frequent,1,7
+431,49,femme,13964,célibataire,consulting,manager,7,25,7,1,3,2,4,3,4,3,3,True,12,False,0,2,1,2,entrepreunariat,occasionnel,0,7
+433,52,homme,4941,marié(e),consulting,assistant de direction,2,11,8,2,3,2,2,2,1,2,3,False,15,True,0,3,8,4,transformation digitale,occasionnel,7,7
+434,27,femme,2478,célibataire,consulting,assistant de direction,1,4,4,3,3,3,1,2,2,2,3,True,12,False,0,2,5,3,infra & cloud,occasionnel,1,2
+436,32,femme,5228,marié(e),commercial,cadre commercial,1,13,13,12,3,2,2,2,4,3,3,True,11,False,0,2,8,2,entrepreunariat,occasionnel,11,9
+437,27,homme,4478,célibataire,commercial,cadre commercial,1,5,5,4,4,3,2,3,1,3,3,True,11,False,0,3,2,3,infra & cloud,occasionnel,0,4
+438,31,homme,7547,divorcé(e),commercial,cadre commercial,4,13,7,7,4,3,2,4,4,3,3,False,12,False,3,3,7,3,marketing,occasionnel,1,7
+439,32,femme,5055,célibataire,consulting,assistant de direction,7,10,7,7,1,4,2,4,3,2,3,False,16,False,0,0,2,4,transformation digitale,occasionnel,0,7
+440,28,homme,3464,marié(e),consulting,assistant de direction,5,5,3,2,1,1,1,4,4,2,3,True,13,True,0,4,2,4,transformation digitale,occasionnel,2,2
+441,30,femme,5775,marié(e),consulting,assistant de direction,1,11,10,8,4,3,2,4,4,3,3,False,13,False,2,2,28,2,transformation digitale,occasionnel,1,9
+442,31,femme,8943,marié(e),consulting,tech lead,1,10,10,9,3,2,3,3,1,3,4,False,24,False,1,2,7,2,infra & cloud,frequent,8,9
+444,39,homme,19272,marié(e),consulting,senior manager,1,21,21,9,3,2,5,4,1,3,3,False,15,False,1,2,7,2,transformation digitale,frequent,13,3
+445,39,femme,5238,marié(e),commercial,cadre commercial,4,12,1,0,4,3,2,3,1,2,3,True,18,True,0,3,3,2,transformation digitale,occasionnel,0,0
+446,33,homme,4682,célibataire,commercial,cadre commercial,3,9,7,7,2,2,2,4,3,2,3,False,14,False,0,6,10,3,marketing,frequent,0,1
+447,47,homme,18300,marié(e),consulting,directeur technique,4,21,3,2,4,3,5,3,2,3,3,False,11,False,1,2,5,5,infra & cloud,occasionnel,1,1
+448,43,femme,5257,divorcé(e),consulting,consultant,1,9,9,7,3,2,2,3,2,4,3,False,11,False,1,3,10,4,infra & cloud,frequent,0,0
+449,27,homme,6349,marié(e),commercial,cadre commercial,0,6,5,4,3,3,2,2,4,3,3,True,13,False,1,0,1,1,marketing,aucun,1,4
+450,54,femme,4869,célibataire,consulting,assistant de direction,3,20,4,3,4,3,2,3,4,2,3,False,12,False,0,4,20,4,infra & cloud,frequent,0,3
+451,43,femme,9985,marié(e),consulting,manager,8,10,1,0,3,3,3,1,1,2,3,False,16,False,1,1,7,3,infra & cloud,occasionnel,0,0
+452,45,homme,3697,marié(e),consulting,assistant de direction,9,12,10,9,4,3,2,4,1,3,3,False,14,False,2,3,8,4,autre,occasionnel,9,8
+453,40,homme,7457,marié(e),commercial,cadre commercial,2,6,4,3,2,1,2,4,3,2,4,True,22,False,3,2,1,2,transformation digitale,occasionnel,0,2
+454,29,homme,2119,marié(e),consulting,consultant,1,7,7,7,2,1,1,1,4,2,3,True,11,True,0,4,8,4,autre,occasionnel,0,7
+455,29,homme,3983,célibataire,consulting,consultant,0,4,3,2,2,2,1,4,3,3,3,False,17,False,0,2,9,5,autre,occasionnel,2,2
+456,30,femme,6118,divorcé(e),commercial,cadre commercial,1,10,10,9,4,2,2,3,3,3,3,False,13,False,3,2,5,3,marketing,occasionnel,1,2
+458,27,femme,6214,marié(e),commercial,cadre commercial,1,8,8,7,2,3,2,2,1,3,3,False,18,False,1,3,8,4,marketing,occasionnel,0,7
+460,37,homme,6347,divorcé(e),consulting,tech lead,7,8,6,2,4,3,2,4,3,2,3,False,16,False,2,2,5,2,transformation digitale,occasionnel,0,4
+461,38,homme,11510,divorcé(e),consulting,directeur technique,0,12,11,10,3,2,3,4,2,3,3,True,14,False,1,3,15,2,infra & cloud,occasionnel,2,9
+462,31,femme,7143,célibataire,consulting,tech lead,1,11,11,9,3,3,3,4,3,2,3,True,14,False,0,2,7,4,transformation digitale,occasionnel,4,10
+463,29,femme,8268,divorcé(e),commercial,cadre commercial,1,7,7,7,4,2,2,2,1,3,3,True,14,False,2,2,10,1,marketing,occasionnel,1,7
+464,35,homme,8095,célibataire,consulting,tech lead,0,17,16,6,3,3,3,2,4,3,3,False,13,False,0,5,5,4,entrepreunariat,occasionnel,0,13
+465,23,homme,2904,divorcé(e),consulting,assistant de direction,1,4,4,2,3,3,1,4,3,2,3,False,12,False,2,2,26,1,infra & cloud,occasionnel,0,2
+466,41,homme,6032,célibataire,consulting,tech lead,6,8,5,4,4,2,2,2,4,3,3,True,15,False,0,3,6,3,transformation digitale,occasionnel,1,2
+467,47,homme,2976,célibataire,commercial,représentant commercial,3,5,0,0,2,3,2,3,1,3,3,False,19,False,0,3,4,1,transformation digitale,frequent,0,0
+468,42,femme,15992,célibataire,consulting,directeur technique,2,16,1,0,1,3,4,4,2,3,3,False,14,False,0,2,23,5,infra & cloud,occasionnel,0,0
+469,29,homme,4649,marié(e),commercial,cadre commercial,1,4,4,3,4,3,2,3,1,2,3,False,14,False,1,3,2,3,infra & cloud,aucun,0,2
+470,42,homme,2696,divorcé(e),ressources humaines,ressources humaines,0,4,3,2,3,3,1,3,3,3,3,True,11,False,1,5,2,1,entrepreunariat,occasionnel,1,0
+471,32,femme,2370,marié(e),consulting,consultant,1,8,8,0,3,3,1,2,3,3,3,False,13,False,1,4,2,3,transformation digitale,occasionnel,0,7
+473,48,femme,12504,marié(e),commercial,senior manager,3,15,0,0,1,3,3,3,2,1,4,False,21,False,1,3,29,1,transformation digitale,occasionnel,0,0
+474,37,homme,5974,divorcé(e),consulting,assistant de direction,4,13,7,7,3,4,2,1,1,3,3,True,13,False,2,2,6,3,transformation digitale,occasionnel,6,7
+475,30,femme,4736,marié(e),commercial,cadre commercial,7,4,2,2,4,3,2,3,2,4,3,True,12,False,1,2,25,2,entrepreunariat,aucun,2,2
+476,26,homme,5296,marié(e),commercial,cadre commercial,1,8,8,7,3,3,2,3,2,3,3,False,17,False,1,3,1,3,infra & cloud,occasionnel,7,7
+477,42,homme,6781,célibataire,consulting,manager,3,14,1,0,1,2,2,4,2,3,4,False,23,False,0,6,2,4,autre,occasionnel,0,0
+478,21,femme,2174,célibataire,commercial,représentant commercial,1,3,3,2,1,2,1,2,3,3,3,True,11,True,0,3,1,1,entrepreunariat,frequent,1,2
+479,36,femme,6653,célibataire,commercial,cadre commercial,4,7,1,0,4,3,2,4,2,3,3,False,15,False,0,6,1,5,transformation digitale,aucun,0,0
+481,36,homme,9699,marié(e),commercial,cadre commercial,4,16,13,9,1,2,3,4,1,3,3,False,11,False,1,2,3,4,transformation digitale,frequent,1,12
+482,57,homme,6755,marié(e),consulting,manager,2,15,3,2,4,3,2,3,3,3,3,False,11,False,0,2,1,4,transformation digitale,occasionnel,1,2
+483,40,femme,2213,marié(e),consulting,consultant,3,10,7,7,4,4,1,3,3,3,3,True,13,False,1,3,10,4,infra & cloud,occasionnel,1,7
+484,21,homme,2610,célibataire,commercial,représentant commercial,1,3,3,2,1,3,1,4,3,2,4,False,24,False,0,3,9,2,transformation digitale,aucun,2,2
+485,33,femme,2851,célibataire,commercial,représentant commercial,1,1,1,0,4,3,1,3,2,3,3,True,13,True,0,2,5,3,marketing,occasionnel,0,0
+486,37,femme,3452,marié(e),consulting,consultant,6,17,5,4,3,3,1,1,2,3,4,False,20,False,1,3,10,3,transformation digitale,occasionnel,0,3
+487,46,femme,5258,marié(e),consulting,tech lead,2,7,1,0,3,3,2,3,3,4,3,False,14,False,0,2,7,4,transformation digitale,aucun,0,0
+488,41,homme,9355,célibataire,commercial,cadre commercial,1,8,8,7,1,3,2,2,3,3,3,False,18,True,0,5,4,3,marketing,frequent,7,7
+491,50,homme,10496,célibataire,consulting,manager,6,20,4,3,4,2,3,4,4,3,3,False,15,False,0,2,10,3,entrepreunariat,occasionnel,1,3
+492,40,homme,6380,marié(e),commercial,cadre commercial,2,8,6,4,3,2,2,3,1,3,3,True,12,True,2,6,22,2,marketing,occasionnel,1,0
+493,31,homme,2657,célibataire,consulting,assistant de direction,0,3,2,2,3,2,1,2,4,3,3,True,16,False,0,5,9,4,infra & cloud,occasionnel,2,2
+494,21,femme,2716,célibataire,commercial,représentant commercial,1,1,1,0,3,4,1,2,4,3,3,False,15,True,0,0,12,3,infra & cloud,occasionnel,0,0
+495,29,homme,2201,célibataire,consulting,assistant de direction,9,6,3,2,4,3,1,4,4,3,3,False,16,False,0,4,23,3,infra & cloud,occasionnel,1,2
+496,35,homme,6540,célibataire,consulting,manager,9,10,1,1,3,2,2,2,3,3,3,False,19,False,0,5,9,4,infra & cloud,occasionnel,0,0
+497,27,homme,3816,divorcé(e),consulting,consultant,1,5,5,2,4,3,1,2,2,3,3,False,11,False,1,2,1,2,transformation digitale,occasionnel,0,4
+498,28,homme,5253,célibataire,commercial,cadre commercial,1,7,7,5,2,3,2,4,4,3,3,False,16,False,0,1,9,4,infra & cloud,occasionnel,0,7
+499,49,homme,10965,célibataire,consulting,manager,8,26,5,2,2,2,3,3,3,3,4,False,24,False,0,2,7,3,autre,occasionnel,0,0
+500,51,femme,4936,marié(e),commercial,cadre commercial,4,18,7,7,3,3,2,4,3,2,3,False,11,False,1,2,14,2,infra & cloud,occasionnel,0,7
+501,36,femme,2543,marié(e),consulting,assistant de direction,4,6,2,2,4,3,1,3,2,3,3,False,13,False,1,3,2,3,infra & cloud,occasionnel,2,2
+502,34,homme,5304,célibataire,commercial,cadre commercial,8,9,5,2,1,4,2,4,2,2,3,True,13,True,0,3,19,3,marketing,aucun,0,4
+505,55,femme,16659,célibataire,consulting,senior manager,2,30,5,4,3,3,4,4,3,3,3,True,13,False,0,2,2,3,infra & cloud,occasionnel,1,2
+507,24,femme,4260,divorcé(e),commercial,cadre commercial,1,5,5,2,4,3,2,3,4,4,3,True,12,False,1,2,10,4,marketing,occasionnel,0,3
+508,30,homme,2476,marié(e),commercial,représentant commercial,1,1,1,0,3,3,1,2,1,3,3,False,18,False,1,3,2,1,entrepreunariat,occasionnel,0,0
+510,26,homme,3102,célibataire,consulting,assistant de direction,0,7,6,4,3,3,1,1,3,3,4,False,22,True,0,2,3,1,entrepreunariat,frequent,0,4
+511,22,femme,2244,marié(e),consulting,assistant de direction,1,2,2,1,1,3,1,2,4,3,3,False,13,False,1,1,11,3,transformation digitale,occasionnel,1,2
+513,36,homme,7596,marié(e),commercial,cadre commercial,1,10,10,9,2,2,3,3,2,3,3,False,13,False,2,2,2,2,transformation digitale,occasionnel,9,0
+514,30,homme,2285,célibataire,consulting,assistant de direction,9,3,1,0,3,3,1,4,3,3,4,True,23,True,0,4,4,3,entrepreunariat,frequent,0,0
+515,37,femme,3034,divorcé(e),consulting,consultant,1,18,18,7,4,3,1,1,3,2,3,False,12,False,1,2,14,3,infra & cloud,occasionnel,12,17
+516,40,femme,5715,divorcé(e),commercial,cadre commercial,7,8,5,4,4,3,2,2,3,3,3,False,12,False,2,5,2,2,marketing,occasionnel,1,3
+517,42,femme,2576,divorcé(e),consulting,consultant,3,8,5,2,2,3,1,1,2,3,3,False,16,False,1,5,1,4,infra & cloud,occasionnel,1,2
+518,37,homme,4197,célibataire,consulting,tech lead,2,18,1,0,3,3,2,2,4,2,3,True,12,False,0,2,10,4,infra & cloud,occasionnel,0,1
+520,43,homme,14336,divorcé(e),consulting,directeur technique,1,25,25,10,1,2,4,2,3,3,3,False,11,False,1,3,12,3,infra & cloud,occasionnel,3,9
+521,40,femme,3448,marié(e),consulting,consultant,6,20,1,0,2,2,2,3,2,3,4,False,22,False,1,3,2,3,transformation digitale,occasionnel,0,0
+522,54,homme,19406,marié(e),consulting,directeur technique,4,24,4,2,1,3,5,1,3,2,3,False,11,False,1,4,5,2,transformation digitale,occasionnel,1,2
+523,34,femme,6538,marié(e),commercial,cadre commercial,9,6,3,2,3,3,2,3,1,3,3,False,15,False,1,3,4,4,marketing,aucun,1,2
+524,31,femme,4306,marié(e),consulting,tech lead,1,13,13,10,2,3,2,1,2,1,3,False,12,False,1,5,7,2,transformation digitale,occasionnel,3,12
+525,43,homme,2258,marié(e),consulting,consultant,7,8,3,2,4,3,1,4,1,3,4,False,20,False,1,1,21,3,transformation digitale,frequent,1,2
+526,43,femme,4522,divorcé(e),consulting,manager,4,8,5,2,3,3,2,3,4,3,3,True,14,False,0,3,8,4,autre,occasionnel,0,2
+527,25,femme,4487,célibataire,commercial,cadre commercial,1,5,5,4,2,2,2,4,2,3,3,True,11,False,0,3,4,2,infra & cloud,occasionnel,1,3
+529,37,femme,4449,marié(e),consulting,assistant de direction,3,15,13,11,2,3,2,3,1,3,3,True,15,False,2,2,25,5,transformation digitale,aucun,10,7
+530,31,homme,2218,marié(e),consulting,consultant,1,4,4,2,4,2,1,1,3,3,3,False,12,False,1,3,1,2,infra & cloud,occasionnel,3,2
+531,39,homme,19197,divorcé(e),consulting,senior manager,1,21,21,8,2,3,5,3,3,3,3,True,14,False,1,3,1,1,infra & cloud,frequent,1,6
+532,56,femme,13212,marié(e),commercial,cadre commercial,9,36,7,7,3,4,4,1,4,2,3,False,11,False,3,0,6,3,infra & cloud,frequent,7,7
+533,30,femme,6577,célibataire,commercial,cadre commercial,0,6,5,4,2,3,2,3,2,3,3,False,11,False,0,6,12,3,entrepreunariat,occasionnel,4,4
+534,41,homme,8392,marié(e),commercial,cadre commercial,1,10,10,7,2,4,3,1,3,3,3,False,16,False,1,2,1,3,marketing,occasionnel,0,7
+536,28,homme,4558,divorcé(e),consulting,consultant,1,10,10,0,3,3,2,1,4,3,3,False,12,False,1,2,17,2,transformation digitale,occasionnel,1,8
+538,25,homme,4031,marié(e),consulting,consultant,5,6,2,2,1,3,1,1,3,3,3,False,13,True,1,5,3,3,transformation digitale,occasionnel,0,2
+543,52,homme,7969,marié(e),consulting,tech lead,2,28,5,4,4,2,3,3,3,3,3,True,14,False,0,4,3,3,transformation digitale,occasionnel,0,4
+544,45,homme,2654,marié(e),consulting,assistant de direction,3,8,2,2,1,3,1,4,4,2,4,False,21,False,2,3,10,2,infra & cloud,occasionnel,0,2
+546,52,femme,16555,marié(e),consulting,senior manager,2,31,5,2,4,3,4,4,4,1,3,False,13,False,0,2,4,2,infra & cloud,occasionnel,1,4
+547,42,femme,4556,divorcé(e),consulting,assistant de direction,2,19,5,4,1,3,2,3,2,3,3,False,11,False,1,3,29,2,infra & cloud,frequent,0,2
+548,30,femme,6091,célibataire,consulting,tech lead,2,11,5,4,3,1,2,4,3,3,4,False,20,False,0,2,2,3,infra & cloud,occasionnel,0,2
+549,60,femme,19566,marié(e),consulting,senior manager,5,33,29,8,1,3,5,1,4,1,3,False,11,False,0,5,7,3,infra & cloud,occasionnel,11,10
+550,46,femme,4810,divorcé(e),consulting,tech lead,2,19,10,7,3,3,2,3,3,2,3,False,14,False,1,5,18,3,transformation digitale,occasionnel,0,8
+551,42,femme,4523,marié(e),consulting,manager,0,7,6,5,4,2,2,4,4,4,3,False,11,False,3,4,28,4,entrepreunariat,frequent,0,4
+554,24,femme,3202,célibataire,commercial,représentant commercial,1,6,5,3,1,3,1,2,2,3,3,True,16,True,0,4,1,1,entrepreunariat,occasionnel,1,4
+555,34,femme,2351,divorcé(e),commercial,représentant commercial,0,3,2,2,4,1,1,3,4,2,3,False,16,True,1,3,6,2,marketing,frequent,1,0
+556,38,homme,1702,marié(e),consulting,consultant,1,1,1,0,4,3,1,4,3,3,4,True,23,False,1,3,2,2,infra & cloud,frequent,0,0
+558,40,femme,18041,marié(e),commercial,senior manager,0,21,20,15,3,3,5,3,4,3,3,False,14,False,0,2,2,4,infra & cloud,occasionnel,1,12
+560,26,femme,2886,divorcé(e),consulting,assistant de direction,1,3,3,2,1,3,1,4,2,1,4,False,22,False,2,3,23,3,infra & cloud,occasionnel,0,2
+562,30,homme,2097,marié(e),consulting,consultant,4,9,5,3,3,3,1,4,3,1,3,False,15,False,1,3,3,3,infra & cloud,aucun,1,4
+564,29,homme,11935,marié(e),consulting,directeur technique,1,10,10,2,2,2,3,3,3,3,3,False,18,False,0,2,3,4,transformation digitale,occasionnel,0,7
+565,29,femme,2546,marié(e),consulting,assistant de direction,5,6,2,2,3,2,1,2,2,4,3,False,16,True,0,2,25,5,entrepreunariat,occasionnel,1,1
+566,19,homme,2564,célibataire,ressources humaines,ressources humaines,1,1,1,0,1,2,1,4,3,4,3,False,12,True,0,3,2,2,entrepreunariat,occasionnel,0,0
+567,30,femme,8412,marié(e),commercial,cadre commercial,0,10,9,8,3,3,3,1,3,3,3,False,11,False,0,3,22,4,autre,aucun,7,8
+568,57,homme,14118,divorcé(e),commercial,senior manager,3,32,1,0,1,2,4,4,3,2,3,False,12,False,1,3,29,3,marketing,occasionnel,0,0
+569,50,homme,17046,marié(e),consulting,senior manager,0,28,27,10,2,2,4,3,2,3,3,False,15,False,1,2,29,4,infra & cloud,occasionnel,15,7
+571,30,femme,2564,célibataire,consulting,consultant,0,12,11,7,3,3,1,4,3,2,3,False,14,False,0,2,2,3,transformation digitale,aucun,6,7
+573,60,femme,10266,marié(e),commercial,cadre commercial,4,22,18,13,3,2,3,1,4,4,3,False,19,False,0,5,28,3,marketing,frequent,13,11
+574,47,femme,5070,divorcé(e),consulting,tech lead,5,20,5,0,1,3,2,4,3,3,3,False,13,False,3,2,2,2,transformation digitale,occasionnel,0,4
+575,46,homme,17861,marié(e),consulting,directeur technique,6,26,3,2,1,3,4,3,3,1,3,False,13,False,0,2,2,3,infra & cloud,occasionnel,0,1
+577,35,homme,4230,célibataire,consulting,consultant,0,6,5,4,4,1,1,3,3,3,3,False,15,False,0,2,22,3,infra & cloud,occasionnel,4,3
+578,54,femme,3780,célibataire,consulting,consultant,7,19,1,0,3,3,2,3,3,3,3,False,11,False,0,3,8,4,infra & cloud,occasionnel,0,0
+579,34,homme,2768,divorcé(e),consulting,assistant de direction,3,14,7,3,4,2,1,3,3,3,3,False,12,False,1,3,2,4,infra & cloud,occasionnel,5,7
+580,46,femme,9071,marié(e),commercial,cadre commercial,2,15,3,2,3,2,3,4,3,3,3,True,19,False,1,3,10,3,marketing,occasionnel,1,2
+581,31,homme,10648,divorcé(e),consulting,tech lead,1,13,13,8,3,3,3,2,4,4,4,False,25,False,1,6,9,1,infra & cloud,occasionnel,0,8
+582,33,homme,13610,marié(e),consulting,senior manager,7,15,7,6,2,3,3,3,4,4,3,True,12,True,0,2,15,1,transformation digitale,occasionnel,7,7
+584,33,homme,3408,divorcé(e),consulting,consultant,7,8,4,3,1,1,1,4,1,3,3,False,13,True,3,2,10,1,transformation digitale,occasionnel,1,3
+585,30,homme,2983,célibataire,commercial,représentant commercial,0,4,3,2,4,3,1,2,1,3,3,False,14,False,0,3,7,1,marketing,occasionnel,1,2
+586,35,homme,7632,marié(e),consulting,manager,4,10,8,7,4,3,3,3,3,3,3,True,12,False,0,2,16,3,infra & cloud,occasionnel,0,0
+587,31,homme,9824,marié(e),consulting,manager,3,12,1,0,1,3,3,3,1,3,3,False,12,True,0,2,20,3,infra & cloud,frequent,0,0
+590,34,femme,9950,divorcé(e),ressources humaines,ressources humaines,9,11,3,2,2,3,3,1,3,3,3,True,15,True,3,2,23,3,ressources humaines,frequent,0,2
+591,42,homme,2093,marié(e),consulting,consultant,4,8,2,2,2,3,1,3,4,3,3,False,17,False,1,4,5,2,autre,frequent,2,0
+592,36,homme,9980,célibataire,commercial,cadre commercial,1,10,10,3,2,3,3,4,4,2,3,False,14,False,0,3,10,4,transformation digitale,aucun,9,7
+593,22,homme,3894,célibataire,consulting,consultant,5,4,2,2,3,2,1,3,3,3,3,False,16,True,0,3,4,1,entrepreunariat,frequent,1,2
+595,48,femme,4051,marié(e),commercial,cadre commercial,2,14,9,7,2,3,2,4,1,3,3,False,14,False,1,2,2,5,marketing,occasionnel,6,7
+597,55,femme,16835,célibataire,commercial,senior manager,3,37,10,9,1,3,4,2,4,3,4,False,23,False,0,2,18,5,infra & cloud,occasionnel,7,7
+599,41,homme,6230,célibataire,commercial,cadre commercial,7,16,14,3,4,3,2,4,4,3,3,False,14,False,0,3,10,2,infra & cloud,aucun,1,10
+600,35,homme,4717,marié(e),commercial,cadre commercial,9,15,11,9,2,3,2,3,3,3,3,False,11,False,0,2,1,3,marketing,occasionnel,6,9
+601,40,femme,13237,célibataire,consulting,tech lead,7,22,20,6,2,3,4,3,3,3,3,False,15,False,0,3,6,3,infra & cloud,occasionnel,5,13
+602,39,femme,3755,marié(e),consulting,consultant,1,8,8,3,3,3,1,3,1,3,3,False,11,False,1,3,8,1,infra & cloud,frequent,0,7
+604,31,homme,6582,célibataire,commercial,cadre commercial,4,10,6,5,2,3,2,4,3,4,3,True,13,False,0,2,2,1,infra & cloud,occasionnel,0,5
+605,42,homme,7406,marié(e),consulting,tech lead,1,10,10,9,4,3,3,1,4,2,4,True,21,False,1,5,24,3,transformation digitale,occasionnel,5,8
+606,45,homme,4805,marié(e),commercial,cadre commercial,0,9,8,7,4,3,2,2,2,4,3,False,19,False,1,3,2,3,autre,occasionnel,3,7
+608,26,femme,2741,divorcé(e),ressources humaines,ressources humaines,0,8,7,7,2,3,1,3,2,2,3,True,11,True,1,2,17,4,infra & cloud,frequent,1,0
+611,29,homme,4262,divorcé(e),consulting,tech lead,4,8,3,2,4,3,2,4,2,4,3,False,12,False,2,2,19,3,entrepreunariat,occasionnel,1,2
+612,33,femme,16184,divorcé(e),consulting,directeur technique,4,10,6,1,1,4,4,3,3,3,3,False,19,False,1,2,1,5,transformation digitale,occasionnel,0,5
+613,31,homme,11557,divorcé(e),commercial,senior manager,9,10,5,4,3,2,3,4,3,2,4,False,21,False,1,3,7,3,infra & cloud,occasionnel,0,1
+614,18,homme,1878,célibataire,commercial,représentant commercial,1,0,0,0,2,3,1,2,4,3,3,True,14,True,0,3,5,3,marketing,frequent,0,0
+615,40,homme,10932,divorcé(e),commercial,cadre commercial,3,20,1,0,3,1,3,1,3,3,3,False,15,False,1,2,28,3,autre,aucun,0,1
+616,41,femme,6811,célibataire,consulting,manager,2,10,8,7,1,2,2,3,1,3,3,True,17,False,0,3,2,4,autre,aucun,0,7
+618,26,homme,4306,divorcé(e),commercial,cadre commercial,5,8,0,0,1,3,2,3,1,3,3,False,12,False,2,5,29,2,transformation digitale,occasionnel,0,0
+620,35,femme,4859,célibataire,commercial,cadre commercial,1,5,5,4,1,3,2,3,4,3,3,False,16,False,0,3,1,3,transformation digitale,occasionnel,0,3
+621,34,homme,5337,célibataire,commercial,cadre commercial,1,10,10,7,4,4,2,4,4,3,3,False,12,False,0,3,21,4,infra & cloud,occasionnel,5,7
+622,26,homme,2340,célibataire,consulting,consultant,1,1,1,0,3,1,1,4,2,1,3,True,18,True,0,3,24,3,entrepreunariat,occasionnel,0,0
+623,37,femme,7491,célibataire,consulting,tech lead,4,12,6,5,2,3,3,4,4,4,3,False,17,False,0,3,1,3,entrepreunariat,occasionnel,1,2
+624,46,femme,10527,marié(e),consulting,manager,5,28,2,2,1,3,3,3,4,2,3,False,11,False,0,3,18,1,transformation digitale,frequent,1,2
+625,41,femme,16595,marié(e),commercial,senior manager,7,22,18,16,2,3,4,1,2,3,3,False,16,False,1,2,2,5,infra & cloud,occasionnel,11,8
+626,37,homme,8834,divorcé(e),commercial,cadre commercial,1,9,9,5,1,3,3,2,4,3,3,False,13,False,1,6,9,4,transformation digitale,aucun,7,7
+630,52,homme,5577,divorcé(e),consulting,assistant de direction,3,18,10,9,4,3,2,1,2,3,3,True,12,False,2,3,6,2,entrepreunariat,occasionnel,6,9
+631,32,homme,4707,marié(e),commercial,cadre commercial,8,6,4,2,4,4,2,3,4,3,3,False,12,True,0,2,11,4,autre,aucun,1,2
+632,24,homme,2400,marié(e),commercial,représentant commercial,0,3,2,2,4,3,1,4,3,3,3,False,13,False,2,3,24,3,transformation digitale,frequent,2,1
+634,38,femme,9824,marié(e),consulting,manager,3,18,1,0,3,3,2,3,3,3,3,False,19,False,1,4,10,3,transformation digitale,occasionnel,0,0
+635,37,femme,6447,marié(e),consulting,tech lead,6,8,6,5,2,3,2,2,2,2,3,False,12,False,1,2,1,4,infra & cloud,occasionnel,4,3
+638,49,homme,19502,divorcé(e),consulting,directeur technique,1,31,31,9,4,2,5,3,3,3,3,True,17,False,1,5,18,4,infra & cloud,occasionnel,0,9
+639,24,homme,2725,marié(e),consulting,assistant de direction,1,6,6,5,2,4,1,4,2,3,3,True,11,False,2,3,23,3,transformation digitale,occasionnel,1,4
+641,26,homme,6272,marié(e),commercial,cadre commercial,1,6,5,3,1,3,2,2,4,4,4,False,20,False,2,5,28,2,marketing,occasionnel,1,4
+643,24,homme,2127,marié(e),consulting,consultant,1,1,1,0,4,2,1,2,4,3,4,False,21,False,1,2,17,2,autre,occasionnel,0,0
+644,50,homme,18200,marié(e),ressources humaines,senior manager,1,32,32,5,1,3,5,2,3,3,3,False,11,False,1,2,3,3,transformation digitale,frequent,10,7
+645,25,homme,2096,marié(e),commercial,représentant commercial,1,7,7,4,2,3,1,3,3,3,3,False,11,False,0,1,13,1,transformation digitale,occasionnel,0,6
+647,24,femme,2886,marié(e),consulting,consultant,1,6,6,3,1,3,1,3,4,3,3,True,16,True,1,4,7,3,infra & cloud,frequent,1,2
+648,30,homme,2033,marié(e),commercial,représentant commercial,1,1,1,0,2,2,1,1,3,4,3,False,18,True,1,2,12,4,infra & cloud,frequent,0,0
+649,34,homme,3622,marié(e),consulting,assistant de direction,1,6,6,5,2,2,1,4,4,3,3,True,13,False,1,3,1,2,infra & cloud,occasionnel,1,3
+650,31,homme,4233,divorcé(e),commercial,cadre commercial,2,9,3,1,2,3,2,1,3,1,3,False,17,True,0,2,13,4,transformation digitale,occasionnel,1,2
+652,35,homme,3681,célibataire,consulting,consultant,4,9,3,2,1,2,2,4,4,3,3,False,14,False,0,3,25,2,autre,occasionnel,0,2
+653,31,homme,5460,divorcé(e),commercial,cadre commercial,4,13,7,7,1,4,2,4,4,4,4,False,22,False,2,4,6,4,transformation digitale,occasionnel,5,7
+655,27,femme,2187,divorcé(e),consulting,assistant de direction,0,6,5,3,1,2,1,3,3,2,3,False,12,False,2,5,6,4,transformation digitale,occasionnel,0,3
+656,37,homme,9602,marié(e),commercial,cadre commercial,4,17,3,0,4,3,2,3,3,2,3,True,11,False,1,3,2,3,marketing,occasionnel,1,0
+657,20,femme,2836,célibataire,consulting,assistant de direction,1,1,1,0,4,2,1,2,4,4,3,False,13,False,0,0,1,3,infra & cloud,occasionnel,0,0
+659,42,femme,4089,marié(e),consulting,manager,1,10,10,2,3,3,2,4,2,3,3,False,13,False,2,4,2,4,infra & cloud,occasionnel,2,2
+661,43,homme,16627,divorcé(e),consulting,directeur technique,4,21,1,0,2,2,4,4,3,2,3,True,14,False,1,3,6,4,autre,occasionnel,0,0
+662,38,femme,2619,célibataire,consulting,assistant de direction,3,8,0,0,3,3,1,1,4,2,3,False,17,False,0,3,1,1,infra & cloud,occasionnel,0,0
+663,43,homme,5679,divorcé(e),consulting,consultant,3,10,8,7,4,3,2,3,2,3,3,True,13,False,1,3,9,5,transformation digitale,frequent,4,7
+664,48,femme,15402,marié(e),consulting,senior manager,7,21,3,2,4,2,4,1,1,1,3,False,11,False,1,3,1,4,infra & cloud,occasionnel,0,2
+665,44,femme,5985,célibataire,ressources humaines,ressources humaines,4,10,2,2,1,2,2,3,2,4,3,False,11,False,0,1,1,4,infra & cloud,occasionnel,0,2
+666,34,femme,2579,divorcé(e),commercial,représentant commercial,1,8,8,2,3,3,1,3,4,3,3,True,18,False,2,3,14,3,entrepreunariat,occasionnel,0,6
+667,27,homme,3041,divorcé(e),commercial,représentant commercial,0,5,4,3,3,3,1,1,2,3,3,False,11,True,1,3,2,1,marketing,occasionnel,0,2
+669,21,homme,3447,célibataire,commercial,représentant commercial,1,3,3,2,3,3,1,3,3,3,3,False,11,False,0,2,22,1,entrepreunariat,occasionnel,1,2
+671,44,homme,19513,marié(e),consulting,senior manager,4,26,2,2,4,3,5,4,1,4,3,True,12,False,1,2,3,4,autre,occasionnel,0,1
+675,22,homme,2773,marié(e),consulting,assistant de direction,0,3,2,2,1,3,1,3,4,3,4,False,20,False,0,3,6,1,transformation digitale,occasionnel,2,2
+677,33,homme,7104,divorcé(e),commercial,cadre commercial,0,6,5,0,3,3,2,3,4,3,3,False,12,False,0,3,8,4,marketing,occasionnel,1,2
+679,32,femme,6322,marié(e),consulting,assistant de direction,1,6,6,4,1,3,2,4,4,2,3,True,12,False,1,2,9,4,infra & cloud,occasionnel,0,5
+680,30,femme,2083,divorcé(e),consulting,assistant de direction,1,1,1,0,3,3,1,3,3,3,4,False,20,False,1,2,3,3,transformation digitale,frequent,0,0
+682,53,femme,8381,célibataire,commercial,cadre commercial,7,18,14,7,4,3,2,1,4,4,4,False,20,False,0,2,1,1,transformation digitale,occasionnel,8,10
+683,34,homme,2691,marié(e),consulting,assistant de direction,1,10,10,9,2,3,1,4,4,2,3,False,12,False,1,4,1,5,infra & cloud,occasionnel,8,8
+684,45,femme,4286,marié(e),commercial,cadre commercial,2,5,1,1,1,3,2,1,4,3,3,False,14,True,2,4,26,4,infra & cloud,frequent,0,0
+686,26,femme,2659,marié(e),consulting,consultant,1,3,3,2,3,3,1,4,3,3,3,True,13,False,1,2,6,3,infra & cloud,occasionnel,0,2
+689,37,homme,9434,marié(e),consulting,tech lead,1,10,10,7,3,3,3,3,3,3,3,False,15,False,1,2,3,3,autre,occasionnel,7,8
+690,29,femme,5561,marié(e),commercial,cadre commercial,1,6,6,0,2,3,2,3,1,2,3,False,14,False,1,5,3,2,transformation digitale,occasionnel,1,2
+691,35,homme,6646,célibataire,consulting,assistant de direction,1,17,17,11,2,1,2,4,2,3,3,False,13,False,0,3,6,4,infra & cloud,occasionnel,11,8
+692,33,homme,7725,divorcé(e),consulting,manager,3,15,13,11,3,3,2,4,3,1,4,False,23,False,1,2,6,3,infra & cloud,frequent,4,7
+698,54,homme,10725,marié(e),ressources humaines,ressources humaines,2,16,9,7,3,3,3,2,3,4,3,False,15,False,1,1,19,4,transformation digitale,occasionnel,7,1
+699,36,homme,8847,divorcé(e),consulting,tech lead,2,13,3,2,2,2,2,2,3,3,3,True,11,False,1,2,9,2,transformation digitale,occasionnel,0,2
+700,27,homme,2045,célibataire,consulting,assistant de direction,0,5,4,2,1,2,1,4,4,3,3,False,13,False,0,0,3,4,transformation digitale,occasionnel,1,1
+701,20,homme,1009,célibataire,consulting,assistant de direction,1,1,1,0,4,3,1,3,4,3,3,True,11,True,0,5,10,1,transformation digitale,occasionnel,1,1
+702,33,homme,3348,célibataire,consulting,assistant de direction,1,10,10,8,1,3,1,1,1,3,3,True,11,True,0,3,3,3,infra & cloud,frequent,9,7
+704,35,homme,1281,marié(e),consulting,consultant,1,1,1,0,3,2,1,3,3,3,3,False,18,False,2,3,3,3,infra & cloud,aucun,0,0
+705,23,homme,2819,marié(e),consulting,assistant de direction,2,5,3,2,1,4,1,1,1,4,3,False,16,False,1,3,4,3,transformation digitale,occasionnel,0,2
+707,25,homme,4851,marié(e),commercial,cadre commercial,0,4,3,2,4,4,2,2,3,3,4,False,22,False,1,4,8,3,infra & cloud,occasionnel,1,2
+709,38,femme,4028,célibataire,commercial,cadre commercial,0,8,7,7,4,2,2,4,1,3,4,False,20,False,0,2,7,4,marketing,occasionnel,0,5
+710,29,homme,2720,divorcé(e),consulting,assistant de direction,1,10,10,7,2,1,1,4,4,3,3,False,18,False,1,5,1,4,infra & cloud,frequent,2,8
+712,48,homme,8120,marié(e),commercial,cadre commercial,3,12,2,2,2,4,2,2,4,3,3,False,12,False,0,3,2,1,marketing,occasionnel,2,2
+714,27,femme,4647,divorcé(e),commercial,cadre commercial,1,6,6,5,4,4,2,4,2,3,4,True,20,False,2,3,3,1,transformation digitale,frequent,0,4
+715,37,homme,4680,célibataire,consulting,assistant de direction,3,4,1,0,4,4,1,4,1,3,3,False,17,False,0,2,10,2,infra & cloud,occasionnel,0,0
+716,50,homme,3221,marié(e),consulting,consultant,1,20,20,8,4,4,1,3,3,3,3,True,11,False,3,3,28,1,transformation digitale,occasionnel,3,8
+717,34,femme,8621,célibataire,consulting,manager,1,9,8,7,4,2,3,2,2,4,3,False,14,False,0,3,9,3,transformation digitale,occasionnel,7,7
+720,24,femme,4577,célibataire,commercial,cadre commercial,9,4,2,2,1,3,2,3,1,3,3,False,14,True,0,3,3,2,infra & cloud,occasionnel,2,0
+721,39,femme,4553,célibataire,consulting,manager,1,20,20,7,4,2,2,3,1,3,3,False,11,False,0,4,2,4,entrepreunariat,occasionnel,11,10
+722,32,homme,5396,célibataire,commercial,cadre commercial,1,10,10,7,4,3,2,4,4,2,3,False,12,False,0,2,10,3,marketing,occasionnel,0,8
+723,50,homme,6796,marié(e),commercial,cadre commercial,3,18,4,3,2,3,2,3,1,3,3,True,14,True,1,4,8,2,entrepreunariat,frequent,1,3
+724,38,femme,7625,célibataire,consulting,manager,0,10,9,7,2,4,2,4,3,2,3,False,13,False,0,4,1,4,infra & cloud,occasionnel,1,8
+725,27,femme,7412,marié(e),consulting,tech lead,1,9,9,7,3,3,3,1,4,3,3,False,11,False,0,3,1,2,infra & cloud,occasionnel,0,7
+727,32,femme,11159,célibataire,consulting,directeur technique,3,10,7,7,3,3,3,4,4,3,3,False,15,False,0,6,3,2,infra & cloud,occasionnel,7,7
+728,47,homme,4960,célibataire,commercial,cadre commercial,2,20,7,7,4,3,2,1,4,3,3,False,12,False,0,2,14,4,marketing,occasionnel,1,7
+729,40,homme,10475,marié(e),commercial,cadre commercial,5,20,18,13,4,2,3,1,3,3,4,True,21,False,1,2,5,4,infra & cloud,frequent,1,12
+730,53,homme,14814,marié(e),consulting,directeur technique,3,32,5,1,3,4,4,3,3,3,3,False,19,False,0,3,7,3,infra & cloud,occasionnel,1,3
+731,41,homme,19141,divorcé(e),ressources humaines,senior manager,3,23,21,6,2,2,5,4,2,2,3,False,15,False,3,2,10,4,ressources humaines,occasionnel,12,6
+732,60,homme,5405,célibataire,commercial,cadre commercial,8,10,2,2,1,3,2,1,4,3,3,False,14,False,0,1,16,4,marketing,occasionnel,2,2
+733,27,homme,8793,divorcé(e),consulting,tech lead,1,9,9,7,4,3,3,1,3,2,4,False,21,False,2,4,10,2,infra & cloud,frequent,1,7
+734,41,homme,19189,marié(e),ressources humaines,senior manager,1,22,22,7,4,2,5,3,2,3,3,False,12,False,1,3,1,3,ressources humaines,occasionnel,2,10
+738,50,homme,3875,marié(e),commercial,représentant commercial,7,4,2,2,4,3,1,2,4,3,3,False,15,False,1,2,8,4,marketing,occasionnel,2,2
+741,28,femme,2216,célibataire,consulting,assistant de direction,7,10,7,7,1,1,1,2,4,3,3,True,13,True,0,4,1,2,infra & cloud,occasionnel,3,7
+742,36,femme,11713,marié(e),consulting,directeur technique,9,10,8,7,1,4,3,1,1,3,3,False,14,False,1,2,8,3,infra & cloud,aucun,0,5
+743,38,femme,7861,célibataire,consulting,tech lead,4,10,1,0,3,3,3,3,4,4,3,True,14,False,0,4,1,3,infra & cloud,occasionnel,0,0
+744,44,homme,3708,célibataire,consulting,consultant,2,9,5,2,1,1,1,3,3,3,3,False,14,False,0,5,24,3,transformation digitale,aucun,1,4
+746,47,femme,13770,divorcé(e),commercial,cadre commercial,9,28,22,2,4,3,4,3,4,2,3,True,12,False,2,2,3,3,transformation digitale,frequent,11,13
+747,30,homme,5304,divorcé(e),commercial,cadre commercial,7,10,8,7,3,3,2,4,4,2,4,False,23,False,1,2,27,5,marketing,occasionnel,7,7
+749,29,homme,2642,célibataire,commercial,représentant commercial,1,1,1,0,3,3,1,3,3,3,3,False,11,False,0,6,10,3,infra & cloud,occasionnel,0,0
+752,42,homme,2759,divorcé(e),consulting,assistant de direction,6,7,2,2,3,4,1,3,4,3,3,True,12,True,0,2,19,3,transformation digitale,frequent,2,2
+754,43,homme,6804,marié(e),commercial,cadre commercial,3,7,2,2,4,2,2,4,3,3,3,False,18,False,1,5,15,3,infra & cloud,frequent,2,2
+757,34,femme,6142,célibataire,consulting,manager,3,10,5,1,2,3,2,3,4,3,3,False,11,False,0,2,8,2,transformation digitale,occasionnel,4,3
+758,23,homme,2500,marié(e),consulting,consultant,1,5,4,3,2,3,1,1,4,4,3,False,14,False,1,2,9,1,transformation digitale,occasionnel,0,2
+760,39,femme,6389,marié(e),ressources humaines,ressources humaines,9,12,8,3,3,4,2,2,3,1,3,False,15,False,1,3,3,3,ressources humaines,occasionnel,3,6
+762,56,homme,11103,marié(e),consulting,manager,7,30,10,7,3,3,4,4,3,2,3,False,11,False,0,1,9,3,transformation digitale,occasionnel,1,1
+763,40,femme,2342,célibataire,consulting,assistant de direction,0,5,4,2,4,2,1,4,4,2,4,True,20,False,0,2,2,1,transformation digitale,occasionnel,2,3
+764,27,femme,6811,célibataire,consulting,manager,8,9,7,6,4,2,2,1,1,1,3,False,19,False,0,2,7,3,transformation digitale,occasionnel,0,7
+766,29,homme,2297,divorcé(e),commercial,représentant commercial,1,2,2,2,4,3,1,2,4,3,3,False,14,False,2,2,10,3,marketing,occasionnel,2,2
+769,53,homme,2450,célibataire,consulting,consultant,2,19,2,2,4,3,2,4,4,3,3,False,17,False,0,4,6,3,infra & cloud,occasionnel,2,2
+771,35,femme,5093,divorcé(e),consulting,manager,2,16,1,0,4,3,2,1,1,4,3,False,11,False,1,2,2,4,infra & cloud,aucun,0,0
+772,32,homme,5309,marié(e),consulting,consultant,1,10,10,8,1,3,2,4,4,3,3,False,15,False,2,2,24,4,infra & cloud,frequent,4,7
+773,38,homme,3057,marié(e),consulting,assistant de direction,6,6,1,0,4,3,1,3,2,1,3,True,13,False,1,0,2,5,transformation digitale,occasionnel,0,1
+775,34,femme,5121,divorcé(e),consulting,tech lead,3,7,0,0,2,3,2,1,3,3,3,False,14,False,1,3,8,5,infra & cloud,occasionnel,0,0
+776,52,homme,16856,marié(e),commercial,senior manager,1,34,34,6,3,2,4,1,1,4,3,False,11,False,0,3,3,4,marketing,occasionnel,1,16
+780,33,homme,2686,célibataire,consulting,assistant de direction,1,10,10,9,4,3,1,4,3,2,3,True,13,True,0,2,1,4,autre,occasionnel,7,8
+781,25,femme,6180,célibataire,commercial,cadre commercial,1,6,6,5,3,3,2,4,2,2,4,False,23,False,0,5,26,1,transformation digitale,occasionnel,1,4
+783,45,homme,6632,célibataire,commercial,représentant commercial,0,9,8,7,2,1,2,3,1,3,3,False,13,False,0,3,2,2,entrepreunariat,occasionnel,3,1
+784,23,homme,3505,célibataire,consulting,assistant de direction,1,2,2,2,1,4,1,3,4,3,3,False,18,False,0,3,10,1,transformation digitale,occasionnel,0,2
+785,47,femme,6397,célibataire,commercial,cadre commercial,4,8,5,4,2,4,2,3,4,3,3,True,12,True,0,2,27,2,infra & cloud,frequent,1,3
+786,34,homme,6274,célibataire,commercial,cadre commercial,1,6,6,5,4,3,2,4,3,3,4,False,22,False,0,5,2,3,autre,occasionnel,1,4
+787,55,homme,19859,marié(e),consulting,senior manager,5,24,5,2,4,3,5,1,4,3,3,True,13,True,1,2,2,3,transformation digitale,occasionnel,1,4
+789,36,homme,7587,célibataire,commercial,cadre commercial,1,10,10,7,1,2,3,1,2,3,3,False,15,False,0,1,8,4,infra & cloud,aucun,0,9
+791,52,homme,4258,marié(e),consulting,assistant de direction,0,5,4,3,4,3,1,4,1,3,3,False,18,False,1,3,19,4,transformation digitale,aucun,1,2
+792,26,femme,4364,divorcé(e),consulting,consultant,3,5,2,2,1,1,1,4,1,3,3,False,14,False,1,2,1,2,infra & cloud,frequent,2,0
+793,29,femme,4335,marié(e),consulting,manager,4,11,8,7,2,3,2,3,1,2,3,False,12,False,1,3,27,3,transformation digitale,occasionnel,1,1
+796,26,homme,5326,célibataire,commercial,cadre commercial,6,6,4,3,4,2,2,1,3,2,3,False,17,True,0,2,8,3,entrepreunariat,occasionnel,1,2
+797,34,femme,3280,célibataire,consulting,assistant de direction,2,10,4,2,2,4,1,4,3,3,3,False,16,False,0,2,1,4,infra & cloud,occasionnel,1,3
+799,54,femme,5485,divorcé(e),consulting,tech lead,9,9,5,3,4,3,2,1,2,3,3,True,11,False,2,4,19,4,transformation digitale,occasionnel,1,4
+800,27,homme,4342,marié(e),commercial,cadre commercial,0,5,4,2,3,3,2,4,2,3,3,False,19,False,1,3,8,1,marketing,frequent,1,1
+802,37,femme,2782,divorcé(e),consulting,assistant de direction,0,6,5,3,4,3,1,1,2,2,3,True,13,False,2,3,10,1,infra & cloud,occasionnel,4,3
+803,38,femme,5980,célibataire,consulting,tech lead,6,17,15,7,1,4,2,1,4,3,3,True,12,False,0,2,2,4,infra & cloud,frequent,4,12
+804,34,femme,4381,célibataire,consulting,assistant de direction,1,6,6,5,3,2,1,1,3,3,3,False,11,False,0,3,2,4,transformation digitale,occasionnel,1,3
+805,35,femme,2572,marié(e),commercial,représentant commercial,1,3,3,2,1,3,1,4,2,2,3,False,16,False,1,1,8,4,infra & cloud,occasionnel,0,2
+806,30,homme,3833,marié(e),consulting,consultant,3,7,2,2,4,1,1,3,3,3,4,False,21,False,2,2,1,3,infra & cloud,occasionnel,0,2
+807,40,femme,4244,marié(e),consulting,manager,1,8,8,7,3,4,2,2,4,3,4,False,24,False,1,2,2,2,transformation digitale,frequent,3,7
+808,34,femme,6500,marié(e),commercial,cadre commercial,5,6,3,2,3,3,2,1,2,3,3,False,17,False,1,1,8,2,infra & cloud,occasionnel,1,2
+809,42,homme,18430,divorcé(e),consulting,senior manager,1,24,24,7,2,3,5,4,2,2,3,False,13,False,1,4,8,3,infra & cloud,frequent,14,9
+811,23,homme,1601,marié(e),consulting,consultant,1,1,0,0,3,4,1,1,3,3,4,True,21,True,2,2,6,3,infra & cloud,occasionnel,0,0
+812,24,homme,2694,divorcé(e),consulting,consultant,1,1,1,0,3,2,1,2,3,3,3,False,11,False,3,4,9,3,infra & cloud,aucun,0,0
+813,52,femme,3149,marié(e),consulting,consultant,8,9,5,2,4,3,2,3,2,3,4,False,20,False,1,3,11,4,infra & cloud,occasionnel,1,4
+815,50,homme,17639,marié(e),consulting,directeur technique,5,30,4,3,3,3,4,3,4,3,3,False,16,False,0,3,2,3,transformation digitale,occasionnel,0,3
+816,29,femme,2319,marié(e),consulting,consultant,1,1,1,0,2,2,1,1,4,3,3,True,11,True,1,1,1,2,infra & cloud,occasionnel,0,0
+817,33,homme,11691,marié(e),consulting,directeur technique,0,14,13,9,3,3,3,3,4,4,3,False,11,False,0,3,7,3,transformation digitale,occasionnel,3,7
+819,33,femme,5324,célibataire,commercial,cadre commercial,5,6,3,2,1,3,2,1,3,3,3,False,15,True,0,3,16,3,marketing,occasionnel,0,2
+820,47,femme,16752,marié(e),consulting,senior manager,1,26,26,14,3,3,4,4,3,2,3,True,11,False,1,3,2,2,autre,occasionnel,3,0
+823,36,femme,5228,marié(e),consulting,tech lead,0,10,9,7,3,3,2,2,1,3,3,False,15,False,1,2,1,3,autre,occasionnel,0,5
+824,29,homme,2700,marié(e),consulting,assistant de direction,1,10,10,7,3,4,1,3,3,3,4,False,24,False,1,3,23,2,infra & cloud,occasionnel,0,7
+825,58,homme,19246,célibataire,consulting,directeur technique,7,40,31,15,4,3,5,2,4,3,3,True,12,True,0,2,2,4,infra & cloud,occasionnel,13,8
+826,35,femme,2506,célibataire,consulting,assistant de direction,3,7,2,2,4,4,1,3,3,3,3,False,13,False,0,0,1,4,infra & cloud,occasionnel,2,2
+827,42,femme,6062,marié(e),consulting,tech lead,9,8,4,3,4,2,2,4,4,3,3,True,13,False,1,4,1,2,infra & cloud,occasionnel,0,2
+828,28,homme,4382,célibataire,consulting,assistant de direction,6,5,2,2,3,3,1,3,4,2,3,False,17,True,0,3,2,4,transformation digitale,occasionnel,2,1
+829,36,homme,2143,marié(e),ressources humaines,ressources humaines,4,8,5,2,3,3,1,2,2,3,3,False,13,False,1,2,13,3,ressources humaines,occasionnel,0,4
+830,32,femme,6162,marié(e),consulting,tech lead,1,14,14,13,3,2,2,3,3,3,3,False,12,False,1,3,4,3,infra & cloud,occasionnel,6,8
+832,40,homme,5094,célibataire,consulting,consultant,6,10,1,0,1,2,2,3,4,3,3,False,14,False,0,6,16,4,transformation digitale,frequent,0,0
+833,30,femme,6877,célibataire,consulting,tech lead,5,12,0,0,3,2,2,4,2,2,4,True,24,False,0,4,2,3,transformation digitale,occasionnel,0,0
+834,45,femme,2274,célibataire,consulting,assistant de direction,1,1,1,0,2,2,1,3,4,3,3,False,14,False,0,3,2,3,infra & cloud,occasionnel,0,0
+836,42,homme,4434,marié(e),consulting,tech lead,1,10,9,8,2,3,2,2,4,2,3,False,13,False,1,3,29,3,infra & cloud,occasionnel,7,8
+837,38,homme,6288,divorcé(e),consulting,manager,2,13,4,3,1,2,2,1,3,2,3,False,15,False,1,3,12,3,infra & cloud,frequent,1,2
+838,34,femme,2553,célibataire,consulting,assistant de direction,1,6,5,2,3,2,1,4,3,3,3,False,16,False,0,3,16,4,infra & cloud,frequent,1,3
+840,49,femme,7654,marié(e),commercial,cadre commercial,1,9,9,8,3,3,3,4,1,4,3,False,18,True,2,3,11,3,marketing,occasionnel,7,7
+842,55,homme,5160,célibataire,commercial,cadre commercial,4,12,9,7,3,3,2,4,3,2,3,False,16,True,0,3,2,1,transformation digitale,occasionnel,7,3
+843,43,homme,17159,marié(e),consulting,directeur technique,6,22,4,1,2,3,4,1,3,3,4,False,24,False,1,3,14,2,infra & cloud,occasionnel,1,0
+844,27,homme,12808,divorcé(e),consulting,directeur technique,1,9,9,8,3,2,3,4,2,3,3,True,16,False,1,3,5,1,entrepreunariat,occasionnel,0,8
+845,35,homme,10221,célibataire,consulting,tech lead,3,17,8,5,3,3,3,3,2,4,4,False,21,False,0,3,7,3,autre,occasionnel,1,6
+846,28,femme,4779,marié(e),commercial,cadre commercial,1,8,8,7,2,3,2,2,1,3,4,True,20,False,0,2,2,4,marketing,occasionnel,7,5
+847,34,homme,3737,marié(e),ressources humaines,ressources humaines,0,4,3,2,3,3,1,4,3,1,3,False,19,False,1,1,3,2,ressources humaines,occasionnel,0,2
+848,26,femme,2366,marié(e),consulting,assistant de direction,1,8,8,7,3,2,1,3,1,3,3,True,14,True,1,2,5,2,transformation digitale,frequent,1,7
+850,27,homme,1706,marié(e),consulting,assistant de direction,1,0,0,0,4,3,1,4,3,2,3,False,11,False,3,6,3,3,transformation digitale,aucun,0,0
+851,51,femme,16307,marié(e),commercial,senior manager,2,29,20,6,1,3,4,3,3,2,3,False,14,False,1,2,26,4,marketing,occasionnel,4,17
+852,44,homme,5933,célibataire,consulting,manager,9,10,5,2,4,3,2,2,4,2,3,False,12,False,0,2,4,3,transformation digitale,occasionnel,2,3
+854,25,homme,3424,célibataire,consulting,assistant de direction,7,6,4,3,1,4,1,1,3,2,3,False,13,False,0,3,2,1,transformation digitale,occasionnel,0,1
+855,33,homme,4037,divorcé(e),commercial,cadre commercial,1,9,9,8,1,4,2,1,1,3,4,False,22,False,1,5,1,3,transformation digitale,occasionnel,0,8
+856,35,femme,2559,célibataire,consulting,assistant de direction,1,6,6,5,3,2,1,1,4,2,3,False,11,False,0,3,27,1,transformation digitale,occasionnel,1,1
+857,36,homme,6201,marié(e),commercial,cadre commercial,1,18,18,14,2,3,2,4,4,2,3,True,14,False,1,1,1,2,infra & cloud,occasionnel,4,11
+859,32,homme,4403,divorcé(e),commercial,cadre commercial,2,8,5,2,2,3,2,4,3,2,3,False,11,False,1,3,13,4,infra & cloud,occasionnel,0,3
+861,30,homme,3761,divorcé(e),consulting,assistant de direction,9,10,5,4,2,2,1,4,2,2,3,False,12,False,1,3,5,4,infra & cloud,frequent,0,3
+862,53,femme,10934,marié(e),commercial,cadre commercial,7,35,5,2,1,2,3,4,4,3,3,True,18,False,1,3,7,2,marketing,occasionnel,0,4
+864,45,homme,10761,divorcé(e),commercial,cadre commercial,4,18,5,4,4,3,3,1,3,3,3,True,12,False,1,2,9,3,marketing,occasionnel,0,2
+865,32,femme,5175,marié(e),consulting,assistant de direction,5,9,5,3,3,4,2,3,3,2,3,False,12,False,1,3,8,2,transformation digitale,occasionnel,1,3
+867,52,femme,13826,marié(e),consulting,tech lead,3,31,9,8,3,2,4,4,3,3,4,False,22,False,0,3,25,4,transformation digitale,frequent,0,0
+868,37,homme,6334,divorcé(e),commercial,cadre commercial,4,9,1,0,4,2,2,3,4,3,3,False,19,False,2,2,16,4,marketing,occasionnel,0,0
+869,28,homme,4936,divorcé(e),ressources humaines,ressources humaines,1,6,5,1,2,2,1,4,4,3,3,False,13,False,1,6,8,2,transformation digitale,occasionnel,0,4
+872,22,homme,4775,marié(e),consulting,tech lead,6,4,2,2,4,2,2,4,1,1,4,False,22,False,2,2,1,2,infra & cloud,occasionnel,2,2
+874,44,homme,2818,marié(e),consulting,consultant,2,10,3,2,1,4,1,4,3,2,4,True,24,False,1,2,8,4,infra & cloud,occasionnel,0,2
+875,42,homme,2515,célibataire,consulting,assistant de direction,5,8,2,1,2,3,1,4,4,3,3,True,14,False,0,2,2,1,transformation digitale,frequent,2,2
+878,36,homme,2342,marié(e),ressources humaines,ressources humaines,0,6,5,4,1,2,1,1,3,3,4,False,21,False,0,3,8,3,infra & cloud,occasionnel,0,3
+879,25,homme,4194,marié(e),commercial,cadre commercial,1,5,5,3,3,3,2,1,4,3,3,True,18,False,0,3,3,1,autre,occasionnel,0,3
+880,35,femme,10685,marié(e),consulting,tech lead,1,17,17,14,4,2,3,3,2,3,4,True,20,False,1,2,9,3,infra & cloud,occasionnel,5,15
+881,35,femme,2022,divorcé(e),consulting,assistant de direction,1,10,10,2,4,3,1,2,1,2,3,True,19,True,1,3,25,4,infra & cloud,frequent,7,8
+882,32,homme,2314,divorcé(e),consulting,consultant,0,4,3,0,4,3,1,4,2,3,3,False,12,False,1,2,1,3,infra & cloud,aucun,0,2
+885,25,homme,4256,marié(e),commercial,cadre commercial,1,5,5,2,3,2,2,1,1,4,3,False,12,False,0,1,4,1,marketing,occasionnel,0,3
+887,49,femme,3580,marié(e),consulting,assistant de direction,2,7,4,2,3,3,1,1,2,3,3,False,16,False,1,2,1,3,entrepreunariat,occasionnel,0,2
+888,24,homme,3162,marié(e),consulting,consultant,0,6,5,2,1,2,1,4,4,2,3,False,17,False,0,2,4,1,infra & cloud,aucun,3,4
+889,32,homme,6524,marié(e),commercial,cadre commercial,1,10,10,8,2,3,2,2,4,3,3,False,14,False,1,3,5,2,infra & cloud,frequent,5,3
+893,38,homme,2899,marié(e),commercial,représentant commercial,0,3,2,2,2,2,1,2,4,3,3,False,19,False,1,3,9,3,marketing,occasionnel,1,2
+894,42,femme,5231,marié(e),consulting,consultant,2,17,5,3,3,4,2,4,2,2,3,True,13,False,1,1,3,3,infra & cloud,occasionnel,1,3
+895,31,homme,2356,marié(e),consulting,assistant de direction,3,8,6,4,4,3,1,4,2,3,3,True,19,False,1,2,11,4,infra & cloud,occasionnel,0,2
+896,29,femme,2800,divorcé(e),commercial,représentant commercial,6,5,3,2,2,2,1,3,3,3,3,True,19,True,3,3,1,3,transformation digitale,occasionnel,0,2
+897,53,homme,11836,marié(e),commercial,cadre commercial,5,28,2,0,1,3,4,4,3,3,3,False,14,False,1,3,8,3,marketing,occasionnel,2,2
+899,35,homme,10903,marié(e),consulting,tech lead,3,16,13,10,4,2,3,2,1,3,3,False,16,False,0,2,25,3,entrepreunariat,occasionnel,4,8
+900,37,femme,2973,marié(e),commercial,représentant commercial,5,10,5,4,3,3,1,4,2,3,3,False,15,False,1,3,21,2,transformation digitale,frequent,0,0
+901,53,femme,14275,célibataire,consulting,directeur technique,6,33,12,9,4,3,4,4,3,3,3,False,18,False,0,0,23,4,infra & cloud,occasionnel,3,8
+902,43,femme,5562,marié(e),consulting,manager,4,12,5,2,4,3,2,4,2,2,3,False,13,False,1,2,1,3,infra & cloud,frequent,2,2
+903,47,femme,4537,marié(e),commercial,cadre commercial,0,8,7,6,3,3,2,4,1,3,4,True,22,False,1,2,2,2,marketing,occasionnel,7,7
+904,37,homme,7642,célibataire,commercial,cadre commercial,1,10,10,0,1,3,3,2,4,3,3,True,13,False,0,2,19,2,transformation digitale,aucun,0,9
+905,50,homme,17924,divorcé(e),consulting,senior manager,1,31,31,6,1,3,4,1,4,3,3,False,11,False,1,3,2,4,infra & cloud,aucun,14,7
+909,39,femme,5204,marié(e),ressources humaines,ressources humaines,8,13,5,4,4,2,2,4,3,3,3,False,11,False,2,2,2,3,infra & cloud,occasionnel,0,4
+910,33,homme,2277,divorcé(e),ressources humaines,ressources humaines,3,7,4,3,4,3,1,2,3,4,3,True,11,False,1,4,3,2,ressources humaines,occasionnel,0,3
+911,32,homme,2795,célibataire,consulting,consultant,1,1,1,0,1,3,1,4,3,1,4,True,24,True,0,2,25,4,infra & cloud,occasionnel,0,1
+912,29,femme,2532,divorcé(e),consulting,consultant,6,8,4,3,1,2,1,4,3,3,3,False,14,False,3,5,7,1,transformation digitale,occasionnel,0,3
+913,44,homme,2559,marié(e),consulting,assistant de direction,1,8,8,7,2,3,1,1,4,3,3,True,13,False,0,0,9,2,infra & cloud,occasionnel,7,1
+916,28,homme,4908,célibataire,commercial,cadre commercial,1,4,4,2,1,3,2,4,2,3,3,False,14,False,0,3,5,4,transformation digitale,occasionnel,0,2
+918,58,homme,2380,divorcé(e),consulting,consultant,9,3,1,0,4,2,1,4,4,2,3,True,14,True,1,3,2,1,infra & cloud,frequent,0,0
+920,43,femme,4765,divorcé(e),consulting,tech lead,4,4,1,0,1,3,2,2,3,4,4,False,21,False,1,2,8,3,infra & cloud,occasionnel,0,0
+922,20,femme,2044,célibataire,commercial,représentant commercial,1,2,2,2,3,2,1,3,4,2,3,False,13,True,0,3,2,3,transformation digitale,occasionnel,0,2
+923,21,femme,2693,célibataire,consulting,assistant de direction,1,1,1,0,4,3,1,4,1,2,3,False,19,True,0,3,18,1,autre,occasionnel,0,0
+924,36,homme,6586,marié(e),consulting,manager,0,17,16,8,3,3,2,4,1,2,3,True,17,False,1,2,14,1,infra & cloud,occasionnel,4,11
+925,47,femme,3294,célibataire,commercial,représentant commercial,1,3,3,2,4,2,1,4,1,2,3,True,18,False,0,3,2,4,infra & cloud,occasionnel,1,2
+926,22,femme,4171,marié(e),consulting,tech lead,0,4,3,2,2,3,2,3,1,4,3,True,19,True,1,3,3,1,infra & cloud,occasionnel,0,2
+927,41,femme,2778,divorcé(e),consulting,consultant,4,10,7,7,2,1,1,4,3,2,3,True,13,True,1,1,2,4,infra & cloud,occasionnel,1,0
+930,28,femme,2377,divorcé(e),consulting,assistant de direction,5,6,2,2,3,3,1,3,2,3,3,False,18,False,1,2,9,3,transformation digitale,occasionnel,2,2
+932,39,homme,2404,marié(e),consulting,consultant,7,8,2,2,4,3,1,1,4,1,4,True,21,True,0,2,6,3,transformation digitale,occasionnel,2,2
+933,27,femme,2318,célibataire,consulting,assistant de direction,1,1,1,1,2,3,1,3,3,3,3,False,19,False,0,2,4,3,infra & cloud,occasionnel,0,0
+934,34,homme,2008,divorcé(e),consulting,consultant,1,1,1,0,2,3,1,2,2,3,3,False,14,False,2,3,10,3,infra & cloud,occasionnel,1,0
+936,42,femme,6244,célibataire,commercial,cadre commercial,7,10,5,4,3,2,2,3,1,3,3,False,17,False,0,6,14,2,transformation digitale,occasionnel,0,3
+939,33,homme,2799,célibataire,consulting,assistant de direction,3,6,3,2,3,2,1,1,2,3,3,True,11,False,0,1,1,4,autre,occasionnel,0,2
+940,58,femme,10552,divorcé(e),consulting,manager,2,24,6,0,3,2,3,2,4,3,3,True,13,False,1,3,5,3,entrepreunariat,occasionnel,0,4
+941,31,homme,2329,marié(e),commercial,représentant commercial,3,13,7,7,2,2,1,3,2,4,3,False,15,False,0,2,7,4,infra & cloud,occasionnel,5,2
+942,35,femme,4014,marié(e),consulting,manager,1,10,10,6,4,3,2,4,4,1,4,True,25,False,1,2,21,1,infra & cloud,occasionnel,0,7
+944,49,femme,7403,marié(e),consulting,consultant,4,29,26,9,1,3,3,2,3,2,3,False,11,False,1,3,8,2,autre,occasionnel,1,7
+945,48,homme,2259,marié(e),consulting,assistant de direction,4,13,0,0,4,3,1,3,1,2,3,False,17,False,2,2,20,4,transformation digitale,occasionnel,0,0
+947,31,femme,6932,marié(e),commercial,cadre commercial,1,9,9,8,4,3,2,3,4,2,3,False,13,False,1,2,20,2,marketing,aucun,0,0
+949,36,homme,4678,célibataire,consulting,assistant de direction,2,8,6,2,2,3,1,4,3,3,3,False,18,False,0,6,7,4,autre,occasionnel,0,1
+950,38,femme,13582,marié(e),consulting,directeur technique,1,15,15,12,4,3,3,1,2,3,3,False,13,False,1,3,1,3,entrepreunariat,occasionnel,5,11
+951,32,femme,2332,marié(e),consulting,consultant,6,5,3,0,3,2,1,2,3,3,4,False,20,False,0,3,1,3,infra & cloud,aucun,0,2
+952,25,homme,2413,marié(e),commercial,représentant commercial,1,1,1,0,3,2,1,2,3,3,3,True,18,True,3,2,19,2,marketing,occasionnel,0,0
+954,40,homme,9705,divorcé(e),commercial,cadre commercial,2,11,1,0,1,2,3,2,2,2,3,False,12,False,1,2,10,4,marketing,occasionnel,0,0
+956,26,homme,4294,célibataire,commercial,cadre commercial,1,7,7,7,3,2,2,1,2,3,3,False,12,False,0,2,1,3,transformation digitale,frequent,0,7
+957,41,homme,4721,célibataire,consulting,consultant,2,20,18,13,4,3,1,1,3,3,3,True,13,False,0,3,6,3,transformation digitale,occasionnel,2,17
+958,36,homme,2519,célibataire,consulting,consultant,4,16,11,8,3,3,1,3,3,3,4,False,21,False,0,6,2,4,transformation digitale,occasionnel,3,9
+959,19,homme,2121,célibataire,commercial,représentant commercial,1,1,1,0,4,2,1,2,2,4,3,True,13,True,0,3,21,3,autre,occasionnel,0,0
+960,20,homme,2973,célibataire,consulting,consultant,1,1,1,0,1,3,1,1,2,3,3,False,19,True,0,2,4,3,entrepreunariat,occasionnel,0,0
+961,31,femme,5855,marié(e),consulting,manager,0,10,9,7,4,3,2,4,3,1,3,True,11,False,2,2,12,3,transformation digitale,occasionnel,8,5
+964,40,homme,3617,divorcé(e),consulting,assistant de direction,8,3,1,1,4,3,1,2,4,3,3,True,14,False,1,2,9,4,transformation digitale,frequent,0,0
+966,32,femme,6725,marié(e),consulting,tech lead,1,8,8,7,3,3,2,1,3,4,3,False,12,False,1,2,3,4,transformation digitale,occasionnel,6,3
+967,36,homme,10325,marié(e),commercial,cadre commercial,1,16,16,7,3,2,3,4,1,3,3,True,11,True,1,6,3,1,infra & cloud,occasionnel,3,7
+969,33,femme,6949,célibataire,consulting,manager,0,6,5,0,2,2,2,4,1,3,3,False,14,False,0,3,1,3,infra & cloud,occasionnel,1,4
+970,37,homme,10609,marié(e),commercial,cadre commercial,5,17,14,1,1,2,3,3,3,1,3,False,11,True,0,2,1,4,infra & cloud,occasionnel,11,7
+972,45,homme,4447,marié(e),consulting,consultant,1,9,9,7,3,3,2,2,2,2,3,False,12,False,0,5,4,2,infra & cloud,aucun,0,8
+974,29,femme,2157,marié(e),commercial,représentant commercial,1,3,3,1,3,3,1,4,2,3,3,False,15,False,1,5,20,3,entrepreunariat,frequent,0,2
+975,35,femme,4601,marié(e),commercial,cadre commercial,1,5,5,2,3,3,2,3,2,3,3,False,16,False,0,3,18,3,transformation digitale,occasionnel,1,0
+976,52,homme,17099,marié(e),consulting,senior manager,2,26,9,8,4,3,4,4,2,2,3,False,15,False,1,2,1,2,infra & cloud,occasionnel,7,8
+977,58,homme,2479,célibataire,consulting,assistant de direction,4,7,1,0,4,3,1,3,1,3,4,False,24,True,0,4,2,3,entrepreunariat,occasionnel,0,0
+981,53,homme,14852,divorcé(e),commercial,senior manager,6,22,17,13,3,3,4,3,3,4,3,False,13,False,1,3,2,2,transformation digitale,occasionnel,15,2
+982,30,homme,7264,divorcé(e),commercial,cadre commercial,5,10,8,4,3,3,3,3,1,4,3,False,11,False,1,2,8,2,autre,occasionnel,7,7
+983,38,femme,5666,célibataire,commercial,cadre commercial,1,6,5,3,3,3,2,4,2,3,3,True,13,False,0,1,10,3,entrepreunariat,aucun,1,3
+984,35,homme,7823,divorcé(e),commercial,cadre commercial,6,12,10,9,4,3,3,4,2,3,3,False,13,False,1,2,3,4,infra & cloud,occasionnel,0,8
+985,39,homme,7880,célibataire,commercial,cadre commercial,0,9,8,7,1,4,3,3,4,3,3,False,18,False,0,3,2,5,infra & cloud,occasionnel,0,7
+986,40,femme,13194,célibataire,commercial,cadre commercial,4,22,1,0,2,4,4,2,4,2,3,True,16,True,0,2,24,3,infra & cloud,aucun,0,0
+987,47,homme,5067,divorcé(e),consulting,tech lead,1,20,19,10,3,4,2,3,3,4,3,True,19,False,0,3,16,4,transformation digitale,frequent,2,7
+990,36,homme,5079,divorcé(e),commercial,cadre commercial,4,12,7,7,1,3,2,4,4,3,3,False,13,False,2,3,8,4,entrepreunariat,aucun,0,7
+991,31,homme,2321,célibataire,consulting,assistant de direction,0,4,3,2,3,2,1,1,1,3,4,True,22,True,0,0,9,2,transformation digitale,aucun,1,2
+992,33,homme,17444,célibataire,commercial,senior manager,1,10,10,8,4,3,4,3,4,3,3,False,11,False,0,2,17,3,infra & cloud,aucun,6,0
+994,29,femme,2404,célibataire,consulting,assistant de direction,6,3,0,0,4,2,1,1,3,3,4,True,20,True,0,5,10,3,infra & cloud,occasionnel,0,0
+995,33,femme,3452,célibataire,consulting,assistant de direction,3,5,3,2,2,3,1,4,1,3,3,False,18,False,0,4,13,1,infra & cloud,occasionnel,0,2
+996,45,femme,2270,divorcé(e),consulting,consultant,3,8,5,3,4,3,1,4,4,3,3,False,14,False,2,2,1,4,transformation digitale,occasionnel,0,2
+997,50,homme,17399,divorcé(e),consulting,directeur technique,9,32,5,4,4,3,4,4,3,2,4,False,22,False,1,1,1,2,transformation digitale,occasionnel,1,3
+998,33,femme,5488,marié(e),consulting,manager,1,6,6,5,3,4,2,2,1,3,3,True,13,False,1,2,1,4,autre,frequent,1,2
+999,41,homme,19419,divorcé(e),consulting,directeur technique,2,21,18,16,1,3,5,3,2,4,3,False,17,False,1,2,9,3,transformation digitale,frequent,0,11
+1001,27,femme,2811,marié(e),consulting,consultant,9,4,2,2,3,3,1,2,2,3,3,False,14,False,1,2,16,4,entrepreunariat,occasionnel,2,2
+1002,45,homme,3633,marié(e),consulting,consultant,1,9,9,8,4,3,2,1,3,3,3,True,15,False,1,2,23,2,infra & cloud,aucun,0,8
+1003,47,femme,4163,célibataire,commercial,cadre commercial,1,9,9,0,4,3,2,4,3,3,3,True,17,False,0,0,4,2,infra & cloud,occasionnel,0,7
+1004,30,femme,2132,marié(e),consulting,assistant de direction,4,7,5,2,1,3,1,3,2,3,3,True,11,True,0,2,22,3,infra & cloud,occasionnel,0,1
+1005,50,homme,13973,marié(e),consulting,tech lead,3,22,12,11,4,3,4,3,4,3,3,True,18,False,1,2,24,3,infra & cloud,occasionnel,1,5
+1006,38,homme,2684,marié(e),consulting,assistant de direction,0,3,2,1,3,3,1,3,2,2,3,False,17,False,1,0,10,1,transformation digitale,frequent,0,2
+1007,46,homme,10845,divorcé(e),consulting,tech lead,6,13,8,7,4,3,3,3,2,3,3,False,13,False,1,3,7,2,transformation digitale,occasionnel,0,7
+1009,24,femme,4377,divorcé(e),consulting,tech lead,1,5,4,2,4,2,2,3,2,3,3,False,15,False,2,6,17,1,transformation digitale,occasionnel,3,2
+1010,35,homme,3743,divorcé(e),consulting,consultant,1,5,4,2,3,2,1,2,4,1,4,True,24,True,1,2,14,4,autre,occasionnel,0,2
+1011,31,femme,4148,marié(e),consulting,tech lead,1,4,4,3,3,3,2,1,3,3,3,False,12,False,1,1,1,1,infra & cloud,frequent,0,3
+1012,18,homme,1051,célibataire,consulting,assistant de direction,1,0,0,0,2,3,1,4,4,3,3,False,15,False,0,2,5,2,infra & cloud,aucun,0,0
+1013,54,femme,10739,marié(e),consulting,tech lead,8,22,10,7,3,3,3,3,3,3,3,False,11,False,1,2,17,3,entrepreunariat,occasionnel,0,8
+1014,35,femme,10388,divorcé(e),consulting,manager,1,16,16,10,3,3,3,3,3,2,3,True,11,False,1,3,25,4,transformation digitale,occasionnel,10,1
+1015,30,femme,11416,marié(e),consulting,directeur technique,0,9,8,7,2,4,3,1,3,2,3,True,12,False,3,4,8,2,infra & cloud,occasionnel,1,7
+1016,20,femme,2600,célibataire,consulting,assistant de direction,1,1,1,0,4,2,1,1,1,3,3,True,15,True,0,2,11,3,transformation digitale,occasionnel,0,0
+1017,30,femme,2422,célibataire,consulting,consultant,0,4,3,2,2,3,1,2,1,3,3,False,17,True,0,3,5,3,transformation digitale,frequent,1,2
+1018,26,homme,5472,marié(e),consulting,tech lead,1,8,8,7,4,4,2,4,2,3,3,False,12,False,0,2,2,2,transformation digitale,occasionnel,1,3
+1019,22,homme,2451,marié(e),consulting,consultant,1,4,4,3,2,1,1,1,1,2,3,False,15,False,1,3,8,1,infra & cloud,occasionnel,1,1
+1022,48,homme,4240,célibataire,consulting,manager,2,19,2,2,1,2,2,3,4,3,3,False,13,False,0,0,6,3,infra & cloud,occasionnel,2,2
+1024,48,homme,10999,célibataire,consulting,manager,7,27,15,11,3,2,3,3,2,3,3,False,14,False,0,3,4,4,infra & cloud,occasionnel,4,8
+1025,41,femme,5003,célibataire,consulting,tech lead,6,8,2,2,4,3,2,3,2,3,3,False,14,False,0,6,7,2,transformation digitale,occasionnel,2,1
+1026,39,femme,12742,marié(e),consulting,tech lead,1,21,21,6,4,2,4,4,3,3,3,False,16,False,1,3,1,1,infra & cloud,occasionnel,11,8
+1027,27,femme,4227,marié(e),consulting,tech lead,0,4,3,2,1,3,2,4,2,3,3,False,18,False,1,2,2,4,infra & cloud,occasionnel,2,2
+1028,35,homme,3917,divorcé(e),consulting,consultant,1,3,3,2,2,3,1,4,1,2,4,False,20,False,1,4,10,3,autre,occasionnel,1,2
+1029,42,homme,18303,marié(e),commercial,senior manager,6,21,1,0,4,3,5,3,2,4,3,False,13,False,0,3,5,2,marketing,occasionnel,0,0
+1030,50,homme,2380,marié(e),consulting,consultant,4,8,1,0,1,3,1,4,2,3,3,False,18,False,0,5,9,3,infra & cloud,occasionnel,0,0
+1032,59,femme,13726,célibataire,consulting,tech lead,3,30,5,3,3,2,4,4,1,3,3,True,13,False,0,4,2,3,infra & cloud,occasionnel,4,3
+1033,37,femme,4777,marié(e),consulting,manager,5,15,1,0,1,1,2,2,1,1,3,False,15,True,0,2,11,2,transformation digitale,occasionnel,0,0
+1034,55,homme,6385,marié(e),consulting,manager,3,17,8,7,3,3,2,2,4,3,3,True,14,False,2,3,18,4,transformation digitale,frequent,6,7
+1035,41,femme,19973,divorcé(e),consulting,directeur technique,1,21,21,16,2,1,5,3,2,3,4,False,22,False,2,3,7,1,infra & cloud,aucun,5,10
+1036,38,homme,6861,célibataire,commercial,cadre commercial,8,19,1,0,2,3,2,4,3,3,3,True,12,False,0,1,3,4,infra & cloud,occasionnel,0,0
+1037,26,homme,4969,célibataire,commercial,cadre commercial,8,7,2,2,2,1,2,1,4,3,3,False,18,True,0,6,29,2,transformation digitale,aucun,2,2
+1038,52,femme,19845,marié(e),commercial,senior manager,1,33,32,14,1,1,5,4,4,3,3,False,15,True,1,3,2,1,marketing,occasionnel,6,9
+1039,44,femme,13320,marié(e),commercial,cadre commercial,3,23,12,11,4,4,4,4,3,3,3,True,18,False,1,2,28,3,transformation digitale,occasionnel,11,11
+1040,50,femme,6347,marié(e),commercial,cadre commercial,0,19,18,7,4,3,2,3,1,3,3,False,12,False,1,3,1,3,infra & cloud,aucun,0,13
+1042,36,femme,2743,célibataire,consulting,consultant,1,18,17,13,3,4,1,1,3,3,3,False,16,True,0,1,16,4,infra & cloud,occasionnel,15,14
+1043,39,femme,10880,célibataire,consulting,tech lead,1,21,21,6,4,3,3,1,3,3,3,True,13,False,0,2,22,3,transformation digitale,frequent,2,8
+1044,33,femme,2342,célibataire,commercial,représentant commercial,0,3,2,2,2,2,1,4,4,2,3,False,19,False,0,2,8,1,infra & cloud,aucun,2,2
+1045,45,femme,17650,marié(e),commercial,senior manager,3,26,9,3,4,3,4,4,2,4,3,False,13,False,1,4,11,2,infra & cloud,occasionnel,1,1
+1046,32,femme,4025,célibataire,consulting,consultant,9,10,8,7,4,3,1,3,2,3,3,False,12,False,0,2,29,4,transformation digitale,aucun,7,7
+1047,34,homme,9725,divorcé(e),commercial,cadre commercial,0,16,15,1,2,4,2,4,4,2,3,False,11,False,1,2,1,4,marketing,occasionnel,0,9
+1048,59,homme,11904,marié(e),commercial,senior manager,3,14,6,4,2,3,3,4,3,1,3,True,14,False,1,1,1,2,entrepreunariat,occasionnel,0,4
+1049,45,homme,2177,célibataire,ressources humaines,ressources humaines,1,6,6,3,2,3,1,2,1,3,3,False,16,False,0,3,24,4,transformation digitale,occasionnel,0,4
+1050,53,femme,7525,marié(e),commercial,cadre commercial,2,30,15,7,3,2,3,2,1,3,3,False,12,False,1,2,2,3,marketing,frequent,6,12
+1052,36,homme,4834,divorcé(e),consulting,consultant,7,9,1,0,1,3,2,3,2,2,3,False,14,True,1,3,15,3,autre,occasionnel,0,0
+1053,26,homme,2042,marié(e),consulting,assistant de direction,6,6,3,2,1,3,1,1,2,3,3,True,14,True,1,2,2,3,infra & cloud,frequent,1,2
+1055,34,femme,2220,marié(e),commercial,représentant commercial,1,1,1,1,3,3,1,3,4,3,3,True,19,False,1,2,10,4,infra & cloud,occasionnel,0,0
+1056,28,homme,1052,marié(e),commercial,représentant commercial,1,1,1,0,4,3,1,2,2,3,4,False,22,False,0,5,10,1,transformation digitale,occasionnel,0,0
+1060,38,homme,2821,marié(e),consulting,assistant de direction,3,8,2,2,3,3,1,3,1,3,3,False,16,False,1,2,3,4,autre,frequent,2,2
+1061,50,homme,19237,marié(e),consulting,directeur technique,2,29,8,1,2,3,5,3,4,2,3,True,11,False,1,2,2,4,transformation digitale,occasionnel,7,7
+1062,37,femme,4107,célibataire,consulting,manager,3,8,4,3,4,3,2,2,1,2,3,False,15,False,0,3,3,3,autre,occasionnel,0,1
+1066,40,homme,8396,marié(e),commercial,cadre commercial,1,8,7,7,3,3,2,1,2,2,3,False,14,False,1,3,26,3,marketing,occasionnel,7,5
+1068,26,femme,2007,divorcé(e),consulting,assistant de direction,1,5,5,3,1,2,1,3,3,3,3,False,13,False,2,5,1,1,transformation digitale,frequent,1,3
+1069,46,homme,19627,divorcé(e),consulting,directeur technique,9,23,2,2,4,3,5,4,4,3,3,False,17,False,2,0,1,4,transformation digitale,occasionnel,2,2
+1070,54,femme,10686,marié(e),commercial,cadre commercial,6,13,9,4,3,2,3,3,2,3,3,False,11,False,1,4,2,4,infra & cloud,occasionnel,7,0
+1071,56,femme,2942,marié(e),consulting,assistant de direction,2,18,5,4,1,3,1,3,2,3,3,False,19,False,1,4,9,3,transformation digitale,frequent,0,3
+1073,36,femme,8858,célibataire,consulting,tech lead,0,15,14,8,4,2,3,4,2,2,3,False,11,False,0,2,12,5,transformation digitale,occasionnel,7,8
+1074,55,homme,16756,célibataire,consulting,senior manager,7,31,9,7,3,2,4,1,2,4,3,False,15,False,0,3,2,1,transformation digitale,aucun,6,2
+1076,43,homme,10798,divorcé(e),commercial,cadre commercial,5,18,1,0,3,2,3,4,3,3,3,False,13,False,1,5,25,3,transformation digitale,occasionnel,0,0
+1077,20,femme,2323,célibataire,commercial,représentant commercial,1,2,2,2,4,3,1,4,2,3,3,True,14,True,0,3,9,3,marketing,frequent,0,2
+1079,21,femme,1416,célibataire,consulting,consultant,1,1,1,0,3,2,1,1,1,2,3,False,13,True,0,6,10,3,infra & cloud,occasionnel,1,0
+1080,46,femme,4615,divorcé(e),consulting,assistant de direction,8,19,16,13,4,2,2,1,1,3,4,True,23,False,3,2,8,4,infra & cloud,occasionnel,1,7
+1081,51,homme,2461,marié(e),consulting,assistant de direction,9,18,10,0,1,3,1,3,3,4,3,True,12,True,3,2,4,4,infra & cloud,occasionnel,2,7
+1082,28,homme,8722,célibataire,consulting,manager,1,10,10,7,2,2,3,1,1,2,3,False,12,True,0,2,24,2,entrepreunariat,aucun,1,9
+1083,26,homme,3955,marié(e),consulting,consultant,1,6,5,3,1,2,1,1,1,3,3,False,16,False,2,2,1,2,transformation digitale,occasionnel,1,3
+1084,30,homme,9957,marié(e),consulting,tech lead,0,7,6,2,3,3,2,1,3,2,3,False,15,False,1,1,20,3,autre,occasionnel,0,2
+1085,41,femme,3376,marié(e),consulting,assistant de direction,1,10,10,6,2,4,1,3,3,3,3,False,13,False,0,3,7,2,entrepreunariat,occasionnel,0,8
+1088,38,femme,8823,marié(e),consulting,manager,0,20,19,9,3,2,3,3,1,2,3,False,18,False,1,4,17,1,infra & cloud,occasionnel,1,9
+1092,40,homme,10322,marié(e),consulting,manager,4,14,11,10,1,3,3,4,4,3,4,False,20,False,1,6,20,4,entrepreunariat,occasionnel,11,1
+1094,27,homme,4621,marié(e),consulting,consultant,1,3,3,2,1,1,1,3,4,3,3,False,19,False,3,4,8,5,infra & cloud,aucun,1,2
+1096,55,homme,10976,marié(e),consulting,tech lead,3,23,3,2,4,3,3,2,2,3,3,False,18,False,1,4,2,1,infra & cloud,frequent,1,2
+1097,28,femme,3660,célibataire,consulting,assistant de direction,3,10,8,7,3,3,2,3,4,4,3,False,13,False,0,4,10,3,autre,occasionnel,1,7
+1098,44,homme,10482,marié(e),ressources humaines,ressources humaines,9,24,20,6,2,2,3,1,4,3,3,False,14,True,1,1,1,2,transformation digitale,occasionnel,3,6
+1099,33,homme,7119,divorcé(e),consulting,manager,4,9,3,2,4,2,3,4,3,3,3,False,15,False,1,2,5,3,infra & cloud,occasionnel,1,2
+1100,35,homme,9582,célibataire,commercial,cadre commercial,0,9,8,7,4,3,3,1,1,3,4,True,22,True,0,2,4,3,entrepreunariat,occasionnel,4,7
+1101,33,femme,4508,célibataire,consulting,assistant de direction,1,14,13,7,1,2,2,3,2,3,4,False,22,True,0,4,29,4,transformation digitale,frequent,3,8
+1102,28,homme,2207,divorcé(e),consulting,consultant,1,4,4,2,1,3,1,3,4,2,3,False,16,False,1,5,15,2,infra & cloud,occasionnel,2,2
+1103,34,homme,7756,célibataire,consulting,manager,0,7,6,2,1,3,2,4,3,2,3,False,17,False,0,1,3,1,infra & cloud,frequent,0,4
+1105,37,femme,6694,divorcé(e),commercial,cadre commercial,2,8,1,0,4,2,2,4,3,3,3,True,14,False,3,5,10,4,infra & cloud,occasionnel,0,0
+1106,25,homme,3691,marié(e),consulting,consultant,1,7,7,7,4,3,1,4,2,4,3,True,15,True,1,3,4,1,entrepreunariat,occasionnel,5,6
+1107,26,homme,2377,divorcé(e),consulting,consultant,1,1,1,1,1,3,1,3,3,2,4,False,20,True,1,0,21,3,transformation digitale,occasionnel,0,0
+1108,33,homme,2313,célibataire,consulting,assistant de direction,4,5,2,2,1,2,1,2,2,3,4,True,20,True,0,0,25,3,transformation digitale,occasionnel,2,2
+1109,42,homme,17665,marié(e),consulting,senior manager,0,23,22,6,4,3,4,1,4,3,3,False,17,False,1,3,2,2,transformation digitale,occasionnel,13,7
+1111,28,homme,2596,divorcé(e),consulting,consultant,1,1,1,0,1,2,1,2,1,3,3,False,15,True,2,2,1,3,transformation digitale,frequent,0,0
+1113,50,homme,4728,célibataire,commercial,cadre commercial,3,5,0,0,4,3,2,3,4,3,3,True,14,True,0,4,1,4,autre,frequent,0,0
+1114,33,femme,4302,marié(e),commercial,cadre commercial,0,4,3,2,4,3,2,2,3,3,3,False,17,False,1,3,7,3,infra & cloud,frequent,0,2
+1115,34,homme,2979,marié(e),consulting,assistant de direction,3,6,0,0,3,2,1,4,4,3,3,False,17,False,3,2,3,4,infra & cloud,aucun,0,0
+1116,48,homme,16885,célibataire,consulting,senior manager,2,27,5,4,1,4,4,4,3,2,4,False,22,False,0,3,1,4,transformation digitale,aucun,2,1
+1117,45,femme,5593,marié(e),commercial,cadre commercial,1,15,15,10,2,2,2,3,4,3,3,False,13,False,1,2,9,4,infra & cloud,aucun,4,12
+1118,52,homme,10445,célibataire,consulting,manager,7,18,8,6,2,3,3,2,4,3,3,False,19,False,0,4,7,4,infra & cloud,occasionnel,4,0
+1119,38,homme,8740,divorcé(e),commercial,cadre commercial,0,9,8,7,3,2,3,3,2,3,3,True,14,False,2,2,10,4,marketing,occasionnel,2,7
+1120,29,femme,2514,divorcé(e),consulting,assistant de direction,4,11,7,5,3,3,1,4,1,3,4,False,22,False,1,1,28,4,infra & cloud,occasionnel,1,7
+1121,28,femme,7655,divorcé(e),consulting,tech lead,0,10,9,7,4,3,3,2,2,2,3,False,17,False,3,3,3,3,transformation digitale,occasionnel,1,7
+1124,46,homme,17465,marié(e),commercial,senior manager,3,23,12,9,1,3,4,3,4,3,3,False,12,False,1,3,3,1,marketing,occasionnel,4,9
+1125,38,homme,7351,célibataire,commercial,cadre commercial,7,10,1,0,4,3,3,2,3,3,3,False,16,False,0,2,2,2,marketing,occasionnel,0,0
+1126,43,femme,10820,marié(e),consulting,tech lead,8,18,8,7,3,3,3,1,3,3,3,False,11,False,1,1,27,3,infra & cloud,frequent,0,1
+1127,39,homme,12169,divorcé(e),consulting,manager,7,21,18,7,1,3,4,4,4,3,3,False,11,True,3,4,2,3,infra & cloud,frequent,11,5
+1128,40,homme,19626,célibataire,consulting,directeur technique,1,21,20,7,3,2,5,3,1,4,3,False,14,False,0,2,14,3,transformation digitale,occasionnel,4,9
+1131,21,femme,2070,célibataire,consulting,assistant de direction,1,2,2,2,4,2,1,2,3,4,3,True,11,False,0,6,1,1,entrepreunariat,occasionnel,2,2
+1132,39,homme,6782,célibataire,consulting,consultant,9,9,5,4,3,3,2,2,3,2,3,False,15,False,0,2,9,3,infra & cloud,aucun,0,3
+1133,36,homme,7779,célibataire,consulting,tech lead,2,18,11,9,1,3,2,4,1,3,4,False,20,False,0,0,18,4,infra & cloud,aucun,0,9
+1135,31,homme,2791,marié(e),commercial,représentant commercial,0,3,2,2,3,4,1,4,1,3,3,False,12,False,1,4,20,3,infra & cloud,frequent,2,2
+1136,28,homme,3201,marié(e),consulting,assistant de direction,0,6,5,3,1,2,1,2,1,1,3,False,17,False,0,2,2,1,infra & cloud,occasionnel,0,4
+1137,35,homme,4968,divorcé(e),commercial,cadre commercial,1,5,5,2,4,3,2,4,4,3,3,False,11,False,1,3,11,2,marketing,frequent,0,2
+1138,49,homme,13120,marié(e),commercial,cadre commercial,6,22,9,8,4,2,4,2,2,3,3,False,17,False,1,3,8,4,entrepreunariat,occasionnel,2,3
+1140,34,homme,4033,célibataire,consulting,tech lead,2,5,3,2,4,3,2,3,4,2,3,False,11,False,0,3,2,2,infra & cloud,frequent,0,2
+1143,29,femme,3291,divorcé(e),consulting,assistant de direction,0,8,7,5,4,3,1,2,4,2,3,False,14,False,2,2,10,3,infra & cloud,frequent,1,1
+1148,42,homme,4272,célibataire,consulting,consultant,4,16,1,0,2,1,2,4,1,3,3,False,19,False,0,3,29,3,transformation digitale,occasionnel,0,0
+1150,29,homme,5056,marié(e),consulting,tech lead,1,10,10,7,2,2,2,4,3,2,3,True,15,False,1,2,8,1,transformation digitale,occasionnel,1,2
+1152,38,homme,2844,marié(e),ressources humaines,ressources humaines,1,7,7,6,3,4,1,3,4,4,3,False,13,False,1,2,1,3,ressources humaines,occasionnel,5,0
+1154,28,homme,2703,divorcé(e),consulting,assistant de direction,1,3,3,1,3,2,1,3,4,3,3,True,14,False,1,2,6,3,infra & cloud,frequent,0,2
+1156,18,homme,1904,célibataire,consulting,consultant,1,0,0,0,3,3,1,3,4,3,3,False,12,True,0,0,8,1,transformation digitale,aucun,0,0
+1157,33,femme,8224,célibataire,commercial,cadre commercial,0,6,5,2,1,3,2,1,1,3,3,True,17,True,0,3,9,4,marketing,occasionnel,0,3
+1158,41,homme,4766,marié(e),consulting,consultant,3,6,1,0,2,3,1,4,1,3,3,True,11,False,1,4,12,4,infra & cloud,occasionnel,0,0
+1160,31,homme,2610,marié(e),consulting,consultant,1,2,2,2,3,3,1,3,3,2,3,False,12,True,1,5,15,3,transformation digitale,frequent,2,2
+1161,37,femme,5731,divorcé(e),consulting,manager,7,9,6,2,3,2,2,4,3,3,3,False,13,False,2,2,25,2,transformation digitale,occasionnel,1,3
+1162,27,homme,2539,marié(e),consulting,assistant de direction,1,4,4,2,4,2,1,3,3,3,3,False,13,False,1,0,6,3,infra & cloud,occasionnel,2,2
+1163,34,femme,5714,marié(e),commercial,cadre commercial,1,6,6,5,2,3,2,3,1,2,4,False,20,False,0,3,9,1,infra & cloud,occasionnel,1,3
+1164,35,homme,4323,célibataire,ressources humaines,ressources humaines,1,6,5,4,3,3,1,3,2,1,3,False,17,False,0,2,8,4,entrepreunariat,occasionnel,1,4
+1165,29,femme,7336,marié(e),commercial,cadre commercial,1,11,11,8,4,2,3,1,1,1,3,False,13,True,1,3,23,1,infra & cloud,occasionnel,3,10
+1166,40,femme,13499,célibataire,consulting,directeur technique,9,20,18,7,2,3,3,3,3,2,3,False,17,False,0,3,9,4,transformation digitale,frequent,2,13
+1167,42,homme,13758,célibataire,commercial,cadre commercial,0,22,21,9,3,3,4,1,2,2,3,True,12,True,0,2,12,3,infra & cloud,frequent,13,14
+1171,42,homme,5155,célibataire,commercial,cadre commercial,7,9,6,4,2,3,2,1,4,4,3,False,13,False,0,3,4,4,marketing,occasionnel,1,5
+1172,35,homme,2258,marié(e),consulting,consultant,6,10,8,0,4,2,1,3,2,3,3,False,12,False,1,2,1,4,transformation digitale,occasionnel,1,7
+1173,24,homme,3597,célibataire,consulting,consultant,8,6,4,3,4,3,1,2,4,3,4,False,22,False,0,2,24,3,transformation digitale,occasionnel,1,2
+1175,28,femme,2515,marié(e),consulting,consultant,1,1,1,1,3,3,1,4,4,2,3,True,11,True,0,4,12,1,infra & cloud,occasionnel,0,0
+1177,26,homme,4420,marié(e),consulting,consultant,1,8,8,7,1,4,1,4,2,3,4,False,22,False,1,2,3,4,transformation digitale,occasionnel,0,7
+1179,30,homme,6578,marié(e),commercial,cadre commercial,1,10,10,3,3,2,2,3,1,3,3,False,18,False,1,3,10,3,marketing,occasionnel,1,4
+1180,40,femme,4422,marié(e),consulting,assistant de direction,3,16,1,1,3,2,2,4,4,1,3,True,13,False,1,3,26,2,transformation digitale,frequent,0,0
+1182,35,homme,10274,divorcé(e),consulting,tech lead,2,15,7,7,3,2,3,2,2,4,3,False,18,False,1,2,2,3,infra & cloud,occasionnel,6,4
+1184,34,homme,5343,célibataire,consulting,manager,0,14,13,9,4,2,2,1,3,3,4,False,20,False,0,3,1,3,transformation digitale,frequent,4,9
+1185,35,homme,2376,marié(e),consulting,consultant,1,2,2,2,4,2,1,4,2,4,3,False,13,False,1,2,4,4,autre,frequent,2,2
+1188,43,femme,5346,célibataire,commercial,cadre commercial,8,7,4,3,1,1,2,3,2,2,3,False,13,True,0,2,9,3,marketing,occasionnel,1,3
+1190,32,femme,2827,divorcé(e),commercial,représentant commercial,1,1,1,0,3,3,1,1,3,3,3,False,12,False,3,3,2,1,infra & cloud,aucun,0,0
+1191,56,femme,19943,divorcé(e),consulting,senior manager,4,28,5,2,4,3,5,1,4,3,3,False,13,False,1,2,4,4,entrepreunariat,occasionnel,4,2
+1192,29,femme,3131,marié(e),consulting,consultant,1,10,10,8,2,3,1,4,1,3,3,False,13,False,1,5,6,1,transformation digitale,occasionnel,0,8
+1193,19,homme,2552,célibataire,consulting,assistant de direction,1,1,1,1,3,3,1,1,3,3,4,False,25,False,0,4,9,2,infra & cloud,occasionnel,0,0
+1195,45,femme,4477,marié(e),consulting,assistant de direction,4,7,3,2,1,3,1,3,3,2,3,True,19,False,1,2,7,3,transformation digitale,occasionnel,0,2
+1196,37,femme,6474,marié(e),consulting,tech lead,1,14,14,8,4,2,2,4,2,2,3,False,13,False,1,2,1,3,infra & cloud,occasionnel,3,11
+1198,20,homme,3033,célibataire,consulting,consultant,1,2,2,2,1,2,1,3,1,2,3,False,12,False,0,2,3,3,infra & cloud,occasionnel,1,2
+1200,44,homme,2936,célibataire,consulting,assistant de direction,1,6,6,4,3,3,1,3,3,3,3,True,11,True,0,4,10,4,infra & cloud,occasionnel,0,2
+1201,53,femme,18606,divorcé(e),consulting,senior manager,3,26,7,7,4,3,5,3,2,3,3,False,18,False,1,6,7,2,transformation digitale,occasionnel,4,7
+1202,29,femme,2168,marié(e),consulting,assistant de direction,0,6,5,4,2,1,1,4,1,2,3,True,18,False,1,2,15,1,infra & cloud,occasionnel,1,3
+1203,22,homme,2853,marié(e),consulting,assistant de direction,0,1,0,0,3,2,1,4,2,3,3,True,11,True,1,5,3,4,infra & cloud,frequent,0,0
+1204,46,femme,17048,marié(e),commercial,senior manager,8,28,26,15,3,3,4,1,1,3,4,False,23,False,0,2,2,3,marketing,occasionnel,15,9
+1206,44,homme,2290,célibataire,consulting,assistant de direction,2,6,0,0,4,1,1,3,4,3,3,False,13,False,0,3,17,3,infra & cloud,aucun,0,0
+1207,33,homme,3600,marié(e),ressources humaines,ressources humaines,1,5,5,4,2,3,1,3,4,3,3,False,13,False,1,2,2,3,ressources humaines,occasionnel,1,4
+1210,41,homme,2107,divorcé(e),consulting,assistant de direction,6,5,1,0,1,2,1,1,1,1,3,False,17,True,1,2,5,2,infra & cloud,aucun,0,0
+1211,30,homme,4115,divorcé(e),commercial,cadre commercial,8,8,4,3,3,3,2,1,3,3,3,False,19,False,3,3,29,4,infra & cloud,occasionnel,0,3
+1212,40,homme,4327,marié(e),commercial,cadre commercial,5,5,0,0,2,3,2,2,4,3,3,False,12,False,3,2,2,4,transformation digitale,frequent,0,0
+1215,50,femme,17856,marié(e),consulting,senior manager,2,32,2,2,4,3,4,1,3,3,4,False,22,False,1,3,2,3,transformation digitale,frequent,2,2
+1216,28,homme,3196,marié(e),consulting,consultant,1,6,6,5,4,2,1,1,3,3,3,False,12,False,3,2,19,4,transformation digitale,occasionnel,3,3
+1217,46,homme,19081,marié(e),consulting,directeur technique,5,25,4,2,4,3,5,2,1,3,3,False,11,False,1,2,15,2,infra & cloud,occasionnel,0,3
+1218,35,homme,8966,marié(e),commercial,cadre commercial,3,15,7,7,3,3,2,1,4,3,3,True,15,False,3,2,17,4,infra & cloud,occasionnel,1,7
+1219,24,femme,2210,marié(e),consulting,consultant,1,1,1,0,4,3,1,2,1,1,3,False,13,True,1,3,17,2,infra & cloud,occasionnel,0,0
+1220,33,femme,4539,marié(e),commercial,cadre commercial,1,10,10,7,2,3,2,3,1,2,3,False,12,False,1,3,25,3,transformation digitale,frequent,0,1
+1221,36,homme,2741,divorcé(e),consulting,consultant,1,7,7,7,3,1,1,3,3,3,3,False,14,False,1,4,6,4,infra & cloud,occasionnel,1,7
+1224,30,homme,3491,divorcé(e),consulting,consultant,1,10,10,7,3,3,2,3,1,2,3,False,13,False,3,4,7,4,infra & cloud,occasionnel,8,9
+1225,44,homme,4541,célibataire,consulting,assistant de direction,1,20,20,11,4,3,2,4,2,3,4,False,25,False,0,3,29,4,autre,occasionnel,13,17
+1226,20,homme,2678,célibataire,commercial,représentant commercial,1,2,2,1,3,4,1,4,4,3,3,False,17,False,0,2,21,3,marketing,occasionnel,2,2
+1228,46,homme,7379,divorcé(e),consulting,tech lead,2,12,6,3,4,3,2,4,3,2,3,False,11,False,1,3,2,4,entrepreunariat,occasionnel,1,4
+1231,42,homme,6272,marié(e),ressources humaines,ressources humaines,7,10,4,3,4,4,2,1,1,4,3,False,16,False,1,3,2,5,transformation digitale,aucun,0,3
+1233,60,homme,5220,divorcé(e),commercial,cadre commercial,0,12,11,7,2,4,2,4,2,3,3,True,18,False,1,3,7,4,marketing,occasionnel,1,9
+1234,32,femme,2743,marié(e),consulting,consultant,1,2,2,2,3,2,1,2,3,3,4,False,20,False,1,2,13,3,autre,frequent,2,2
+1235,32,femme,4998,célibataire,consulting,assistant de direction,4,10,8,7,4,3,2,3,4,3,3,True,14,False,0,2,2,2,infra & cloud,frequent,0,7
+1237,36,femme,10252,divorcé(e),consulting,tech lead,2,17,7,7,3,1,3,1,3,3,4,True,21,False,1,2,1,3,entrepreunariat,occasionnel,7,7
+1238,33,homme,2781,marié(e),consulting,assistant de direction,0,15,14,10,1,3,1,4,2,3,3,False,13,False,1,5,9,3,transformation digitale,occasionnel,4,10
+1239,40,femme,6852,divorcé(e),commercial,cadre commercial,7,7,5,1,2,2,2,2,2,4,3,False,12,False,1,2,10,3,entrepreunariat,occasionnel,1,3
+1240,25,homme,4950,célibataire,commercial,cadre commercial,0,5,4,3,3,3,2,4,2,3,3,False,14,False,0,4,10,4,infra & cloud,occasionnel,1,1
+1241,30,homme,3579,marié(e),consulting,assistant de direction,0,12,11,9,4,3,1,2,1,3,4,True,21,False,1,2,1,3,transformation digitale,occasionnel,5,7
+1242,42,femme,13191,marié(e),consulting,directeur technique,3,20,1,0,1,3,3,1,3,3,3,True,17,False,0,6,26,5,transformation digitale,frequent,0,0
+1243,35,femme,10377,marié(e),commercial,cadre commercial,4,16,13,2,3,2,3,4,2,2,3,True,11,False,1,6,8,2,marketing,aucun,4,12
+1244,27,homme,2235,marié(e),consulting,assistant de direction,1,9,9,7,1,3,1,1,4,2,3,True,14,False,2,3,14,3,infra & cloud,occasionnel,6,8
+1245,54,femme,10502,divorcé(e),consulting,tech lead,7,33,5,4,4,3,3,3,1,1,3,False,17,False,1,2,1,4,infra & cloud,frequent,1,4
+1246,44,femme,2011,marié(e),consulting,assistant de direction,1,10,10,5,1,4,1,4,4,3,3,False,13,False,1,5,2,1,infra & cloud,occasionnel,7,7
+1248,19,femme,1859,célibataire,consulting,assistant de direction,1,1,1,1,1,2,1,2,2,4,4,True,25,True,0,2,10,3,transformation digitale,aucun,0,0
+1249,29,femme,3760,divorcé(e),consulting,assistant de direction,1,3,3,2,1,3,1,4,1,3,3,False,15,False,3,5,1,3,infra & cloud,occasionnel,1,2
+1250,54,homme,17779,marié(e),consulting,directeur technique,3,36,10,9,4,3,4,4,1,3,3,False,14,False,0,2,3,3,infra & cloud,occasionnel,0,9
+1251,31,homme,6833,marié(e),consulting,manager,1,6,6,5,3,3,2,1,4,2,3,True,12,False,0,2,11,2,transformation digitale,occasionnel,0,1
+1252,31,femme,6812,célibataire,consulting,manager,1,10,10,9,3,2,2,1,2,3,3,False,19,False,0,2,24,3,transformation digitale,occasionnel,1,8
+1254,59,femme,5171,célibataire,commercial,cadre commercial,5,13,6,1,3,2,2,4,4,3,3,False,17,False,0,2,3,3,infra & cloud,occasionnel,0,5
+1255,43,homme,19740,marié(e),consulting,directeur technique,3,25,8,7,3,1,5,4,2,3,3,False,14,False,1,2,3,3,infra & cloud,occasionnel,0,7
+1256,49,homme,18711,marié(e),consulting,senior manager,2,23,1,0,1,2,5,3,3,4,3,False,13,False,1,2,4,2,transformation digitale,occasionnel,0,0
+1257,36,homme,3692,marié(e),consulting,assistant de direction,1,12,11,10,3,3,1,2,3,2,3,False,12,False,0,2,3,3,entrepreunariat,frequent,0,7
+1258,48,homme,2559,célibataire,consulting,consultant,5,7,1,0,4,4,1,2,3,2,3,False,11,False,0,4,2,2,entrepreunariat,occasionnel,0,0
+1259,27,homme,2517,divorcé(e),consulting,assistant de direction,1,5,5,3,1,3,1,3,2,3,3,False,11,False,3,2,4,2,infra & cloud,occasionnel,0,3
+1260,29,homme,6623,divorcé(e),consulting,manager,1,6,6,0,3,3,2,4,2,3,3,True,11,False,2,2,7,3,infra & cloud,occasionnel,1,0
+1263,48,homme,18265,célibataire,consulting,directeur technique,6,25,1,0,4,2,5,4,3,4,3,False,12,False,0,3,1,3,infra & cloud,occasionnel,0,0
+1264,29,femme,16124,divorcé(e),consulting,directeur technique,3,9,7,7,4,2,4,4,2,2,3,False,14,False,2,2,1,3,infra & cloud,occasionnel,1,7
+1265,34,femme,2585,marié(e),consulting,assistant de direction,0,2,1,0,3,4,1,3,4,2,3,False,17,False,0,5,20,3,entrepreunariat,occasionnel,0,0
+1267,44,homme,18213,marié(e),commercial,senior manager,7,26,22,9,2,3,5,2,3,3,3,False,11,False,1,5,5,3,marketing,occasionnel,3,10
+1268,33,homme,8380,divorcé(e),commercial,cadre commercial,0,10,9,8,4,4,3,3,4,3,3,True,14,False,2,3,10,5,marketing,occasionnel,0,8
+1269,19,femme,2994,célibataire,consulting,assistant de direction,1,1,1,0,2,4,1,4,4,3,3,True,12,False,0,2,25,3,infra & cloud,occasionnel,0,1
+1270,23,homme,1223,marié(e),consulting,assistant de direction,1,1,1,0,4,3,1,3,4,3,4,False,22,False,1,2,1,2,infra & cloud,occasionnel,0,1
+1273,25,homme,1118,célibataire,commercial,représentant commercial,1,1,1,0,3,1,1,4,4,3,3,True,14,True,0,4,24,1,infra & cloud,frequent,1,0
+1275,26,homme,2875,célibataire,consulting,assistant de direction,1,8,8,5,3,3,1,4,2,2,4,True,20,False,0,2,4,2,infra & cloud,occasionnel,2,2
+1277,45,femme,18824,célibataire,commercial,senior manager,2,26,24,10,1,1,5,2,1,3,3,True,16,True,0,2,2,3,marketing,occasionnel,1,11
+1278,55,homme,13577,divorcé(e),consulting,manager,1,34,33,9,4,2,4,2,4,3,3,True,15,False,1,3,8,1,transformation digitale,aucun,15,0
+1279,21,femme,2625,célibataire,consulting,consultant,1,2,2,2,1,2,1,3,3,1,4,False,20,True,0,2,10,2,infra & cloud,frequent,2,2
+1280,46,femme,18789,marié(e),commercial,senior manager,2,26,11,4,4,2,5,2,3,3,3,False,14,False,1,2,4,2,marketing,occasionnel,0,8
+1281,34,femme,4538,célibataire,commercial,cadre commercial,0,4,3,2,3,3,2,1,4,3,3,True,12,False,0,3,2,3,marketing,occasionnel,0,2
+1282,51,homme,19847,divorcé(e),commercial,senior manager,4,31,29,10,4,3,5,2,1,2,4,True,24,False,1,5,9,3,infra & cloud,frequent,11,10
+1283,59,homme,10512,célibataire,consulting,tech lead,6,25,9,7,4,3,3,4,4,2,3,False,12,False,0,6,18,4,transformation digitale,occasionnel,5,4
+1285,34,femme,4444,divorcé(e),consulting,consultant,4,15,11,8,3,3,2,2,3,4,3,False,13,False,2,2,19,3,transformation digitale,frequent,5,10
+1286,28,homme,2154,célibataire,consulting,consultant,0,5,4,2,4,3,1,3,3,2,3,True,11,False,0,2,1,4,transformation digitale,frequent,0,2
+1288,44,homme,19190,divorcé(e),consulting,senior manager,1,26,25,9,3,4,5,1,4,2,3,False,14,False,2,4,4,2,infra & cloud,occasionnel,14,13
+1289,34,homme,4490,marié(e),ressources humaines,ressources humaines,4,14,10,9,3,2,2,2,4,4,3,False,11,False,2,5,11,3,infra & cloud,frequent,1,8
+1291,35,homme,3506,marié(e),consulting,assistant de direction,0,4,3,2,3,3,1,3,4,3,3,True,14,False,0,3,6,1,infra & cloud,occasionnel,2,2
+1292,42,femme,2372,marié(e),consulting,assistant de direction,6,18,1,0,2,4,2,2,4,3,3,True,16,False,0,2,7,4,transformation digitale,occasionnel,0,0
+1293,43,femme,10231,célibataire,commercial,cadre commercial,3,23,21,7,4,2,3,4,4,4,3,False,14,False,0,3,4,4,marketing,occasionnel,15,17
+1294,36,femme,5410,célibataire,consulting,tech lead,9,18,16,14,3,3,2,2,4,3,3,True,11,False,0,2,2,4,infra & cloud,occasionnel,5,12
+1295,44,femme,7978,marié(e),consulting,manager,1,10,10,7,1,3,3,4,4,3,3,False,11,True,1,2,15,3,transformation digitale,occasionnel,0,5
+1296,28,homme,3867,marié(e),consulting,consultant,1,2,2,2,4,2,1,4,2,3,3,True,12,False,1,2,2,3,infra & cloud,frequent,2,2
+1297,51,femme,2838,célibataire,consulting,consultant,0,8,7,0,2,2,1,3,2,2,3,False,14,False,0,6,6,2,transformation digitale,frequent,7,7
+1298,30,femme,4695,célibataire,consulting,tech lead,7,10,8,4,3,3,2,3,3,3,3,True,18,False,0,3,9,2,transformation digitale,aucun,1,7
+1299,29,femme,3339,divorcé(e),consulting,consultant,3,10,7,7,2,3,1,3,1,3,3,True,13,True,2,2,7,3,entrepreunariat,occasionnel,7,7
+1301,28,homme,2080,célibataire,consulting,assistant de direction,2,5,3,2,4,3,1,1,2,2,3,False,11,False,0,2,1,3,entrepreunariat,occasionnel,1,2
+1303,25,femme,2096,célibataire,consulting,assistant de direction,1,2,2,2,4,3,1,2,4,2,3,False,18,False,0,3,1,3,transformation digitale,occasionnel,2,1
+1304,32,homme,6209,marié(e),commercial,cadre commercial,1,10,10,7,3,4,2,4,3,4,3,False,15,False,2,4,8,3,transformation digitale,occasionnel,0,8
+1306,45,femme,18061,célibataire,consulting,senior manager,3,22,0,0,2,3,5,2,3,3,4,False,22,False,0,4,25,3,transformation digitale,frequent,0,0
+1307,39,femme,17123,divorcé(e),consulting,senior manager,6,21,19,9,3,2,4,2,4,3,3,True,13,False,2,4,13,4,transformation digitale,occasionnel,15,2
+1308,58,homme,2372,divorcé(e),consulting,assistant de direction,1,2,2,2,1,3,1,3,4,3,3,False,12,False,2,3,23,4,infra & cloud,occasionnel,2,2
+1309,32,homme,4883,marié(e),consulting,consultant,1,10,10,4,4,3,2,3,1,3,3,False,18,True,1,3,7,2,infra & cloud,occasionnel,1,1
+1310,39,homme,3904,célibataire,consulting,assistant de direction,0,6,5,2,3,3,1,1,1,3,3,False,13,True,0,2,23,3,transformation digitale,occasionnel,0,3
+1311,30,femme,4627,marié(e),consulting,consultant,0,10,9,2,1,2,2,4,1,3,3,False,12,False,1,6,6,3,entrepreunariat,occasionnel,6,7
+1312,36,femme,7094,marié(e),consulting,manager,3,10,7,7,4,3,3,3,1,3,3,False,12,False,0,0,10,4,entrepreunariat,occasionnel,1,7
+1314,46,femme,3423,célibataire,ressources humaines,ressources humaines,6,10,7,6,4,3,1,1,3,4,3,False,12,False,0,3,1,2,infra & cloud,occasionnel,5,7
+1315,28,femme,6674,marié(e),consulting,consultant,0,10,9,8,3,1,2,4,1,3,3,False,11,False,3,6,1,3,infra & cloud,aucun,7,5
+1317,50,femme,16880,marié(e),consulting,directeur technique,4,25,3,2,4,3,4,1,2,3,3,True,11,False,0,2,28,3,infra & cloud,occasionnel,1,2
+1318,40,homme,9094,célibataire,commercial,cadre commercial,2,9,5,4,4,2,3,2,3,3,3,True,12,True,0,2,25,4,marketing,occasionnel,1,0
+1319,52,homme,8446,célibataire,commercial,cadre commercial,9,10,8,7,2,3,3,2,3,2,3,True,19,True,0,2,5,3,infra & cloud,occasionnel,7,7
+1321,30,femme,11916,marié(e),consulting,senior manager,1,9,9,1,2,3,3,1,4,3,4,True,23,False,2,2,17,4,transformation digitale,occasionnel,0,8
+1322,39,homme,4534,célibataire,consulting,tech lead,0,9,8,7,1,3,2,3,1,3,3,False,11,False,0,6,18,2,infra & cloud,occasionnel,1,7
+1324,31,femme,9852,divorcé(e),commercial,cadre commercial,1,10,10,8,4,3,3,3,1,2,3,True,19,False,1,5,2,4,infra & cloud,aucun,9,6
+1329,41,homme,6151,célibataire,commercial,cadre commercial,1,19,19,2,3,1,2,2,1,3,3,False,13,False,0,4,10,2,transformation digitale,aucun,11,9
+1331,31,femme,2302,célibataire,commercial,représentant commercial,1,3,3,2,4,3,1,2,1,4,3,True,11,True,0,2,1,3,infra & cloud,frequent,2,2
+1333,44,homme,2362,marié(e),consulting,consultant,4,10,3,2,1,3,1,1,3,4,3,False,12,True,0,4,3,3,infra & cloud,occasionnel,1,2
+1334,42,homme,17861,marié(e),consulting,senior manager,0,21,20,8,3,3,4,3,4,2,3,True,13,False,0,3,2,1,infra & cloud,aucun,2,10
+1336,55,femme,19187,marié(e),consulting,senior manager,4,23,19,9,4,1,5,3,4,3,3,False,14,False,1,5,2,2,transformation digitale,occasionnel,9,11
+1338,56,homme,19717,célibataire,ressources humaines,senior manager,6,36,7,3,4,3,5,2,1,3,3,False,14,False,0,4,8,4,infra & cloud,occasionnel,7,7
+1340,40,homme,3544,divorcé(e),consulting,assistant de direction,9,6,4,2,3,3,1,3,2,3,3,False,16,False,1,0,16,2,infra & cloud,aucun,0,0
+1344,34,homme,8500,divorcé(e),consulting,manager,0,10,9,7,4,3,3,4,4,2,3,False,11,False,1,0,9,3,infra & cloud,occasionnel,1,6
+1346,40,homme,4661,célibataire,consulting,assistant de direction,1,9,9,8,3,3,2,4,3,3,3,False,13,False,0,4,2,3,infra & cloud,occasionnel,8,8
+1349,41,femme,4103,divorcé(e),commercial,cadre commercial,0,10,9,3,3,3,2,1,4,3,3,False,17,False,1,2,1,3,marketing,frequent,1,7
+1350,35,homme,4249,célibataire,consulting,assistant de direction,1,9,9,6,3,3,2,3,2,3,3,True,11,False,0,3,4,4,infra & cloud,frequent,1,1
+1352,51,homme,14026,divorcé(e),ressources humaines,senior manager,1,33,33,9,3,3,4,2,2,3,3,True,11,False,1,2,5,3,infra & cloud,occasionnel,0,10
+1355,38,femme,6893,divorcé(e),commercial,cadre commercial,3,11,7,7,2,3,2,1,4,3,3,False,15,False,1,3,2,2,infra & cloud,occasionnel,1,7
+1356,34,femme,6125,célibataire,commercial,cadre commercial,1,10,10,8,3,3,2,1,4,4,3,False,12,False,0,6,15,2,transformation digitale,occasionnel,9,6
+1358,25,homme,3669,marié(e),consulting,consultant,3,7,3,2,4,3,1,4,3,2,3,False,11,False,3,6,19,1,transformation digitale,occasionnel,1,2
+1360,58,femme,10008,marié(e),consulting,tech lead,7,31,10,9,3,2,3,1,4,2,3,True,14,True,0,0,7,4,transformation digitale,occasionnel,5,9
+1361,40,homme,2387,marié(e),consulting,consultant,3,7,4,2,2,3,1,2,3,3,4,False,22,False,1,3,1,4,infra & cloud,occasionnel,0,3
+1362,36,femme,4639,marié(e),commercial,cadre commercial,2,17,15,7,1,4,2,1,4,2,3,False,16,False,1,2,7,3,marketing,frequent,6,13
+1363,48,homme,7898,célibataire,consulting,tech lead,1,11,10,9,4,3,3,4,3,3,3,False,11,False,0,2,4,3,infra & cloud,occasionnel,0,8
+1364,27,femme,2534,marié(e),commercial,représentant commercial,8,5,1,0,3,4,1,4,2,3,3,False,14,False,1,4,11,3,transformation digitale,occasionnel,0,0
+1367,51,femme,13142,célibataire,consulting,tech lead,3,29,5,2,4,2,4,2,2,2,3,False,16,False,0,1,11,2,entrepreunariat,occasionnel,0,3
+1368,18,femme,1611,célibataire,consulting,consultant,1,0,0,0,4,3,1,4,3,4,3,False,15,False,0,5,1,3,infra & cloud,aucun,0,0
+1369,35,femme,5363,marié(e),consulting,consultant,0,10,9,7,4,2,2,4,2,3,3,False,12,False,1,0,1,3,transformation digitale,occasionnel,0,0
+1371,27,homme,5071,célibataire,commercial,cadre commercial,3,8,6,2,4,1,2,4,2,3,4,False,20,False,0,3,2,1,infra & cloud,frequent,0,0
+1372,55,homme,13695,célibataire,commercial,cadre commercial,6,24,19,7,1,4,4,3,3,2,3,True,17,True,0,2,13,4,marketing,occasionnel,3,8
+1373,56,homme,13402,marié(e),consulting,tech lead,4,33,19,16,4,3,4,2,1,3,3,True,12,False,1,0,23,3,infra & cloud,occasionnel,15,9
+1374,34,femme,2029,divorcé(e),consulting,assistant de direction,1,5,5,4,1,2,1,3,3,3,4,False,20,False,3,2,26,1,entrepreunariat,aucun,0,0
+1375,40,femme,6377,divorcé(e),consulting,manager,5,15,12,11,2,4,2,3,2,3,4,False,20,False,3,0,2,1,transformation digitale,occasionnel,11,8
+1377,34,homme,5429,marié(e),consulting,consultant,4,10,8,7,2,3,2,3,1,3,3,False,13,False,2,1,29,3,transformation digitale,occasionnel,7,7
+1379,31,femme,2785,célibataire,commercial,représentant commercial,7,3,1,0,3,2,1,4,3,4,3,False,14,True,0,3,2,3,infra & cloud,frequent,0,0
+1380,35,femme,4614,marié(e),commercial,cadre commercial,0,5,4,2,4,3,2,3,3,2,3,True,18,True,1,0,18,4,marketing,frequent,3,2
+1382,38,homme,2610,divorcé(e),consulting,assistant de direction,1,4,4,2,4,4,1,3,4,3,3,False,11,False,3,2,7,3,infra & cloud,frequent,0,3
+1383,34,femme,6687,célibataire,consulting,manager,1,14,14,11,3,3,2,4,4,4,3,False,11,False,0,2,2,4,entrepreunariat,occasionnel,4,11
+1387,28,homme,4724,marié(e),commercial,cadre commercial,1,5,5,3,3,2,2,1,3,3,3,False,11,False,1,0,26,3,infra & cloud,occasionnel,0,4
+1389,31,homme,6179,marié(e),consulting,tech lead,1,10,10,2,4,3,2,3,4,2,3,True,15,True,2,3,22,4,transformation digitale,occasionnel,6,7
+1390,39,homme,6120,marié(e),commercial,cadre commercial,3,8,5,4,1,2,2,4,4,4,3,True,12,False,2,2,21,4,infra & cloud,occasionnel,1,4
+1391,51,homme,10596,marié(e),commercial,cadre commercial,2,14,4,2,2,3,3,2,2,3,3,False,11,False,0,5,2,3,marketing,frequent,3,2
+1392,41,femme,5467,divorcé(e),consulting,assistant de direction,3,12,6,2,4,3,2,4,1,2,3,True,14,False,2,4,22,3,infra & cloud,frequent,3,3
+1394,37,homme,2996,marié(e),consulting,assistant de direction,7,8,6,4,3,3,1,3,4,3,3,True,15,False,0,2,4,1,infra & cloud,occasionnel,1,3
+1395,33,homme,9998,marié(e),commercial,cadre commercial,6,8,5,4,2,3,2,4,1,4,3,False,13,False,0,2,5,1,infra & cloud,frequent,1,2
+1396,32,homme,4078,marié(e),commercial,cadre commercial,0,4,3,2,3,3,2,2,1,2,3,True,13,False,3,3,2,1,marketing,occasionnel,1,2
+1397,39,homme,10920,marié(e),consulting,manager,3,13,6,4,3,3,3,3,2,3,4,False,21,False,1,2,25,2,infra & cloud,aucun,0,5
+1399,25,homme,6232,marié(e),commercial,cadre commercial,2,6,3,2,1,4,2,3,2,2,3,False,11,False,0,3,18,1,infra & cloud,occasionnel,1,2
+1401,52,femme,13247,marié(e),consulting,tech lead,2,24,5,3,4,4,4,3,2,2,3,True,11,False,1,3,28,2,transformation digitale,frequent,0,2
+1402,43,femme,4081,célibataire,consulting,assistant de direction,1,20,20,7,1,2,2,3,1,1,3,True,14,False,0,3,6,3,transformation digitale,occasionnel,1,8
+1403,27,femme,5769,marié(e),commercial,cadre commercial,1,6,6,2,4,2,2,4,4,3,3,True,11,False,0,3,10,3,marketing,occasionnel,4,4
+1405,27,femme,2394,célibataire,consulting,assistant de direction,1,8,8,2,4,3,1,3,4,3,3,True,13,True,0,2,17,4,infra & cloud,occasionnel,7,7
+1407,26,homme,3904,célibataire,consulting,assistant de direction,0,5,4,3,1,2,1,4,4,3,3,False,12,False,0,2,2,1,transformation digitale,occasionnel,1,1
+1408,42,femme,16799,marié(e),ressources humaines,senior manager,0,21,20,7,3,3,4,1,3,3,3,False,14,False,1,5,10,3,ressources humaines,occasionnel,0,9
+1409,52,femme,2950,marié(e),consulting,consultant,9,12,5,4,3,3,1,1,3,1,3,False,13,False,0,2,8,4,autre,occasionnel,0,4
+1411,37,femme,3629,célibataire,consulting,consultant,4,8,3,2,1,3,1,3,1,3,3,False,18,False,0,6,11,3,transformation digitale,occasionnel,0,2
+1412,35,homme,9362,célibataire,consulting,tech lead,2,10,2,2,3,3,3,4,3,3,3,False,11,False,0,2,18,2,infra & cloud,frequent,2,2
+1415,25,homme,3229,marié(e),consulting,consultant,4,7,3,2,1,3,1,4,2,2,3,False,11,False,1,2,1,3,entrepreunariat,occasionnel,0,2
+1417,26,homme,3578,célibataire,consulting,consultant,0,8,7,7,3,4,1,1,4,3,3,False,12,False,0,2,7,3,autre,occasionnel,0,7
+1419,29,homme,7988,célibataire,ressources humaines,ressources humaines,1,10,10,9,2,2,3,1,1,2,3,False,13,False,0,3,17,3,autre,occasionnel,0,9
+1420,49,homme,4284,célibataire,consulting,consultant,3,20,4,3,1,2,2,1,1,3,4,False,20,True,0,2,28,2,infra & cloud,frequent,1,3
+1421,29,femme,7553,célibataire,consulting,manager,0,9,8,7,3,3,3,4,1,3,3,True,12,True,0,1,14,1,autre,frequent,7,7
+1422,54,femme,17328,célibataire,consulting,directeur technique,6,29,20,7,4,3,4,4,4,2,3,False,19,False,0,3,1,3,transformation digitale,occasionnel,12,7
+1423,58,femme,19701,marié(e),consulting,directeur technique,3,32,9,8,4,3,5,1,3,3,4,True,21,False,1,3,1,3,transformation digitale,occasionnel,1,5
+1424,55,homme,14732,divorcé(e),consulting,directeur technique,2,31,7,7,2,4,4,4,4,4,3,False,13,False,2,4,1,4,transformation digitale,occasionnel,0,0
+1425,36,femme,9278,célibataire,commercial,cadre commercial,3,15,5,4,1,3,2,2,4,3,3,True,16,False,0,3,3,4,marketing,occasionnel,0,1
+1427,31,femme,1359,célibataire,commercial,représentant commercial,1,1,1,0,2,1,1,3,2,3,3,False,12,True,0,3,1,4,infra & cloud,frequent,0,0
+1428,30,femme,4779,divorcé(e),commercial,cadre commercial,7,8,3,2,4,3,2,1,2,3,3,False,14,False,2,3,7,4,marketing,occasionnel,0,2
+1430,31,femme,16422,célibataire,consulting,directeur technique,3,9,3,2,1,3,4,2,3,4,3,False,11,False,0,3,8,5,infra & cloud,occasionnel,1,0
+1431,34,homme,2996,divorcé(e),consulting,assistant de direction,5,10,4,3,4,3,1,1,3,3,3,False,14,False,2,2,1,4,autre,frequent,1,3
+1433,31,femme,1261,célibataire,consulting,assistant de direction,1,1,1,0,1,2,1,2,3,4,3,False,12,True,0,3,8,3,infra & cloud,occasionnel,0,0
+1434,27,homme,2099,marié(e),consulting,consultant,0,6,5,0,2,3,1,1,2,4,3,False,14,False,0,3,11,1,infra & cloud,occasionnel,1,4
+1435,36,homme,5810,célibataire,consulting,consultant,1,10,10,4,1,2,2,4,3,2,3,False,16,False,0,2,4,4,infra & cloud,occasionnel,1,8
+1436,36,femme,5647,marié(e),commercial,cadre commercial,4,11,3,2,3,2,2,1,1,2,3,False,13,False,2,3,16,4,marketing,occasionnel,0,2
+1438,47,homme,3420,marié(e),consulting,assistant de direction,7,17,6,5,1,3,1,4,3,2,3,False,12,False,1,2,1,3,entrepreunariat,occasionnel,1,2
+1439,25,homme,4400,marié(e),commercial,représentant commercial,3,6,3,2,1,2,1,1,1,3,3,False,12,True,0,2,9,2,infra & cloud,occasionnel,2,2
+1440,37,homme,3500,célibataire,consulting,consultant,0,7,6,5,3,4,1,3,1,1,3,False,14,False,0,2,5,2,entrepreunariat,aucun,1,3
+1441,56,femme,2066,marié(e),consulting,assistant de direction,2,5,3,2,1,3,1,1,4,4,4,False,22,False,1,3,1,2,infra & cloud,occasionnel,1,0
+1443,47,femme,17169,marié(e),consulting,directeur technique,3,26,20,17,1,3,4,3,2,4,3,False,19,False,2,2,2,4,transformation digitale,occasionnel,5,6
+1445,24,femme,4162,marié(e),commercial,cadre commercial,1,5,5,4,4,3,2,3,3,3,3,True,12,False,2,3,4,1,transformation digitale,occasionnel,0,3
+1446,32,homme,9204,marié(e),commercial,cadre commercial,4,7,4,3,4,3,2,4,3,2,3,False,12,False,1,3,7,5,marketing,occasionnel,0,3
+1447,34,femme,3294,marié(e),consulting,consultant,5,7,5,4,4,2,1,2,1,2,3,False,17,False,1,2,1,3,infra & cloud,occasionnel,0,2
+1448,41,homme,2127,marié(e),consulting,assistant de direction,2,7,4,2,2,4,1,3,1,2,3,True,12,False,0,5,5,5,transformation digitale,occasionnel,0,3
+1449,40,homme,3975,divorcé(e),consulting,consultant,3,11,8,7,3,3,2,3,3,4,3,False,11,False,2,2,9,4,autre,aucun,0,7
+1453,31,homme,10793,divorcé(e),commercial,cadre commercial,1,13,13,7,1,3,3,4,1,3,3,False,18,False,1,5,8,2,infra & cloud,occasionnel,9,9
+1457,46,homme,10096,divorcé(e),commercial,cadre commercial,4,28,7,7,1,3,3,4,1,4,3,False,11,True,1,1,9,3,marketing,occasionnel,4,3
+1458,39,femme,3646,célibataire,consulting,consultant,2,11,1,0,1,2,1,1,2,4,4,True,23,True,0,2,2,3,infra & cloud,aucun,0,0
+1459,31,femme,7446,célibataire,consulting,tech lead,1,10,10,8,3,4,3,2,1,3,3,False,11,True,0,2,1,5,infra & cloud,frequent,4,7
+1460,45,homme,10851,divorcé(e),consulting,manager,2,24,7,7,2,1,3,1,2,3,3,True,18,False,1,2,20,3,transformation digitale,occasionnel,0,7
+1461,31,femme,2109,célibataire,ressources humaines,ressources humaines,9,8,3,2,4,4,1,2,4,3,3,False,18,False,0,3,8,2,transformation digitale,occasionnel,0,2
+1464,31,homme,3722,marié(e),consulting,consultant,6,7,2,2,2,3,1,4,3,1,3,True,13,True,1,2,2,3,infra & cloud,frequent,2,2
+1465,45,homme,9380,marié(e),consulting,tech lead,4,10,3,1,2,3,3,4,4,4,3,True,18,False,2,4,29,3,entrepreunariat,occasionnel,1,2
+1466,48,homme,5486,divorcé(e),commercial,cadre commercial,4,15,2,2,3,3,2,1,1,3,3,False,11,False,3,3,7,3,marketing,occasionnel,2,2
+1467,34,femme,2742,marié(e),ressources humaines,ressources humaines,1,2,2,2,1,3,1,3,4,3,3,False,15,True,0,0,9,4,entrepreunariat,occasionnel,2,2
+1468,40,homme,13757,divorcé(e),consulting,directeur technique,2,16,9,8,4,2,3,2,3,3,3,False,11,False,1,5,8,1,transformation digitale,aucun,4,8
+1469,28,homme,8463,célibataire,commercial,cadre commercial,0,6,5,4,4,3,2,1,4,3,3,False,18,False,0,4,5,3,transformation digitale,occasionnel,1,3
+1471,44,homme,3162,célibataire,consulting,consultant,3,7,5,2,3,2,1,3,4,3,3,False,14,False,0,5,5,3,infra & cloud,aucun,0,3
+1472,53,homme,16598,célibataire,consulting,directeur technique,4,35,9,8,4,4,4,2,2,2,3,False,12,False,0,2,2,3,transformation digitale,occasionnel,8,8
+1473,49,homme,6651,marié(e),consulting,manager,2,20,3,2,1,3,2,3,2,2,3,False,14,False,1,0,5,4,entrepreunariat,occasionnel,1,2
+1474,40,homme,2345,divorcé(e),consulting,assistant de direction,2,8,3,1,3,3,1,3,3,4,3,False,14,False,1,3,2,3,transformation digitale,occasionnel,1,2
+1475,44,homme,3420,célibataire,consulting,assistant de direction,1,6,5,2,4,3,1,2,3,2,3,False,13,False,0,3,20,3,infra & cloud,occasionnel,1,3
+1477,33,homme,4373,marié(e),commercial,cadre commercial,0,5,4,3,4,3,2,1,1,3,3,False,14,False,2,2,7,3,transformation digitale,frequent,0,3
+1478,34,homme,4759,célibataire,commercial,cadre commercial,3,15,13,9,4,1,2,1,4,3,3,False,18,False,0,2,3,3,autre,occasionnel,3,12
+1479,30,homme,5301,marié(e),commercial,cadre commercial,8,4,2,1,4,3,2,3,3,2,3,False,15,False,2,2,16,1,infra & cloud,occasionnel,2,2
+1480,42,femme,3673,célibataire,consulting,consultant,1,12,12,9,1,3,1,4,3,3,3,False,13,False,0,3,9,2,transformation digitale,frequent,5,8
+1481,44,femme,4768,marié(e),commercial,cadre commercial,7,11,1,0,1,3,2,3,3,2,3,False,12,False,1,4,1,5,marketing,frequent,0,0
+1482,30,homme,1274,divorcé(e),consulting,assistant de direction,1,1,1,0,3,3,1,3,2,2,3,False,13,False,2,2,7,3,entrepreunariat,aucun,0,0
+1483,57,homme,4900,marié(e),consulting,assistant de direction,0,13,12,9,2,4,2,3,1,2,4,False,24,False,1,2,1,2,infra & cloud,occasionnel,2,8
+1484,49,homme,10466,divorcé(e),consulting,manager,3,29,8,7,3,3,3,2,2,3,3,False,14,False,2,3,7,4,infra & cloud,occasionnel,0,7
+1485,34,homme,17007,divorcé(e),consulting,directeur technique,7,16,14,8,2,3,4,1,4,2,3,False,14,False,2,3,15,3,transformation digitale,frequent,6,9
+1486,28,homme,2909,marié(e),commercial,représentant commercial,3,5,3,2,1,3,1,3,4,4,3,False,15,True,1,3,1,3,entrepreunariat,frequent,1,2
+1487,29,femme,5765,célibataire,commercial,cadre commercial,5,7,5,3,1,3,2,2,1,1,3,False,11,True,0,4,13,3,entrepreunariat,frequent,0,0
+1489,34,femme,4599,célibataire,commercial,cadre commercial,0,16,15,9,1,2,2,2,3,4,4,True,23,True,0,2,24,4,transformation digitale,occasionnel,10,10
+1492,35,homme,2404,marié(e),commercial,représentant commercial,1,1,1,0,4,3,1,3,1,3,3,False,13,False,1,3,7,1,infra & cloud,occasionnel,0,0
+1494,24,homme,3172,célibataire,consulting,consultant,2,4,0,0,2,3,1,1,3,2,3,True,11,True,0,2,9,3,transformation digitale,frequent,0,0
+1495,24,femme,2033,marié(e),commercial,représentant commercial,1,1,1,0,4,3,1,2,3,3,3,False,13,False,1,2,13,2,infra & cloud,aucun,0,0
+1496,44,homme,10209,célibataire,consulting,tech lead,5,16,2,2,2,3,3,3,2,2,3,True,18,False,0,2,2,1,transformation digitale,frequent,2,2
+1497,29,homme,8620,divorcé(e),commercial,cadre commercial,1,10,10,7,3,2,2,3,3,3,3,False,14,False,2,3,19,3,infra & cloud,occasionnel,0,4
+1499,30,homme,2064,divorcé(e),ressources humaines,ressources humaines,0,6,5,3,3,3,1,3,1,4,4,False,21,False,1,3,1,3,infra & cloud,occasionnel,1,3
+1501,55,homme,4035,marié(e),consulting,manager,0,4,3,2,4,3,2,3,2,3,3,True,16,False,0,2,4,4,infra & cloud,occasionnel,1,2
+1502,33,femme,3838,marié(e),consulting,consultant,8,8,5,4,1,2,1,2,4,3,3,False,11,False,0,5,4,4,transformation digitale,occasionnel,0,2
+1503,47,femme,4591,marié(e),commercial,cadre commercial,3,11,5,4,3,3,2,3,3,2,3,True,17,False,1,4,14,3,transformation digitale,occasionnel,1,2
+1504,28,homme,2561,célibataire,consulting,consultant,7,8,0,0,3,2,1,1,3,2,3,False,11,True,0,2,2,2,transformation digitale,frequent,0,0
+1506,28,homme,1563,divorcé(e),consulting,assistant de direction,1,1,1,0,1,2,1,3,4,1,3,False,14,False,1,2,1,3,infra & cloud,occasionnel,0,0
+1507,28,homme,4898,célibataire,commercial,cadre commercial,0,5,4,2,3,3,2,1,4,3,3,False,14,False,0,5,7,3,infra & cloud,frequent,1,3
+1509,49,femme,4789,marié(e),consulting,consultant,4,10,3,2,3,2,2,1,1,3,4,False,25,False,1,3,3,2,transformation digitale,occasionnel,1,2
+1513,29,femme,3180,marié(e),consulting,consultant,0,4,3,2,4,3,1,2,3,3,3,False,13,False,3,3,2,1,infra & cloud,frequent,0,2
+1514,28,homme,6549,marié(e),consulting,tech lead,1,8,8,6,3,1,2,2,2,2,3,False,14,False,2,2,29,1,infra & cloud,occasionnel,1,7
+1515,33,homme,6388,célibataire,consulting,manager,2,14,0,0,4,3,2,3,1,3,3,True,17,False,0,6,8,5,infra & cloud,occasionnel,0,0
+1516,32,homme,11244,célibataire,consulting,senior manager,2,10,5,2,3,3,3,4,2,4,4,False,25,False,0,5,10,3,transformation digitale,occasionnel,0,0
+1520,54,femme,16032,divorcé(e),consulting,senior manager,3,26,14,9,2,3,4,4,1,3,4,False,20,False,1,2,11,4,transformation digitale,frequent,1,12
+1522,29,homme,2362,célibataire,consulting,assistant de direction,6,11,9,7,1,2,1,1,3,1,3,False,13,True,0,2,1,4,entrepreunariat,occasionnel,0,7
+1523,44,homme,16328,marié(e),consulting,directeur technique,3,24,20,6,4,3,4,1,3,4,3,False,13,False,1,1,28,3,infra & cloud,occasionnel,14,17
+1525,39,femme,8376,célibataire,consulting,tech lead,4,9,2,0,2,3,3,2,4,3,3,False,18,False,0,3,6,3,infra & cloud,occasionnel,2,2
+1527,46,femme,16606,marié(e),commercial,senior manager,8,23,13,12,3,3,4,2,4,4,3,False,12,False,1,2,3,3,infra & cloud,occasionnel,5,1
+1529,35,femme,8606,célibataire,consulting,manager,1,11,11,8,4,2,3,2,4,1,3,False,19,False,0,3,16,3,infra & cloud,occasionnel,3,3
+1533,23,homme,2272,célibataire,consulting,consultant,0,5,4,3,1,3,2,3,2,3,3,False,14,False,0,2,20,1,infra & cloud,occasionnel,1,2
+1534,40,homme,2018,célibataire,consulting,consultant,3,15,5,4,4,3,1,1,2,1,3,False,14,True,0,3,9,4,infra & cloud,occasionnel,1,0
+1535,34,homme,7083,marié(e),commercial,cadre commercial,1,10,10,9,4,2,3,3,4,3,3,True,14,False,0,3,1,3,entrepreunariat,occasionnel,8,6
+1537,31,femme,4084,célibataire,consulting,assistant de direction,1,7,7,2,4,3,1,3,1,1,3,False,12,True,0,2,3,3,infra & cloud,frequent,7,7
+1539,50,homme,14411,célibataire,consulting,directeur technique,1,32,32,6,3,1,4,4,4,3,3,True,13,False,0,2,22,5,transformation digitale,frequent,13,9
+1541,34,homme,2308,marié(e),commercial,représentant commercial,0,12,11,10,2,3,1,3,2,3,4,True,25,False,1,4,7,2,entrepreunariat,occasionnel,5,7
+1542,42,homme,4841,marié(e),consulting,consultant,4,4,1,0,3,2,1,2,2,3,3,False,14,False,1,3,2,3,transformation digitale,occasionnel,0,0
+1543,37,homme,4285,marié(e),consulting,assistant de direction,1,10,10,8,1,3,2,4,1,3,3,False,17,False,0,2,13,3,transformation digitale,occasionnel,3,7
+1544,29,femme,9715,marié(e),consulting,manager,3,9,7,7,3,1,2,1,3,3,3,False,13,False,1,3,8,1,autre,occasionnel,0,7
+1545,33,homme,4320,célibataire,consulting,tech lead,1,5,5,3,4,2,2,2,4,3,3,False,13,False,0,2,25,3,infra & cloud,occasionnel,0,2
+1546,45,homme,2132,marié(e),consulting,assistant de direction,4,8,5,4,4,3,1,4,4,3,4,False,20,False,1,3,28,3,entrepreunariat,occasionnel,0,3
+1547,42,homme,10124,marié(e),consulting,manager,2,24,20,8,4,3,3,4,3,1,3,True,14,False,1,3,2,3,infra & cloud,frequent,13,9
+1548,40,homme,5473,marié(e),commercial,cadre commercial,0,9,8,4,1,3,2,1,4,4,3,False,12,False,0,5,9,2,transformation digitale,occasionnel,7,1
+1549,33,homme,5207,marié(e),consulting,consultant,1,15,15,14,2,3,2,3,2,3,3,True,12,False,1,3,28,4,infra & cloud,occasionnel,5,7
+1550,40,homme,16437,célibataire,ressources humaines,senior manager,1,21,21,7,3,3,4,4,4,3,4,True,21,False,0,2,6,2,transformation digitale,occasionnel,7,7
+1551,24,homme,2296,divorcé(e),consulting,consultant,0,2,1,1,3,2,1,1,2,3,3,False,14,False,3,3,21,2,entrepreunariat,occasionnel,0,0
+1552,40,homme,4069,divorcé(e),consulting,manager,3,8,2,2,4,3,2,4,3,3,3,True,18,False,0,2,8,2,infra & cloud,aucun,2,2
+1553,45,homme,7441,divorcé(e),consulting,manager,1,10,10,8,1,3,3,2,1,3,3,False,12,False,3,4,1,4,entrepreunariat,occasionnel,7,7
+1554,35,femme,2430,marié(e),commercial,représentant commercial,0,6,5,3,2,2,1,3,1,3,4,False,23,False,2,5,28,4,infra & cloud,occasionnel,4,2
+1555,32,femme,5878,marié(e),consulting,assistant de direction,3,12,7,1,4,2,2,2,1,3,3,False,12,False,1,2,5,2,infra & cloud,occasionnel,2,5
+1556,36,homme,2644,célibataire,commercial,représentant commercial,3,7,3,2,3,3,1,4,4,2,4,True,21,False,0,3,2,4,infra & cloud,occasionnel,1,2
+1557,48,femme,6439,divorcé(e),commercial,cadre commercial,8,18,8,7,3,3,2,3,3,3,3,False,14,False,1,2,16,4,infra & cloud,occasionnel,7,7
+1558,29,homme,2451,marié(e),consulting,assistant de direction,6,5,1,0,3,4,1,3,1,2,3,False,18,False,2,2,9,3,infra & cloud,occasionnel,0,0
+1560,33,homme,6392,marié(e),commercial,cadre commercial,2,8,2,2,1,3,2,1,4,1,3,False,13,False,1,6,8,4,infra & cloud,occasionnel,2,2
+1562,30,homme,9714,marié(e),commercial,cadre commercial,1,10,10,8,2,2,2,1,4,3,3,False,11,True,1,4,1,3,infra & cloud,occasionnel,6,7
+1563,38,homme,6077,marié(e),ressources humaines,ressources humaines,3,10,6,3,3,3,2,3,3,3,3,False,11,False,0,2,10,4,ressources humaines,frequent,1,2
+1564,35,homme,2450,célibataire,consulting,consultant,1,3,3,0,4,2,1,1,2,3,3,False,19,False,0,3,1,3,transformation digitale,occasionnel,1,2
+1568,30,homme,9250,marié(e),commercial,cadre commercial,3,9,4,2,3,3,3,2,2,3,3,False,12,False,1,3,29,4,entrepreunariat,occasionnel,1,3
+1569,35,femme,2074,divorcé(e),consulting,consultant,1,1,1,0,1,3,1,1,4,3,3,True,12,True,1,2,2,3,infra & cloud,occasionnel,0,0
+1572,53,femme,10169,marié(e),consulting,tech lead,0,34,33,7,3,2,3,4,2,3,3,False,16,True,1,4,2,5,entrepreunariat,occasionnel,1,9
+1573,38,homme,4855,marié(e),consulting,tech lead,4,7,5,2,3,3,2,2,1,3,3,False,11,True,2,2,2,3,transformation digitale,occasionnel,1,4
+1574,32,homme,4087,marié(e),consulting,assistant de direction,4,9,6,5,4,3,2,1,2,2,3,False,14,False,1,3,1,4,entrepreunariat,aucun,1,2
+1576,48,femme,2367,marié(e),consulting,assistant de direction,8,10,8,2,3,3,1,1,4,2,3,False,12,False,1,3,15,4,autre,occasionnel,7,6
+1577,34,homme,2972,célibataire,consulting,assistant de direction,1,1,1,0,1,3,1,4,3,1,3,False,13,False,0,4,7,4,transformation digitale,occasionnel,0,0
+1578,55,homme,19586,marié(e),commercial,senior manager,1,36,36,6,3,2,5,4,3,3,4,False,21,False,1,3,26,5,marketing,occasionnel,2,13
+1580,34,homme,5484,marié(e),consulting,assistant de direction,9,9,2,2,2,3,2,4,2,2,3,False,17,False,1,3,1,4,infra & cloud,occasionnel,2,1
+1581,26,femme,2061,marié(e),consulting,assistant de direction,1,1,1,0,1,3,1,4,1,3,4,False,21,False,0,5,3,3,infra & cloud,occasionnel,0,0
+1582,38,homme,9924,marié(e),commercial,cadre commercial,0,10,9,8,3,3,2,2,4,3,3,False,11,False,1,3,14,3,infra & cloud,occasionnel,7,7
+1583,38,femme,4198,célibataire,commercial,cadre commercial,2,8,3,2,2,3,2,2,2,4,3,False,12,False,0,5,16,3,infra & cloud,occasionnel,1,2
+1585,36,femme,6815,célibataire,commercial,cadre commercial,6,15,1,0,2,3,2,3,1,3,3,False,13,False,0,5,1,4,infra & cloud,occasionnel,0,0
+1586,29,homme,4723,célibataire,consulting,consultant,1,10,10,9,2,3,1,1,4,3,3,True,18,False,0,3,3,1,transformation digitale,occasionnel,1,5
+1587,35,femme,6142,célibataire,consulting,manager,3,10,5,2,1,3,2,3,3,3,3,True,16,False,0,4,10,4,transformation digitale,occasionnel,0,4
+1588,39,homme,8237,marié(e),commercial,cadre commercial,2,11,7,6,4,4,3,3,1,3,3,False,11,False,1,3,6,3,transformation digitale,occasionnel,7,6
+1590,29,homme,8853,divorcé(e),consulting,manager,1,6,6,4,1,3,2,4,4,4,3,False,19,False,1,0,2,1,infra & cloud,frequent,1,3
+1591,50,homme,19331,marié(e),commercial,senior manager,4,27,1,0,3,3,5,3,3,3,3,True,16,False,1,2,9,3,marketing,occasionnel,0,0
+1592,23,homme,2073,marié(e),consulting,assistant de direction,2,4,2,2,4,4,1,3,4,3,3,False,16,False,1,2,10,3,entrepreunariat,occasionnel,2,2
+1594,36,homme,5562,marié(e),consulting,consultant,3,9,3,2,1,4,2,1,4,3,3,True,13,False,1,3,6,4,infra & cloud,frequent,0,2
+1595,42,homme,19613,célibataire,consulting,senior manager,8,24,1,0,4,2,5,4,4,3,4,False,22,False,0,2,9,2,autre,occasionnel,0,1
+1596,35,homme,3407,marié(e),consulting,consultant,1,10,10,9,2,4,2,3,4,2,3,False,17,False,2,3,28,3,infra & cloud,occasionnel,6,8
+1597,34,homme,5063,marié(e),consulting,manager,1,8,8,2,4,2,2,3,2,2,3,False,14,False,1,3,10,4,entrepreunariat,frequent,7,7
+1598,40,femme,4639,marié(e),commercial,cadre commercial,1,5,5,4,4,3,2,1,3,3,3,False,15,False,1,2,14,2,infra & cloud,occasionnel,1,2
+1599,43,homme,4876,divorcé(e),consulting,consultant,5,8,6,4,4,4,1,2,3,3,3,False,12,False,1,0,27,3,entrepreunariat,occasionnel,0,2
+1601,35,homme,2690,marié(e),consulting,consultant,1,1,1,0,3,2,1,4,4,2,3,False,18,False,1,5,7,2,infra & cloud,occasionnel,0,1
+1602,46,homme,17567,célibataire,commercial,senior manager,1,27,26,0,4,4,4,1,2,1,3,False,15,False,0,5,1,4,infra & cloud,occasionnel,0,12
+1604,28,homme,2408,marié(e),consulting,consultant,1,1,1,1,3,3,1,2,3,3,3,True,17,True,3,3,24,3,transformation digitale,occasionnel,0,0
+1605,22,femme,2814,marié(e),consulting,assistant de direction,1,4,4,2,2,2,1,3,2,2,3,True,14,False,0,2,26,2,autre,aucun,1,3
+1606,50,homme,11245,marié(e),consulting,manager,2,32,30,8,2,3,4,3,3,3,3,True,15,False,1,3,20,5,transformation digitale,frequent,12,13
+1607,32,femme,3312,marié(e),consulting,assistant de direction,3,6,3,2,2,4,1,4,4,3,3,False,17,False,2,3,5,4,autre,occasionnel,0,2
+1608,44,femme,19049,divorcé(e),consulting,directeur technique,0,23,22,7,2,3,5,4,4,2,3,True,14,False,1,4,7,3,transformation digitale,occasionnel,1,10
+1609,30,homme,2141,marié(e),consulting,assistant de direction,1,6,6,4,2,2,1,2,2,2,3,False,12,False,1,3,7,3,transformation digitale,occasionnel,1,1
+1611,45,femme,5769,célibataire,consulting,consultant,1,10,10,7,3,1,2,1,1,3,3,True,14,False,0,3,5,5,transformation digitale,occasionnel,1,4
+1612,45,homme,4385,marié(e),commercial,cadre commercial,1,10,10,7,1,2,2,1,1,3,3,False,15,False,1,2,26,3,marketing,aucun,4,5
+1613,31,homme,5332,célibataire,commercial,cadre commercial,7,10,5,2,4,3,2,1,4,3,3,False,13,False,0,3,2,4,autre,frequent,0,3
+1614,36,femme,4663,marié(e),consulting,tech lead,9,7,3,2,3,3,2,3,2,3,3,True,12,False,2,2,12,4,infra & cloud,occasionnel,1,1
+1615,34,homme,4724,divorcé(e),consulting,tech lead,1,9,9,7,3,4,2,4,1,3,3,False,13,False,1,3,10,4,infra & cloud,frequent,7,2
+1617,49,femme,3211,marié(e),consulting,consultant,1,10,9,6,3,3,1,1,4,2,3,False,14,False,1,3,25,4,infra & cloud,occasionnel,1,4
+1618,39,homme,5377,marié(e),consulting,tech lead,2,10,7,7,2,3,2,1,4,3,3,False,13,False,3,3,10,5,transformation digitale,occasionnel,7,7
+1619,27,homme,4066,divorcé(e),consulting,consultant,1,7,7,7,4,2,1,1,1,3,3,False,11,False,2,3,19,3,autre,occasionnel,0,7
+1621,35,homme,5208,marié(e),consulting,assistant de direction,1,16,16,15,2,4,2,1,4,3,3,False,11,False,0,2,18,5,infra & cloud,occasionnel,1,10
+1622,28,femme,4877,divorcé(e),consulting,tech lead,0,6,5,3,2,1,2,1,2,2,4,False,21,False,1,5,27,3,transformation digitale,occasionnel,0,0
+1623,21,homme,3117,célibataire,consulting,assistant de direction,1,3,2,2,3,3,1,4,3,3,3,False,18,False,0,2,5,1,transformation digitale,occasionnel,2,2
+1624,18,femme,1569,célibataire,commercial,représentant commercial,1,0,0,0,2,3,1,4,3,4,3,True,12,True,0,2,3,2,transformation digitale,frequent,0,0
+1625,47,femme,19658,marié(e),ressources humaines,senior manager,3,27,5,2,4,3,5,3,3,3,3,False,11,False,1,2,26,4,infra & cloud,occasionnel,1,0
+1627,39,homme,3069,divorcé(e),consulting,consultant,0,11,10,8,3,2,2,3,4,3,3,False,15,False,1,3,3,2,transformation digitale,occasionnel,0,7
+1628,40,femme,10435,marié(e),consulting,tech lead,1,18,18,15,1,2,3,3,4,3,3,False,13,False,2,2,15,3,infra & cloud,occasionnel,14,12
+1630,35,femme,4148,marié(e),consulting,manager,1,15,14,11,3,3,2,3,4,3,3,False,12,False,1,5,8,4,infra & cloud,aucun,2,9
+1631,37,homme,5768,marié(e),consulting,tech lead,3,9,4,3,3,3,2,3,1,2,3,False,17,False,3,2,19,3,infra & cloud,occasionnel,0,2
+1633,39,femme,5042,célibataire,consulting,tech lead,0,10,9,2,1,3,2,3,4,1,3,False,13,False,0,2,4,3,transformation digitale,frequent,3,8
+1635,45,femme,5770,divorcé(e),consulting,tech lead,1,10,10,7,4,2,2,4,1,3,3,False,19,False,2,3,2,2,autre,occasionnel,3,9
+1638,38,femme,7756,marié(e),consulting,tech lead,3,10,5,4,4,2,3,3,4,4,3,True,19,False,1,6,2,2,transformation digitale,occasionnel,0,2
+1639,35,homme,10306,marié(e),commercial,cadre commercial,9,15,13,12,4,2,3,1,3,3,3,False,17,True,0,3,10,3,transformation digitale,occasionnel,6,0
+1640,37,femme,3936,marié(e),consulting,assistant de direction,1,8,8,4,2,3,1,2,1,1,3,False,11,False,1,2,10,3,transformation digitale,occasionnel,7,7
+1641,40,femme,7945,célibataire,consulting,tech lead,6,18,4,2,3,3,3,4,4,2,3,True,15,False,0,2,16,3,infra & cloud,occasionnel,3,3
+1642,44,homme,5743,marié(e),ressources humaines,ressources humaines,4,14,10,7,1,3,2,4,3,3,3,True,11,False,0,3,1,5,ressources humaines,frequent,0,2
+1644,48,homme,15202,marié(e),consulting,senior manager,2,23,2,2,3,2,4,4,2,3,4,False,25,False,1,3,4,5,transformation digitale,frequent,2,2
+1645,35,homme,5440,divorcé(e),commercial,cadre commercial,6,7,2,2,1,1,2,4,4,2,3,True,14,True,2,2,15,2,transformation digitale,occasionnel,2,2
+1646,24,femme,3760,célibataire,consulting,assistant de direction,1,6,6,3,1,3,1,4,3,3,3,True,13,False,0,2,2,1,entrepreunariat,frequent,1,3
+1647,27,femme,3517,marié(e),consulting,assistant de direction,7,5,3,2,2,4,1,3,1,3,3,False,17,False,0,0,8,3,transformation digitale,occasionnel,0,2
+1648,27,homme,2580,célibataire,consulting,assistant de direction,2,6,4,2,4,3,1,4,3,2,3,False,13,False,0,0,2,3,transformation digitale,frequent,1,2
+1649,40,homme,2166,célibataire,consulting,consultant,3,10,4,2,1,3,1,1,2,1,3,True,14,True,0,3,7,3,infra & cloud,occasionnel,0,3
+1650,29,homme,5869,célibataire,commercial,cadre commercial,9,8,5,2,3,2,2,3,3,3,3,False,11,False,0,2,10,3,transformation digitale,occasionnel,1,4
+1651,36,femme,8008,marié(e),consulting,manager,4,9,3,2,2,3,3,1,3,3,3,False,12,False,2,6,5,4,infra & cloud,occasionnel,0,2
+1653,25,homme,5206,divorcé(e),consulting,tech lead,1,7,7,7,4,4,2,3,3,3,3,False,17,False,2,6,2,1,infra & cloud,frequent,0,7
+1654,39,homme,5295,marié(e),consulting,tech lead,4,7,5,4,4,3,2,2,3,3,4,False,21,False,0,3,12,3,transformation digitale,occasionnel,1,0
+1655,49,femme,16413,marié(e),consulting,directeur technique,3,27,4,2,1,3,4,2,2,3,3,False,16,False,2,2,22,4,autre,occasionnel,1,2
+1656,50,femme,13269,divorcé(e),consulting,directeur technique,5,19,14,11,4,2,3,1,3,3,3,False,15,False,3,3,17,5,infra & cloud,occasionnel,1,11
+1657,20,femme,2783,célibataire,commercial,représentant commercial,1,2,2,2,3,3,1,3,1,3,3,False,19,False,0,3,2,3,transformation digitale,occasionnel,2,2
+1658,34,femme,5433,divorcé(e),consulting,assistant de direction,1,11,11,8,4,3,2,2,3,3,3,False,12,False,1,2,3,3,infra & cloud,occasionnel,7,9
+1659,36,homme,2013,célibataire,consulting,consultant,2,15,4,3,1,3,1,2,3,3,3,False,11,False,0,4,7,3,infra & cloud,occasionnel,1,3
+1661,49,femme,13966,marié(e),consulting,manager,2,30,15,11,3,2,4,3,2,3,3,True,19,False,1,3,6,1,infra & cloud,occasionnel,2,12
+1662,36,femme,4374,marié(e),consulting,tech lead,0,4,3,2,4,2,2,3,3,3,3,False,15,False,0,6,1,4,transformation digitale,aucun,1,2
+1664,36,homme,6842,divorcé(e),consulting,manager,6,13,5,4,4,4,2,1,1,3,4,False,20,False,1,3,3,2,infra & cloud,occasionnel,0,4
+1665,54,femme,17426,marié(e),consulting,senior manager,3,36,10,8,2,3,4,3,3,3,4,False,25,False,1,6,22,5,transformation digitale,occasionnel,4,7
+1666,43,homme,17603,marié(e),consulting,directeur technique,1,14,14,10,3,2,4,3,1,3,4,False,24,False,1,3,15,2,infra & cloud,occasionnel,6,11
+1667,35,homme,4581,célibataire,commercial,cadre commercial,3,13,11,9,4,3,2,4,1,4,4,True,24,True,0,2,12,4,autre,frequent,6,7
+1668,38,homme,4735,marié(e),consulting,assistant de direction,7,19,13,11,4,3,2,4,4,4,3,False,15,False,2,4,1,3,infra & cloud,frequent,2,9
+1669,29,homme,4187,divorcé(e),commercial,cadre commercial,1,10,10,0,1,2,2,2,2,2,3,True,13,False,1,3,5,3,transformation digitale,occasionnel,0,9
+1670,33,homme,5505,divorcé(e),commercial,cadre commercial,1,6,6,2,4,3,2,4,3,3,3,False,14,False,2,5,2,4,transformation digitale,occasionnel,0,4
+1671,32,homme,5470,divorcé(e),consulting,assistant de direction,0,10,9,5,4,3,2,2,3,2,3,False,13,False,2,4,2,3,transformation digitale,occasionnel,1,6
+1673,31,femme,5476,marié(e),commercial,cadre commercial,1,10,10,0,1,3,2,4,1,3,3,False,11,False,2,2,5,4,infra & cloud,occasionnel,0,2
+1674,49,femme,2587,divorcé(e),consulting,consultant,4,17,2,2,4,3,1,1,2,2,3,True,16,False,1,2,16,3,transformation digitale,occasionnel,2,2
+1675,38,femme,2440,célibataire,consulting,consultant,1,4,4,3,4,2,1,2,2,3,4,False,22,False,0,3,2,3,transformation digitale,frequent,3,3
+1676,47,femme,15972,divorcé(e),commercial,senior manager,6,29,3,2,2,4,4,2,3,3,3,False,14,False,3,2,2,4,infra & cloud,occasionnel,1,2
+1677,49,homme,15379,célibataire,consulting,senior manager,4,23,8,7,3,3,4,3,1,3,3,False,14,False,0,2,1,3,infra & cloud,occasionnel,0,0
+1678,41,homme,7082,célibataire,commercial,cadre commercial,3,21,2,0,4,3,3,3,4,3,3,True,16,False,0,2,23,2,infra & cloud,occasionnel,0,2
+1680,20,homme,2728,célibataire,commercial,représentant commercial,1,2,2,2,4,3,1,1,1,3,3,False,11,False,0,3,9,1,infra & cloud,occasionnel,0,2
+1681,33,femme,5368,divorcé(e),commercial,cadre commercial,1,7,6,5,3,3,2,4,3,3,4,True,25,False,1,2,16,3,infra & cloud,aucun,1,2
+1682,36,homme,5347,marié(e),consulting,manager,6,10,3,2,1,3,2,3,2,2,3,False,14,False,2,2,26,4,infra & cloud,occasionnel,0,2
+1683,44,femme,3195,divorcé(e),ressources humaines,ressources humaines,4,8,2,2,3,3,1,4,1,3,3,True,18,False,3,2,1,3,infra & cloud,occasionnel,2,2
+1684,23,homme,3989,célibataire,consulting,consultant,1,5,5,4,4,2,1,3,1,3,3,True,11,True,0,2,8,1,transformation digitale,occasionnel,1,2
+1687,38,femme,3306,marié(e),consulting,consultant,7,7,0,0,4,3,1,3,4,2,3,False,19,False,1,5,4,2,transformation digitale,occasionnel,0,0
+1689,53,homme,7005,marié(e),consulting,manager,3,11,4,3,2,4,3,4,3,3,3,False,15,False,0,2,24,4,transformation digitale,occasionnel,1,2
+1691,48,femme,2655,marié(e),commercial,représentant commercial,2,19,9,7,4,3,1,3,3,3,3,True,11,True,2,3,7,2,transformation digitale,frequent,7,7
+1692,32,homme,1393,célibataire,consulting,consultant,1,1,1,0,4,3,1,2,1,3,3,False,12,True,0,2,2,4,infra & cloud,occasionnel,0,0
+1693,26,homme,2570,célibataire,consulting,consultant,1,7,7,7,4,3,1,4,3,3,4,False,20,False,0,5,7,3,transformation digitale,aucun,5,7
+1694,55,homme,3537,divorcé(e),consulting,assistant de direction,5,8,4,2,1,2,1,2,4,3,3,False,12,False,1,1,22,3,entrepreunariat,occasionnel,1,2
+1696,34,homme,3986,marié(e),consulting,consultant,1,15,15,10,2,2,2,4,3,4,3,False,14,False,1,3,5,2,transformation digitale,occasionnel,4,13
+1697,60,homme,10883,divorcé(e),consulting,manager,3,19,1,0,3,1,3,4,3,4,4,False,20,False,1,2,1,4,transformation digitale,occasionnel,0,0
+1698,33,homme,2028,marié(e),consulting,consultant,1,14,14,11,2,4,1,2,4,3,3,False,18,False,3,6,21,3,transformation digitale,occasionnel,2,13
+1700,37,homme,9525,divorcé(e),commercial,cadre commercial,1,6,6,3,3,1,2,4,3,2,3,False,14,False,2,2,1,4,transformation digitale,frequent,1,3
+1701,34,femme,2929,marié(e),consulting,assistant de direction,1,10,10,9,2,2,1,4,2,3,3,False,12,False,0,3,19,3,infra & cloud,occasionnel,8,7
+1702,23,homme,2275,divorcé(e),commercial,représentant commercial,1,3,3,2,3,3,1,4,2,3,4,True,21,True,1,2,7,3,infra & cloud,occasionnel,0,2
+1703,44,femme,7879,marié(e),consulting,manager,1,9,8,7,3,4,3,4,2,3,3,True,19,False,1,2,2,3,infra & cloud,occasionnel,6,7
+1704,35,homme,4930,célibataire,consulting,assistant de direction,0,6,5,4,1,2,1,4,3,4,3,True,14,False,0,2,2,4,transformation digitale,frequent,1,4
+1706,43,homme,7847,marié(e),commercial,cadre commercial,1,10,10,9,4,3,2,4,1,3,3,True,17,False,1,3,2,3,transformation digitale,occasionnel,8,8
+1707,24,homme,4401,marié(e),consulting,assistant de direction,1,5,5,3,3,4,1,3,4,3,3,False,16,False,1,1,9,3,transformation digitale,occasionnel,0,4
+1708,41,homme,9241,célibataire,commercial,cadre commercial,1,10,10,8,4,3,3,3,2,3,3,False,12,False,0,3,6,3,marketing,occasionnel,8,7
+1709,29,femme,2974,marié(e),consulting,consultant,9,9,5,3,4,3,1,3,3,3,3,False,17,False,1,2,9,4,transformation digitale,occasionnel,1,2
+1710,36,femme,4502,célibataire,commercial,représentant commercial,3,17,13,7,3,3,2,4,3,2,3,False,15,False,0,2,2,4,infra & cloud,occasionnel,6,7
+1712,45,homme,10748,marié(e),consulting,manager,3,25,23,15,3,2,3,3,4,2,4,False,23,False,1,3,1,1,infra & cloud,aucun,14,4
+1714,24,homme,1555,marié(e),ressources humaines,ressources humaines,1,1,1,0,4,1,1,3,3,3,3,False,11,True,1,2,22,1,ressources humaines,occasionnel,0,0
+1716,47,homme,12936,marié(e),commercial,cadre commercial,7,25,23,5,3,1,4,3,3,1,3,False,11,True,0,3,9,3,infra & cloud,frequent,14,10
+1718,26,homme,2305,marié(e),consulting,consultant,1,3,3,2,4,1,1,3,3,4,3,False,15,False,3,3,17,4,transformation digitale,occasionnel,0,2
+1719,45,femme,16704,célibataire,consulting,directeur technique,1,21,21,6,4,2,4,2,3,3,3,False,11,False,0,2,28,2,entrepreunariat,occasionnel,8,6
+1720,32,homme,3433,marié(e),consulting,assistant de direction,6,10,5,2,1,3,1,3,1,2,3,False,13,False,1,3,10,3,infra & cloud,frequent,1,3
+1721,31,homme,3477,marié(e),consulting,consultant,1,6,5,2,2,3,1,3,4,4,3,False,14,False,1,2,2,4,infra & cloud,occasionnel,0,3
+1722,41,homme,6430,marié(e),ressources humaines,ressources humaines,6,10,3,2,3,1,2,2,2,3,3,False,19,False,1,4,4,3,ressources humaines,aucun,1,2
+1724,40,femme,6516,marié(e),consulting,tech lead,2,18,1,0,2,3,2,1,2,3,3,True,16,False,1,3,8,2,infra & cloud,occasionnel,0,0
+1725,24,homme,3907,divorcé(e),consulting,consultant,1,6,6,2,2,3,1,1,2,4,3,False,13,False,3,2,29,1,transformation digitale,occasionnel,1,2
+1727,46,homme,5562,célibataire,consulting,manager,6,19,10,7,3,3,2,2,4,3,3,False,14,False,0,3,13,4,infra & cloud,occasionnel,0,9
+1728,35,homme,6883,marié(e),consulting,tech lead,2,17,7,7,4,3,2,3,2,3,3,False,16,False,1,3,27,4,infra & cloud,occasionnel,0,7
+1729,30,homme,2862,marié(e),consulting,assistant de direction,1,10,10,0,2,3,1,4,2,2,3,False,12,False,1,2,16,1,infra & cloud,occasionnel,0,8
+1731,47,homme,4978,marié(e),commercial,cadre commercial,7,4,1,0,3,3,2,2,4,1,3,False,11,False,1,3,2,4,marketing,aucun,0,0
+1732,46,homme,10368,divorcé(e),commercial,cadre commercial,4,13,10,6,3,3,3,4,2,2,3,True,12,False,1,5,2,3,infra & cloud,occasionnel,0,3
+1733,36,homme,6134,divorcé(e),commercial,cadre commercial,5,16,2,2,2,2,2,1,2,3,3,True,13,True,3,3,13,5,marketing,occasionnel,2,2
+1734,32,homme,6735,célibataire,commercial,cadre commercial,6,10,0,0,1,1,2,2,2,3,3,False,15,True,0,2,1,2,infra & cloud,occasionnel,0,0
+1735,23,femme,3295,célibataire,consulting,consultant,1,3,3,2,3,3,1,2,3,1,3,False,13,False,0,3,4,1,transformation digitale,occasionnel,1,2
+1736,31,femme,5238,célibataire,consulting,tech lead,2,9,5,4,4,3,2,4,4,2,4,False,20,False,0,3,24,1,entrepreunariat,frequent,1,4
+1737,39,homme,6472,marié(e),consulting,consultant,1,9,9,8,4,3,2,4,4,3,3,True,15,False,1,2,1,3,infra & cloud,aucun,5,8
+1739,32,homme,9610,marié(e),commercial,cadre commercial,3,10,4,3,4,1,3,3,3,1,3,False,13,False,1,2,19,3,infra & cloud,occasionnel,0,2
+1740,40,homme,19833,célibataire,commercial,senior manager,1,21,21,8,2,3,5,2,2,2,3,False,14,False,0,3,7,4,transformation digitale,occasionnel,12,8
+1744,45,femme,9756,marié(e),ressources humaines,ressources humaines,4,9,5,0,3,1,3,3,3,4,4,False,21,False,2,2,4,3,infra & cloud,occasionnel,0,3
+1745,30,femme,4968,célibataire,consulting,assistant de direction,0,10,9,7,4,2,1,1,4,3,3,False,16,False,0,2,2,4,entrepreunariat,frequent,0,7
+1746,24,homme,2145,marié(e),ressources humaines,ressources humaines,0,3,2,2,1,3,1,4,4,3,3,False,14,False,1,2,10,3,transformation digitale,frequent,2,1
+1747,30,femme,2180,divorcé(e),ressources humaines,ressources humaines,6,6,4,2,3,2,1,4,3,2,3,False,11,True,1,0,8,3,ressources humaines,frequent,1,2
+1749,31,homme,8346,marié(e),commercial,cadre commercial,1,6,5,2,1,3,2,3,3,3,3,False,19,False,1,3,5,3,entrepreunariat,occasionnel,0,2
+1751,27,femme,3445,célibataire,consulting,assistant de direction,1,6,6,2,3,3,1,4,3,2,3,False,11,False,0,5,8,3,transformation digitale,occasionnel,1,4
+1752,29,femme,2760,célibataire,commercial,représentant commercial,1,2,2,2,2,1,1,2,3,3,3,False,13,True,0,3,9,3,marketing,occasionnel,2,2
+1753,29,homme,6294,célibataire,consulting,manager,8,10,3,2,4,4,2,3,4,4,3,True,12,False,0,5,1,3,infra & cloud,frequent,0,2
+1754,30,homme,7140,divorcé(e),commercial,cadre commercial,2,12,7,7,3,2,3,1,1,3,3,False,11,False,1,2,15,2,marketing,occasionnel,1,7
+1755,34,homme,2932,marié(e),consulting,assistant de direction,0,6,5,0,4,4,1,4,1,3,3,True,14,False,3,3,2,4,transformation digitale,occasionnel,1,2
+1756,33,femme,5147,célibataire,commercial,cadre commercial,8,13,11,7,4,3,2,2,4,2,3,False,15,False,0,2,2,3,marketing,aucun,1,7
+1757,49,femme,4507,célibataire,commercial,cadre commercial,3,8,5,1,4,3,2,4,3,4,3,False,12,False,0,1,11,4,marketing,occasionnel,0,4
+1758,33,femme,8564,célibataire,commercial,cadre commercial,2,11,0,0,1,3,3,1,3,2,4,True,20,True,0,2,16,3,infra & cloud,occasionnel,0,0
+1760,38,femme,2468,marié(e),consulting,consultant,4,9,6,1,3,2,1,2,2,2,3,False,14,False,1,4,2,2,transformation digitale,frequent,0,5
+1761,31,homme,8161,marié(e),commercial,cadre commercial,2,10,1,0,1,3,3,3,1,3,3,False,13,True,3,2,16,4,marketing,occasionnel,0,0
+1762,29,femme,2109,divorcé(e),consulting,assistant de direction,1,1,1,0,4,2,1,1,3,3,3,False,13,False,1,2,4,3,entrepreunariat,occasionnel,0,0
+1763,30,homme,5294,marié(e),consulting,manager,3,10,7,0,3,4,2,3,3,3,3,False,16,False,1,3,16,3,infra & cloud,occasionnel,1,7
+1764,32,homme,2718,célibataire,consulting,assistant de direction,2,12,7,7,2,3,1,2,2,3,3,False,14,False,0,3,5,4,entrepreunariat,aucun,0,7
+1766,38,homme,5811,marié(e),consulting,manager,3,15,1,0,2,1,2,4,3,3,3,True,16,False,1,2,18,3,transformation digitale,occasionnel,1,0
+1767,43,homme,2437,marié(e),consulting,assistant de direction,9,6,1,0,3,2,1,3,4,3,3,True,16,True,1,4,17,3,entrepreunariat,frequent,0,0
+1768,42,homme,2766,divorcé(e),consulting,consultant,8,7,5,3,2,3,1,2,2,2,4,False,22,False,3,6,12,3,transformation digitale,occasionnel,0,4
+1770,55,homme,19038,marié(e),consulting,directeur technique,8,34,1,0,3,2,5,1,2,3,3,False,12,False,3,2,2,3,transformation digitale,occasionnel,0,0
+1771,33,homme,3055,divorcé(e),consulting,assistant de direction,5,11,9,8,4,3,2,2,4,2,3,False,15,False,2,2,4,3,entrepreunariat,aucun,1,7
+1772,41,homme,2289,divorcé(e),consulting,consultant,1,5,5,3,3,3,1,1,2,3,4,False,20,False,2,2,9,4,infra & cloud,occasionnel,0,4
+1774,34,homme,4001,divorcé(e),commercial,cadre commercial,1,15,15,14,4,3,2,3,3,3,3,True,14,False,1,3,10,3,infra & cloud,aucun,0,7
+1775,53,femme,12965,marié(e),consulting,tech lead,4,27,3,2,1,2,4,3,4,2,4,True,20,False,3,2,1,4,transformation digitale,aucun,0,2
+1778,43,homme,3539,célibataire,ressources humaines,ressources humaines,0,10,9,7,2,3,1,4,2,3,3,False,13,False,0,5,2,3,infra & cloud,occasionnel,1,8
+1779,34,femme,6029,célibataire,commercial,cadre commercial,5,6,2,2,4,1,2,4,1,3,3,False,12,False,0,3,3,2,infra & cloud,occasionnel,2,2
+1780,21,homme,2679,célibataire,commercial,représentant commercial,1,1,1,0,2,3,1,2,2,3,3,False,13,True,0,3,7,1,marketing,occasionnel,1,0
+1782,38,femme,3702,marié(e),consulting,consultant,1,5,5,4,4,2,1,3,2,3,3,False,11,False,1,3,6,2,autre,occasionnel,0,4
+1783,22,femme,2398,marié(e),consulting,consultant,1,1,1,0,3,3,1,1,3,3,3,True,17,True,0,6,8,1,transformation digitale,occasionnel,0,0
+1784,31,femme,5468,marié(e),commercial,cadre commercial,1,13,12,7,1,2,2,4,1,3,3,False,14,False,2,3,29,4,marketing,occasionnel,5,7
+1786,51,femme,13116,marié(e),consulting,senior manager,2,15,2,2,1,3,3,3,4,3,3,False,11,False,0,2,3,3,entrepreunariat,occasionnel,2,2
+1787,37,homme,4189,marié(e),commercial,cadre commercial,1,5,5,2,2,2,2,2,1,3,3,False,14,False,2,2,9,2,marketing,occasionnel,0,3
+1789,46,homme,19328,divorcé(e),consulting,directeur technique,7,24,2,1,3,3,5,4,3,3,3,True,17,False,1,3,2,4,transformation digitale,occasionnel,2,2
+1790,36,homme,8321,marié(e),consulting,manager,7,15,12,8,4,3,3,1,4,3,3,True,13,False,1,1,10,3,infra & cloud,occasionnel,5,7
+1792,44,homme,2342,divorcé(e),consulting,assistant de direction,1,6,5,3,3,3,1,2,3,2,3,True,12,True,3,2,1,2,transformation digitale,frequent,2,3
+1794,37,homme,4071,divorcé(e),ressources humaines,ressources humaines,2,19,10,0,3,3,2,2,3,2,3,False,13,False,0,4,8,2,autre,occasionnel,4,7
+1797,35,homme,5813,célibataire,commercial,cadre commercial,1,10,10,7,3,3,2,4,4,3,3,True,18,True,0,2,27,3,infra & cloud,occasionnel,7,7
+1798,33,homme,3143,marié(e),consulting,assistant de direction,6,14,10,8,4,4,1,1,2,3,3,False,19,False,1,1,8,4,infra & cloud,occasionnel,7,6
+1799,28,homme,2044,marié(e),consulting,assistant de direction,1,5,5,3,3,3,1,4,3,4,3,False,11,False,1,6,1,3,infra & cloud,occasionnel,0,3
+1800,39,homme,13464,célibataire,consulting,directeur technique,7,9,4,3,3,3,3,3,3,3,4,False,21,False,0,3,10,1,transformation digitale,occasionnel,2,2
+1801,46,homme,7991,célibataire,commercial,cadre commercial,8,6,2,2,2,2,2,2,3,3,3,False,15,False,0,3,26,2,infra & cloud,aucun,2,2
+1802,40,femme,3377,marié(e),consulting,consultant,4,7,4,3,3,3,1,1,4,2,3,False,17,False,1,5,2,2,infra & cloud,occasionnel,0,2
+1803,42,homme,5538,marié(e),consulting,manager,5,10,0,0,2,4,2,1,3,2,3,False,18,False,2,2,13,3,transformation digitale,occasionnel,0,0
+1804,35,homme,5762,divorcé(e),consulting,tech lead,2,15,7,7,2,3,2,4,3,3,3,False,14,False,1,6,2,2,transformation digitale,aucun,1,7
+1805,38,homme,2592,divorcé(e),ressources humaines,ressources humaines,5,13,11,10,1,3,1,2,4,3,3,False,13,False,3,3,2,3,ressources humaines,aucun,3,8
+1807,34,homme,5346,marié(e),consulting,consultant,4,11,7,1,4,3,2,1,3,2,3,False,17,True,1,3,9,4,infra & cloud,frequent,0,7
+1809,37,homme,4213,célibataire,consulting,tech lead,1,10,10,3,4,3,2,1,2,1,3,False,15,True,0,4,10,4,transformation digitale,occasionnel,0,8
+1812,39,homme,4127,divorcé(e),commercial,cadre commercial,2,7,2,1,3,3,2,4,4,3,3,False,18,False,1,6,20,3,infra & cloud,frequent,2,2
+1813,43,homme,2438,célibataire,consulting,assistant de direction,4,7,3,2,1,3,1,3,3,2,3,False,13,False,0,2,9,3,infra & cloud,aucun,1,2
+1814,41,homme,6870,célibataire,consulting,manager,3,11,3,2,2,4,2,2,1,1,3,False,12,False,0,3,5,3,infra & cloud,occasionnel,1,2
+1815,41,femme,10447,divorcé(e),commercial,cadre commercial,0,23,22,14,3,3,3,3,4,4,3,True,13,False,1,3,4,1,marketing,occasionnel,13,5
+1816,30,femme,9667,célibataire,consulting,tech lead,9,9,7,7,1,3,3,3,2,3,3,False,14,False,0,3,10,3,transformation digitale,occasionnel,0,2
+1818,26,femme,2148,marié(e),ressources humaines,ressources humaines,0,6,5,1,4,3,1,2,3,3,3,True,11,True,0,3,20,2,transformation digitale,occasionnel,1,4
+1821,46,femme,8926,marié(e),consulting,manager,4,13,9,7,4,3,2,2,4,4,4,False,22,True,1,2,21,2,transformation digitale,occasionnel,3,7
+1822,40,femme,6513,divorcé(e),consulting,manager,4,12,5,3,3,3,2,4,4,3,3,False,17,False,1,3,1,3,infra & cloud,occasionnel,0,3
+1823,34,homme,6799,marié(e),commercial,cadre commercial,1,10,10,8,2,4,2,3,3,3,4,False,21,False,2,5,8,2,entrepreunariat,occasionnel,4,8
+1824,58,homme,16291,divorcé(e),commercial,senior manager,4,37,16,9,2,3,4,2,4,2,4,False,22,False,1,0,2,3,transformation digitale,aucun,14,14
+1826,35,homme,2705,marié(e),consulting,consultant,0,6,5,4,2,1,1,3,2,4,3,False,16,False,1,2,23,4,transformation digitale,occasionnel,0,3
+1827,47,femme,10333,divorcé(e),consulting,tech lead,8,28,22,11,3,2,3,2,3,3,3,True,12,False,1,4,4,3,infra & cloud,occasionnel,14,10
+1829,40,femme,4448,divorcé(e),consulting,manager,2,15,7,4,2,3,2,1,2,3,3,False,12,False,1,3,12,3,infra & cloud,occasionnel,7,7
+1830,54,femme,6854,marié(e),consulting,assistant de direction,4,14,7,1,4,3,2,4,2,2,3,False,15,False,1,2,7,4,transformation digitale,occasionnel,1,7
+1833,31,femme,9637,marié(e),commercial,cadre commercial,2,9,3,2,1,3,3,1,4,3,3,False,14,False,2,3,7,4,marketing,frequent,2,2
+1834,28,femme,3591,marié(e),consulting,assistant de direction,1,3,3,2,3,3,1,1,3,3,4,False,25,False,1,3,1,3,transformation digitale,occasionnel,1,2
+1835,38,femme,5405,marié(e),commercial,représentant commercial,2,20,4,2,2,1,2,4,1,2,4,True,20,False,2,4,2,4,marketing,occasionnel,0,3
+1836,26,homme,4684,célibataire,commercial,cadre commercial,1,5,5,3,3,3,2,4,1,3,3,False,13,False,0,4,10,3,transformation digitale,occasionnel,1,2
+1837,58,homme,15787,marié(e),consulting,directeur technique,2,23,2,2,1,3,4,3,2,3,3,True,14,False,0,3,15,4,infra & cloud,frequent,2,2
+1839,18,femme,1514,célibataire,consulting,assistant de direction,1,0,0,0,2,3,1,3,3,1,3,False,16,False,0,4,14,3,transformation digitale,aucun,0,0
+1842,31,homme,2956,marié(e),ressources humaines,ressources humaines,0,2,1,0,4,4,1,1,3,3,3,False,17,True,0,4,18,5,ressources humaines,occasionnel,0,0
+1844,29,homme,2335,divorcé(e),ressources humaines,ressources humaines,4,4,2,2,1,2,1,1,4,3,3,True,15,True,3,3,13,3,ressources humaines,occasionnel,2,0
+1845,45,femme,5154,marié(e),commercial,cadre commercial,4,10,8,7,3,3,2,3,2,4,4,False,22,False,2,3,2,4,infra & cloud,aucun,5,7
+1847,36,femme,6962,marié(e),consulting,assistant de direction,4,15,1,0,4,3,2,2,4,3,4,True,22,False,1,2,2,4,autre,occasionnel,0,0
+1849,43,homme,5675,marié(e),commercial,cadre commercial,1,7,7,7,1,3,2,4,3,3,4,False,20,False,1,5,2,4,infra & cloud,frequent,7,7
+1850,27,femme,2379,célibataire,consulting,consultant,0,6,5,4,4,3,1,4,3,2,3,True,14,False,0,3,5,2,infra & cloud,frequent,0,2
+1852,29,homme,3812,marié(e),consulting,consultant,1,11,11,8,4,3,1,4,2,4,3,False,13,False,0,3,20,1,transformation digitale,frequent,3,10
+1853,32,homme,4648,célibataire,commercial,cadre commercial,8,4,0,0,4,3,2,4,3,4,3,False,13,False,0,2,10,4,marketing,frequent,0,0
+1854,42,homme,2936,marié(e),consulting,assistant de direction,3,10,6,3,3,3,1,3,2,2,4,False,22,False,2,1,10,4,entrepreunariat,aucun,3,3
+1856,47,femme,2105,célibataire,consulting,consultant,4,7,2,2,2,3,1,3,3,3,3,False,12,False,0,2,9,4,infra & cloud,occasionnel,2,0
+1857,46,homme,8578,divorcé(e),consulting,tech lead,3,12,9,8,4,3,3,4,3,2,3,False,14,False,1,4,2,2,infra & cloud,occasionnel,4,7
+1858,28,homme,2706,divorcé(e),ressources humaines,ressources humaines,1,3,3,2,3,3,1,4,2,3,3,False,15,False,1,2,1,2,infra & cloud,aucun,2,2
+1859,29,homme,6384,divorcé(e),consulting,manager,8,11,7,0,4,1,2,3,4,3,3,False,17,False,2,3,29,1,infra & cloud,occasionnel,1,6
+1860,42,homme,3968,célibataire,consulting,consultant,4,8,0,0,4,3,1,3,4,3,3,False,13,False,0,3,8,3,infra & cloud,occasionnel,0,0
+1862,32,homme,9907,célibataire,commercial,cadre commercial,7,7,2,2,3,2,2,2,3,2,3,True,12,True,0,3,2,4,marketing,occasionnel,2,2
+1863,46,femme,13225,divorcé(e),commercial,cadre commercial,2,25,19,17,1,4,4,1,4,3,3,False,12,False,1,5,3,3,entrepreunariat,occasionnel,2,8
+1864,27,femme,3540,marié(e),commercial,représentant commercial,1,9,9,8,2,2,2,3,4,3,4,False,21,False,1,5,23,1,transformation digitale,occasionnel,5,8
+1865,29,homme,2804,marié(e),ressources humaines,ressources humaines,1,1,1,0,4,2,1,2,4,3,3,False,11,False,0,3,6,1,transformation digitale,occasionnel,0,0
+1866,43,femme,19392,marié(e),consulting,senior manager,7,21,16,12,1,2,5,3,4,3,3,False,13,False,0,2,6,3,transformation digitale,occasionnel,6,14
+1867,48,homme,19665,marié(e),consulting,directeur technique,4,29,22,10,4,2,5,2,4,3,3,False,12,False,0,3,10,3,infra & cloud,occasionnel,12,9
+1868,29,homme,2439,célibataire,consulting,assistant de direction,1,1,1,0,4,2,1,4,2,2,4,True,24,True,0,3,24,2,infra & cloud,frequent,1,0
+1869,46,femme,7314,marié(e),commercial,cadre commercial,5,14,8,7,3,3,3,2,3,3,4,False,21,True,3,2,10,3,infra & cloud,occasionnel,0,7
+1870,27,femme,4774,marié(e),consulting,assistant de direction,0,8,7,6,4,2,1,1,4,2,3,False,19,False,1,2,15,3,infra & cloud,frequent,7,3
+1871,39,homme,3902,divorcé(e),consulting,assistant de direction,8,7,2,2,4,3,2,4,2,3,3,False,14,False,3,2,19,4,autre,occasionnel,2,2
+1873,55,homme,2662,marié(e),consulting,assistant de direction,8,19,5,2,2,2,1,4,2,4,4,False,20,False,1,2,2,4,entrepreunariat,occasionnel,0,4
+1875,28,femme,2856,marié(e),commercial,représentant commercial,1,1,1,0,2,3,1,2,4,3,3,False,19,False,1,3,3,3,transformation digitale,occasionnel,0,0
+1876,30,homme,1081,célibataire,commercial,représentant commercial,1,1,1,0,2,3,1,4,3,2,3,False,13,True,0,3,9,3,transformation digitale,occasionnel,0,0
+1878,22,homme,2472,célibataire,consulting,assistant de direction,1,1,1,0,4,3,1,2,1,3,4,True,23,True,0,2,7,1,infra & cloud,occasionnel,0,0
+1880,36,femme,5673,marié(e),commercial,cadre commercial,1,10,10,9,2,2,2,3,1,3,3,True,13,False,1,4,10,4,entrepreunariat,occasionnel,1,7
+1881,31,homme,4197,divorcé(e),consulting,consultant,1,10,10,8,2,3,2,3,1,3,3,False,11,False,1,2,20,3,infra & cloud,occasionnel,0,2
+1882,34,homme,9713,marié(e),commercial,cadre commercial,2,9,5,3,3,3,3,4,4,3,3,True,13,False,3,3,4,3,infra & cloud,occasionnel,1,0
+1883,29,homme,2062,célibataire,consulting,consultant,3,11,3,2,4,3,1,1,2,3,3,False,14,False,0,2,7,3,infra & cloud,occasionnel,1,2
+1885,37,homme,4284,marié(e),consulting,assistant de direction,5,16,5,3,4,3,2,1,3,3,4,True,22,False,1,2,7,4,transformation digitale,occasionnel,0,4
+1886,35,femme,4788,marié(e),consulting,tech lead,0,4,3,2,4,2,2,2,4,3,3,True,11,False,0,2,16,2,autre,occasionnel,0,2
+1888,45,femme,5906,marié(e),consulting,tech lead,0,10,9,8,2,2,2,4,4,2,3,False,13,False,2,2,25,2,infra & cloud,occasionnel,3,8
+1890,36,homme,3886,célibataire,ressources humaines,ressources humaines,1,10,10,1,2,2,2,4,4,2,4,False,21,False,0,2,2,1,ressources humaines,frequent,0,8
+1892,40,homme,16823,divorcé(e),consulting,senior manager,2,22,19,7,1,3,4,1,1,3,3,False,11,False,1,3,1,4,infra & cloud,occasionnel,11,16
+1893,26,femme,2933,marié(e),consulting,assistant de direction,1,1,1,0,2,2,1,3,3,2,3,True,13,False,1,3,1,2,infra & cloud,occasionnel,1,0
+1898,27,femme,6500,célibataire,commercial,cadre commercial,0,9,8,7,1,4,2,3,2,2,3,False,14,False,0,5,2,2,transformation digitale,occasionnel,0,7
+1900,48,femme,17174,divorcé(e),consulting,senior manager,3,24,22,17,4,3,4,4,2,3,3,False,11,False,1,3,22,3,transformation digitale,frequent,4,7
+1903,44,homme,5033,marié(e),consulting,manager,2,10,2,0,2,4,2,1,4,3,3,False,15,False,1,5,1,4,infra & cloud,occasionnel,2,2
+1905,34,homme,2307,marié(e),consulting,assistant de direction,1,5,5,2,4,1,1,1,2,3,4,True,23,True,1,2,16,4,entrepreunariat,aucun,3,0
+1907,56,homme,2587,célibataire,consulting,consultant,1,5,4,2,1,3,1,4,4,3,3,False,16,True,0,3,24,2,infra & cloud,occasionnel,1,0
+1908,36,homme,5507,marié(e),commercial,cadre commercial,2,12,4,2,3,2,2,2,3,1,3,False,16,False,2,1,17,2,marketing,occasionnel,1,3
+1909,41,femme,4393,marié(e),commercial,cadre commercial,5,14,5,4,3,3,2,2,3,3,4,False,21,False,1,3,8,3,marketing,occasionnel,1,4
+1911,42,homme,13348,marié(e),consulting,directeur technique,9,18,13,7,3,3,3,1,2,4,3,False,13,False,1,3,6,3,transformation digitale,occasionnel,5,7
+1912,31,femme,6583,divorcé(e),commercial,cadre commercial,2,8,5,2,3,3,2,4,4,3,3,True,11,False,1,2,10,2,transformation digitale,occasionnel,1,4
+1915,34,femme,8103,marié(e),commercial,cadre commercial,3,9,4,2,4,2,2,4,3,2,3,True,12,False,0,3,3,1,transformation digitale,occasionnel,0,1
+1916,31,femme,3978,divorcé(e),consulting,consultant,8,4,2,2,1,4,1,3,2,2,3,False,12,False,1,0,4,3,transformation digitale,occasionnel,2,2
+1918,26,homme,2544,marié(e),consulting,consultant,0,8,7,7,3,4,1,4,1,3,3,False,18,False,1,3,6,3,autre,frequent,7,7
+1922,45,homme,5399,célibataire,consulting,manager,4,12,4,2,2,3,2,3,3,3,3,False,12,False,0,3,1,4,transformation digitale,frequent,0,3
+1924,33,homme,5487,célibataire,commercial,cadre commercial,1,10,10,4,2,3,2,3,2,2,3,False,14,False,0,2,10,4,marketing,occasionnel,0,9
+1927,28,homme,6834,marié(e),commercial,cadre commercial,1,7,7,7,3,2,2,4,3,3,3,True,12,False,1,2,1,2,infra & cloud,frequent,0,7
+1928,29,homme,1091,célibataire,commercial,représentant commercial,1,1,1,0,3,4,1,1,4,3,3,False,17,True,0,3,24,3,entrepreunariat,frequent,0,0
+1929,39,femme,5736,marié(e),commercial,cadre commercial,6,10,3,2,1,1,2,3,3,3,3,False,19,False,1,1,21,4,infra & cloud,aucun,1,2
+1931,27,homme,2226,marié(e),consulting,assistant de direction,1,6,5,3,2,3,1,2,3,2,3,False,11,False,1,3,2,4,entrepreunariat,occasionnel,1,2
+1932,34,homme,5747,marié(e),consulting,assistant de direction,1,16,15,10,3,2,2,4,2,3,3,True,15,False,0,3,22,4,autre,frequent,6,11
+1933,28,femme,9854,célibataire,commercial,cadre commercial,3,6,2,0,4,3,2,3,4,3,3,True,11,True,0,0,13,2,marketing,occasionnel,2,2
+1934,47,homme,5467,marié(e),consulting,assistant de direction,8,16,8,7,3,3,2,2,3,4,3,False,18,False,1,4,14,4,entrepreunariat,aucun,1,7
+1935,56,femme,5380,marié(e),commercial,cadre commercial,4,6,0,0,4,2,2,1,3,3,3,False,16,False,1,3,11,5,marketing,occasionnel,0,0
+1936,39,homme,5151,marié(e),consulting,tech lead,1,10,10,0,1,3,2,1,4,3,4,False,25,False,1,3,9,2,transformation digitale,occasionnel,7,9
+1937,38,femme,2133,divorcé(e),consulting,assistant de direction,1,20,20,11,4,2,2,2,3,3,3,True,16,False,1,3,8,3,transformation digitale,frequent,0,7
+1938,58,femme,17875,marié(e),commercial,senior manager,4,29,1,0,4,3,4,4,3,2,3,True,13,False,1,2,21,3,infra & cloud,occasionnel,0,0
+1939,32,femme,2432,célibataire,consulting,assistant de direction,3,8,4,1,1,4,1,3,1,3,3,True,14,True,0,2,5,2,infra & cloud,frequent,0,3
+1940,38,homme,4771,divorcé(e),consulting,assistant de direction,2,10,5,2,2,3,1,4,4,4,3,False,19,False,2,0,9,2,infra & cloud,occasionnel,0,3
+1941,49,homme,19161,marié(e),consulting,directeur technique,3,28,5,4,2,3,5,4,4,3,3,False,15,False,0,3,2,1,infra & cloud,frequent,4,3
+1943,42,homme,5087,divorcé(e),commercial,cadre commercial,3,14,0,0,2,3,2,4,3,3,3,True,12,False,2,4,12,4,marketing,occasionnel,0,0
+1944,27,femme,2863,marié(e),ressources humaines,ressources humaines,1,1,1,0,1,2,1,2,1,3,3,False,12,True,0,2,22,3,ressources humaines,frequent,0,0
+1945,35,homme,5561,marié(e),commercial,cadre commercial,0,6,5,3,2,3,2,1,4,1,3,False,16,False,1,2,18,4,transformation digitale,occasionnel,0,4
+1947,28,homme,2144,célibataire,consulting,assistant de direction,1,5,5,3,3,3,1,3,3,2,3,False,14,False,0,3,16,3,transformation digitale,aucun,1,4
+1948,31,homme,3065,divorcé(e),consulting,assistant de direction,1,4,4,2,3,3,1,1,4,4,3,True,13,False,1,3,3,2,transformation digitale,aucun,2,3
+1949,36,homme,2810,marié(e),consulting,consultant,1,5,5,4,1,4,1,2,2,3,4,False,22,False,0,3,9,4,infra & cloud,aucun,0,2
+1950,34,homme,9888,célibataire,commercial,cadre commercial,1,14,14,8,1,3,3,4,1,2,4,False,21,False,0,3,1,3,marketing,occasionnel,2,1
+1951,34,homme,8628,divorcé(e),commercial,cadre commercial,1,9,8,7,4,3,3,3,3,2,3,False,18,False,1,2,13,4,transformation digitale,occasionnel,1,1
+1952,26,homme,2867,célibataire,consulting,consultant,0,8,7,7,3,3,1,1,4,2,3,False,13,False,0,6,1,3,transformation digitale,occasionnel,7,6
+1954,29,homme,5373,marié(e),consulting,manager,0,6,5,3,1,3,2,1,1,2,3,False,12,False,1,5,1,3,infra & cloud,occasionnel,0,2
+1955,32,femme,6667,divorcé(e),consulting,manager,5,9,5,1,3,3,2,4,2,3,3,False,18,False,1,6,15,4,transformation digitale,aucun,1,2
+1956,31,homme,5003,marié(e),consulting,assistant de direction,1,10,10,8,4,1,2,1,2,3,4,False,21,False,0,6,1,3,infra & cloud,frequent,8,7
+1960,28,homme,2367,divorcé(e),consulting,consultant,5,6,4,1,3,2,1,4,1,2,3,False,12,True,1,2,17,3,entrepreunariat,occasionnel,0,3
+1961,38,homme,2858,célibataire,commercial,représentant commercial,4,20,1,0,1,2,1,1,1,2,3,False,14,False,0,3,1,3,infra & cloud,occasionnel,0,0
+1962,35,femme,5204,marié(e),commercial,cadre commercial,1,10,10,8,3,3,2,4,4,3,3,True,11,False,0,2,7,4,infra & cloud,occasionnel,0,9
+1965,27,homme,4105,célibataire,commercial,cadre commercial,1,7,7,7,4,3,2,4,1,3,3,False,14,False,0,5,9,3,marketing,occasionnel,0,7
+1966,32,homme,9679,célibataire,consulting,tech lead,8,8,1,0,4,2,2,4,2,3,4,False,24,False,0,1,5,4,infra & cloud,occasionnel,0,0
+1967,31,homme,5617,marié(e),commercial,cadre commercial,1,10,10,7,1,3,2,4,3,3,3,True,11,True,0,4,26,4,marketing,frequent,0,8
+1968,53,homme,10448,célibataire,commercial,cadre commercial,6,15,2,2,1,3,3,1,2,2,3,True,13,True,0,2,24,4,infra & cloud,occasionnel,2,2
+1969,54,femme,2897,marié(e),consulting,assistant de direction,3,9,4,3,1,3,2,3,3,2,3,False,11,False,2,6,9,2,infra & cloud,occasionnel,2,3
+1970,33,homme,5968,divorcé(e),consulting,manager,1,9,9,7,4,3,2,3,3,3,4,False,20,False,3,2,7,2,infra & cloud,frequent,2,8
+1971,43,homme,7510,marié(e),consulting,manager,1,10,10,9,1,3,3,3,2,3,3,False,17,False,1,1,11,3,infra & cloud,occasionnel,0,9
+1972,38,homme,2991,marié(e),ressources humaines,ressources humaines,0,7,6,2,4,3,1,2,2,3,3,True,11,False,1,2,1,4,autre,frequent,1,2
+1973,55,homme,19636,marié(e),ressources humaines,senior manager,4,35,10,9,3,4,5,2,1,3,3,True,18,False,1,0,26,4,ressources humaines,occasionnel,1,4
+1974,31,femme,1129,divorcé(e),consulting,consultant,1,1,1,0,4,1,1,4,3,3,3,True,11,False,3,4,2,1,transformation digitale,occasionnel,0,0
+1975,39,homme,13341,célibataire,commercial,cadre commercial,0,21,20,8,2,3,4,1,1,3,3,False,12,False,0,3,15,4,marketing,occasionnel,11,10
+1976,42,homme,4332,célibataire,consulting,assistant de direction,1,20,20,9,4,2,2,3,4,3,3,False,12,False,0,2,23,2,infra & cloud,aucun,3,7
+1979,31,femme,11031,marié(e),consulting,directeur technique,4,13,11,7,3,3,3,3,3,4,4,False,20,False,1,2,10,3,transformation digitale,aucun,4,8
+1980,54,femme,4440,célibataire,consulting,tech lead,6,9,5,2,3,3,2,1,4,3,3,True,19,False,0,3,10,3,transformation digitale,occasionnel,1,4
+1981,24,homme,4617,célibataire,consulting,manager,1,4,4,3,2,2,2,3,2,2,3,False,12,False,0,2,1,2,infra & cloud,occasionnel,1,2
+1982,23,homme,2647,célibataire,consulting,consultant,1,5,5,2,4,3,1,4,3,4,3,False,13,False,0,6,12,2,autre,occasionnel,1,4
+1985,40,femme,6323,marié(e),consulting,consultant,1,10,10,9,4,3,2,3,1,4,3,False,11,False,1,2,11,3,entrepreunariat,frequent,9,4
+1986,40,femme,5677,marié(e),commercial,cadre commercial,3,15,11,8,2,3,2,2,3,3,3,False,14,False,1,4,2,2,marketing,occasionnel,5,10
+1987,25,femme,2187,marié(e),ressources humaines,ressources humaines,4,6,2,0,3,3,1,2,3,3,3,False,14,False,0,3,2,3,ressources humaines,occasionnel,1,2
+1989,30,homme,3748,marié(e),consulting,consultant,1,12,12,8,4,3,1,2,3,2,3,False,13,False,0,6,1,2,transformation digitale,occasionnel,1,7
+1992,25,homme,3977,divorcé(e),consulting,consultant,6,7,2,2,4,3,1,3,3,2,3,True,19,False,1,2,2,1,autre,occasionnel,0,2
+1993,47,homme,8633,célibataire,consulting,manager,2,25,17,14,1,3,3,3,2,3,4,False,23,False,0,3,25,3,transformation digitale,occasionnel,12,11
+1994,33,homme,2008,divorcé(e),consulting,consultant,1,1,1,1,2,2,1,3,3,2,3,False,12,False,3,2,1,2,transformation digitale,aucun,0,0
+1995,38,homme,4440,marié(e),commercial,cadre commercial,0,16,15,13,4,3,2,2,1,3,3,False,15,False,2,3,1,4,infra & cloud,occasionnel,5,8
+1996,31,homme,3067,marié(e),commercial,représentant commercial,0,3,2,2,1,3,1,3,3,3,3,False,19,False,1,1,2,2,infra & cloud,occasionnel,1,2
+1997,38,homme,5321,marié(e),consulting,tech lead,2,10,8,3,1,2,2,3,4,3,3,False,11,False,1,1,6,4,infra & cloud,frequent,7,7
+1998,42,homme,5410,divorcé(e),consulting,assistant de direction,6,9,4,3,4,3,2,1,3,2,3,True,17,False,1,3,18,4,infra & cloud,occasionnel,1,2
+1999,41,homme,2782,marié(e),consulting,assistant de direction,3,12,5,3,4,3,1,4,1,3,4,False,22,False,1,3,1,3,infra & cloud,occasionnel,1,0
+2000,47,femme,11957,marié(e),consulting,directeur technique,0,14,13,8,3,3,3,2,1,1,3,False,18,False,2,3,1,1,transformation digitale,aucun,5,12
+2003,35,homme,2660,marié(e),consulting,consultant,7,5,2,2,4,3,1,3,3,3,3,True,11,False,1,3,11,4,transformation digitale,occasionnel,2,2
+2007,22,homme,3375,célibataire,consulting,assistant de direction,0,4,3,2,4,3,1,3,4,4,3,False,12,False,0,2,1,2,infra & cloud,occasionnel,1,2
+2008,35,homme,5098,célibataire,consulting,assistant de direction,1,10,10,7,2,3,2,3,2,3,3,False,19,False,0,5,9,4,transformation digitale,occasionnel,0,8
+2009,33,femme,4878,marié(e),consulting,manager,0,10,9,7,2,3,2,4,1,3,3,True,13,False,1,6,15,2,transformation digitale,occasionnel,8,1
+2010,32,femme,2837,célibataire,consulting,consultant,1,6,6,2,3,2,1,2,3,3,3,False,13,False,0,3,29,4,infra & cloud,occasionnel,4,1
+2012,40,homme,2406,marié(e),consulting,consultant,8,8,1,0,1,3,1,4,3,2,3,False,19,False,2,3,1,4,infra & cloud,occasionnel,0,0
+2013,32,homme,2269,marié(e),commercial,représentant commercial,0,3,2,2,2,2,1,2,2,3,3,False,14,False,1,2,1,4,transformation digitale,occasionnel,2,2
+2014,39,homme,4108,célibataire,consulting,assistant de direction,7,18,7,7,1,3,2,4,1,3,3,False,13,False,0,2,24,1,infra & cloud,occasionnel,1,7
+2015,38,femme,13206,marié(e),consulting,directeur technique,3,20,18,16,2,1,3,3,1,3,3,False,12,False,1,3,10,3,transformation digitale,occasionnel,1,11
+2016,32,femme,10422,marié(e),commercial,cadre commercial,1,14,14,10,3,3,3,4,3,3,3,False,19,False,2,3,1,4,marketing,occasionnel,5,7
+2017,37,femme,13744,marié(e),consulting,directeur technique,1,16,16,11,3,4,3,4,1,3,4,True,25,False,1,2,10,3,infra & cloud,occasionnel,6,8
+2018,25,femme,4907,divorcé(e),commercial,cadre commercial,0,6,5,3,1,3,2,3,2,2,4,True,22,False,1,3,8,2,autre,occasionnel,0,4
+2019,52,homme,3482,divorcé(e),commercial,représentant commercial,2,16,9,8,1,3,1,4,2,2,3,False,15,False,2,3,29,4,infra & cloud,aucun,0,0
+2020,44,homme,2436,célibataire,consulting,assistant de direction,6,6,4,3,2,3,1,4,3,3,3,True,12,False,0,2,1,3,transformation digitale,occasionnel,1,2
+2021,21,homme,2380,célibataire,commercial,représentant commercial,1,2,2,2,3,3,1,1,4,3,3,True,11,False,0,6,5,1,transformation digitale,occasionnel,1,2
+2022,39,homme,19431,célibataire,consulting,senior manager,2,21,6,0,4,3,5,4,3,2,3,False,13,False,0,3,9,3,infra & cloud,aucun,1,3
+2023,23,homme,1790,marié(e),commercial,représentant commercial,1,1,1,0,4,3,1,1,1,2,3,False,19,True,1,3,9,3,marketing,frequent,1,0
+2024,36,femme,7644,marié(e),commercial,cadre commercial,0,10,9,7,1,2,3,4,3,3,3,False,19,False,2,2,3,3,transformation digitale,occasionnel,3,4
+2025,36,femme,5131,divorcé(e),consulting,tech lead,7,18,4,2,4,3,2,2,2,3,3,False,13,False,3,3,4,2,infra & cloud,frequent,0,2
+2026,56,homme,6306,divorcé(e),consulting,manager,1,13,13,12,3,3,2,3,1,2,4,False,21,False,1,2,1,4,infra & cloud,aucun,1,9
+2027,29,homme,4787,marié(e),consulting,assistant de direction,9,4,2,2,1,3,1,4,2,4,3,True,14,True,3,3,1,4,transformation digitale,occasionnel,2,2
+2031,42,homme,18880,marié(e),consulting,senior manager,5,24,22,6,1,3,5,3,1,2,3,False,11,False,0,2,2,3,infra & cloud,occasionnel,4,14
+2032,56,homme,2339,marié(e),consulting,consultant,8,14,10,9,4,3,1,3,4,1,3,False,11,True,1,4,7,2,entrepreunariat,occasionnel,9,8
+2034,41,femme,13570,marié(e),consulting,tech lead,0,21,20,7,1,2,4,2,3,3,4,False,23,False,1,3,28,4,infra & cloud,occasionnel,0,10
+2035,34,femme,6712,marié(e),commercial,cadre commercial,1,8,8,7,4,2,2,3,4,3,4,False,21,False,2,2,28,3,marketing,occasionnel,1,7
+2036,36,homme,5406,divorcé(e),commercial,cadre commercial,1,15,15,12,4,1,2,4,1,2,4,False,24,False,1,4,15,4,marketing,aucun,11,11
+2037,41,homme,8938,divorcé(e),commercial,cadre commercial,2,14,5,4,3,2,2,2,3,3,3,False,11,False,1,5,3,3,infra & cloud,occasionnel,0,4
+2038,32,homme,2439,célibataire,consulting,assistant de direction,1,4,4,2,4,3,1,1,4,3,3,False,14,False,0,4,2,3,entrepreunariat,occasionnel,1,2
+2040,35,femme,8837,célibataire,ressources humaines,ressources humaines,1,9,9,0,3,3,3,4,3,3,3,True,16,False,0,2,26,4,infra & cloud,occasionnel,1,7
+2041,38,femme,5343,marié(e),commercial,cadre commercial,1,10,10,7,1,3,2,4,3,3,3,False,11,False,1,1,10,2,infra & cloud,occasionnel,1,9
+2044,50,homme,6728,divorcé(e),commercial,cadre commercial,7,12,6,3,2,3,2,3,4,3,3,False,12,True,2,3,1,4,infra & cloud,frequent,0,1
+2045,36,femme,6652,marié(e),commercial,cadre commercial,4,8,6,3,2,2,2,4,1,2,3,False,13,False,1,2,11,4,marketing,occasionnel,0,0
+2046,45,femme,4850,célibataire,commercial,cadre commercial,8,8,5,3,4,3,2,3,3,3,3,False,15,False,0,3,20,3,infra & cloud,occasionnel,0,1
+2048,40,homme,2809,célibataire,consulting,assistant de direction,2,8,2,2,3,2,1,3,4,3,3,False,14,False,0,2,2,4,infra & cloud,occasionnel,2,2
+2049,35,homme,5689,marié(e),consulting,manager,1,10,10,2,3,3,2,3,4,4,3,True,14,False,2,2,18,4,infra & cloud,frequent,0,2
+2051,40,femme,2001,marié(e),consulting,assistant de direction,2,20,5,3,3,3,1,3,2,3,3,False,14,False,3,2,2,4,transformation digitale,occasionnel,0,2
+2052,35,femme,2977,marié(e),consulting,assistant de direction,1,4,4,3,3,1,1,4,4,3,3,False,12,False,1,5,1,4,infra & cloud,occasionnel,1,1
+2053,29,homme,4025,marié(e),consulting,consultant,4,10,4,3,4,2,2,2,1,3,3,True,13,False,1,2,13,2,autre,occasionnel,0,3
+2054,29,femme,3785,célibataire,consulting,assistant de direction,1,5,5,4,4,2,1,1,2,1,3,False,14,False,0,3,28,4,transformation digitale,occasionnel,0,4
+2055,50,homme,10854,divorcé(e),commercial,cadre commercial,4,20,3,2,4,2,3,1,2,3,3,True,13,True,1,3,28,3,marketing,occasionnel,2,0
+2056,39,femme,12031,marié(e),commercial,cadre commercial,0,21,20,9,2,2,4,4,1,2,3,False,11,False,1,2,24,1,marketing,occasionnel,9,6
+2057,31,homme,9936,célibataire,consulting,tech lead,0,10,9,4,2,3,2,1,2,3,3,False,19,False,0,2,5,3,transformation digitale,aucun,1,7
+2060,26,femme,2966,célibataire,commercial,représentant commercial,0,5,4,2,4,2,1,3,4,3,3,False,18,False,0,2,5,3,autre,occasionnel,0,0
+2061,36,homme,2571,marié(e),consulting,consultant,4,17,5,2,3,4,2,4,3,3,3,False,17,False,1,3,23,2,transformation digitale,frequent,0,3
+2062,39,homme,9991,marié(e),consulting,manager,4,9,7,7,4,2,3,1,1,3,3,False,15,False,1,5,6,1,transformation digitale,occasionnel,1,7
+2064,27,homme,6142,marié(e),consulting,tech lead,1,6,6,2,2,4,2,2,2,3,4,True,20,False,1,0,4,3,infra & cloud,occasionnel,0,3
+2065,49,homme,5390,marié(e),commercial,cadre commercial,2,17,9,6,4,2,2,2,4,2,3,False,14,False,0,3,2,3,transformation digitale,frequent,0,8
+2068,34,homme,4404,marié(e),consulting,consultant,2,6,4,3,2,4,2,3,1,4,3,False,12,False,0,3,8,3,transformation digitale,occasionnel,1,2
